@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-02",
+  "status": "partial",
+  "issues": [
+    "top: 待补齐（HTTP Error 404: Not Found）",
+    "top/lh: 模块缺失",
+    "top/n3: 模块缺失",
+    "top/v3: 模块缺失",
+    "top/s2: 模块缺失",
+    "top/bf: 模块缺失",
+    "top/fb: 模块缺失",
+    "zonghe: 待补齐（HTTP Error 404: Not Found）",
+    "ceshi: 日期不符（2026-12-01）",
+    "s9-duoyinzi/champion: 模块缺失或数据异常",
+    "s9-duoyinzi/balanced: 模块缺失或数据异常",
+    "s9-duoyinzi/runner: 模块缺失或数据异常",
+    "s9-duoyinzi/original: 模块缺失或数据异常",
+    "s9-duoyinzi/wild: 模块缺失或数据异常",
+    "s9-duoyinzi/B0: 模块缺失或数据异常",
+    "s9-duoyinzi/K3: 模块缺失或数据异常",
+    "s9-duoyinzi/K5: 模块缺失或数据异常",
+    "s9-duoyinzi/DUAL55: 模块缺失或数据异常",
+    "zhulizhuoyao: 待补齐（HTTP Error 404: Not Found）",
+    "2j3: 待补齐（HTTP Error 404: Not Found）",
+    "首板最低缺口Top1: 独立扫描行情待补齐",
+    "Top5行情未齐，禁止锁榜"
+  ],
+  "sources": {
+    "top": "待补齐（HTTP Error 404: Not Found）",
+    "top/lh": "模块缺失",
+    "top/n3": "模块缺失",
+    "top/v3": "模块缺失",
+    "top/V3": "市场门控未通过或待核验，展示 0 只",
+    "top/s2": "模块缺失",
+    "top/bf": "模块缺失",
+    "top/fb": "模块缺失",
+    "zonghe": "待补齐（HTTP Error 404: Not Found）",
+    "ceshi": "日期不符（2026-12-01）",
+    "s9-duoyinzi": "已读取",
+    "s9-duoyinzi/champion": "模块缺失或数据异常",
+    "s9-duoyinzi/balanced": "模块缺失或数据异常",
+    "s9-duoyinzi/runner": "模块缺失或数据异常",
+    "s9-duoyinzi/original": "模块缺失或数据异常",
+    "s9-duoyinzi/wild": "模块缺失或数据异常",
+    "s9-duoyinzi/B0": "模块缺失或数据异常",
+    "s9-duoyinzi/K3": "模块缺失或数据异常",
+    "s9-duoyinzi/K5": "模块缺失或数据异常",
+    "s9-duoyinzi/DUAL55": "模块缺失或数据异常",
+    "zhulizhuoyao": "待补齐（HTTP Error 404: Not Found）",
+    "2j3": "待补齐（HTTP Error 404: Not Found）",
+    "首板最低缺口Top1": "独立扫描行情待补齐"
+  },
+  "candidates": [
+    {
+      "code": "000682",
+      "name": "东方电子",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "东方电子",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 2,
+          "detail": {
+            "code": "000682",
+            "name": "东方电子",
+            "close": 9.93,
+            "amount": 381302756.65
+          }
+        }
+      ]
+    },
+    {
+      "code": "603366",
+      "name": "日出东方",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "日出东方",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 1,
+          "detail": {
+            "code": "603366",
+            "name": "日出东方",
+            "close": 9.82,
+            "amount": 949969931.0
+          }
+        }
+      ]
+    }
+  ],
+  "etfs": {
+    "B0": {
+      "strategy": "B0",
+      "status": "data_error",
+      "asof": "2026-12-02",
+      "exec_day": "2026-12-03",
+      "error": "ETF history coverage 1375/1756 eligible records; 21 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+      "picks": []
+    },
+    "K3": {
+      "strategy": "K3",
+      "status": "data_error",
+      "asof": "2026-12-02",
+      "exec_day": "2026-12-03",
+      "error": "ETF history coverage 1375/1756 eligible records; 21 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+      "picks": []
+    },
+    "K5": {
+      "strategy": "K5",
+      "status": "data_error",
+      "asof": "2026-12-02",
+      "exec_day": "2026-12-03",
+      "error": "ETF history coverage 1375/1756 eligible records; 21 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+      "picks": []
+    },
+    "DUAL55": {
+      "strategy": "DUAL55",
+      "status": "data_error",
+      "asof": "2026-12-02",
+      "exec_day": "2026-12-03",
+      "error": "ETF history coverage 1375/1756 eligible records; 21 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+      "picks": []
+    }
+  },
+  "systems": {
+    "factor": [],
+    "confirmation": []
+  },
+  "top5": {
+    "status": "incomplete",
+    "candidates": [],
+    "missing": {
+      "上游来源": "top, zonghe, ceshi, zhulizhuoyao, 2j3"
+    },
+    "pool": []
+  },
+  "h1": {}
+}
