@@ -4389,6 +4389,22 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
+      "000711": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002161": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002172": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002173": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002868": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002990": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003005": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600280": "The read operation timed out; Tencent: quote date/close mismatch",
+      "002578": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003010": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600059": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600235": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600356": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601778": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603112": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603151": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
     "pool": [
@@ -4397,44 +4413,8 @@
         "name": "共进股份",
         "votes": 2,
         "score": 2,
-        "amount": 639594700.0,
+        "amount": 639594736.0,
         "close": 15.53,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002990",
-        "name": "盛视科技",
-        "votes": 2,
-        "score": 2,
-        "amount": 496120000.0,
-        "close": 36.66,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002172",
-        "name": "澳洋健康",
-        "votes": 2,
-        "score": 2,
-        "amount": 472196100.0,
-        "close": 4.81,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002868",
-        "name": "绿康生化",
-        "votes": 2,
-        "score": 2,
-        "amount": 89638300.0,
-        "close": 18.14,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002173",
-        "name": "创新医疗",
-        "votes": 2,
-        "score": 1,
-        "amount": 1489664400.0,
-        "close": 17.25,
         "closed_at_limit": true
       },
       {
@@ -4442,17 +4422,8 @@
         "name": "家家悦",
         "votes": 2,
         "score": 1,
-        "amount": 469545600.0,
+        "amount": 469545601.0,
         "close": 11.06,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600280",
-        "name": "中央商场",
-        "votes": 2,
-        "score": 1,
-        "amount": 439836200.0,
-        "close": 3.18,
         "closed_at_limit": true
       },
       {
@@ -4460,17 +4431,8 @@
         "name": "会稽山",
         "votes": 2,
         "score": 1,
-        "amount": 403696100.0,
+        "amount": 403696120.0,
         "close": 22.02,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000711",
-        "name": "京蓝科技",
-        "votes": 2,
-        "score": 1,
-        "amount": 317339900.0,
-        "close": 4.48,
         "closed_at_limit": true
       },
       {
@@ -4478,26 +4440,8 @@
         "name": "新坐标",
         "votes": 2,
         "score": 1,
-        "amount": 204331300.0,
+        "amount": 204331256.0,
         "close": 39.82,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002161",
-        "name": "远 望 谷",
-        "votes": 2,
-        "score": 1,
-        "amount": 100247000.0,
-        "close": 5.06,
-        "closed_at_limit": true
-      },
-      {
-        "code": "003005",
-        "name": "竞业达",
-        "votes": 2,
-        "score": 1,
-        "amount": 55853600.0,
-        "close": 13.2,
         "closed_at_limit": true
       },
       {
@@ -4505,7 +4449,7 @@
         "name": "新疆火炬",
         "votes": 2,
         "score": 0,
-        "amount": 129667099.99999999,
+        "amount": 129667133.0,
         "close": 21.71,
         "closed_at_limit": true
       },
@@ -4514,53 +4458,17 @@
         "name": "三棵树",
         "votes": 1,
         "score": 3,
-        "amount": 253231000.0,
+        "amount": 253230973.0,
         "close": 23.19,
         "closed_at_limit": true
-      },
-      {
-        "code": "603151",
-        "name": "邦基科技",
-        "votes": 1,
-        "score": 3,
-        "amount": 246543300.00000003,
-        "close": 19.76,
-        "closed_at_limit": false
       },
       {
         "code": "000786",
         "name": "北新建材",
         "votes": 1,
         "score": 2,
-        "amount": 863875200.0,
+        "amount": 863875186.29,
         "close": 16.24,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600059",
-        "name": "古越龙山",
-        "votes": 1,
-        "score": 2,
-        "amount": 685099700.0,
-        "close": 8.64,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603112",
-        "name": "华翔股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 591888300.0,
-        "close": 17.44,
-        "closed_at_limit": true
-      },
-      {
-        "code": "601778",
-        "name": "晶科科技",
-        "votes": 1,
-        "score": 2,
-        "amount": 565439700.0,
-        "close": 2.96,
         "closed_at_limit": true
       },
       {
@@ -4568,7 +4476,7 @@
         "name": "百润股份",
         "votes": 1,
         "score": 2,
-        "amount": 534466000.0,
+        "amount": 534466034.19,
         "close": 18.92,
         "closed_at_limit": true
       },
@@ -4577,17 +4485,8 @@
         "name": "西安饮食",
         "votes": 1,
         "score": 2,
-        "amount": 195869199.99999997,
+        "amount": 195869239.44,
         "close": 6.24,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600235",
-        "name": "民丰特纸",
-        "votes": 1,
-        "score": 2,
-        "amount": 190536600.0,
-        "close": 5.67,
         "closed_at_limit": true
       },
       {
@@ -4595,7 +4494,7 @@
         "name": "深圳华强",
         "votes": 1,
         "score": 1,
-        "amount": 4355328200.0,
+        "amount": 4355328170.08,
         "close": 29.34,
         "closed_at_limit": true
       },
@@ -4604,17 +4503,8 @@
         "name": "华映科技",
         "votes": 1,
         "score": 1,
-        "amount": 1416743000.0,
+        "amount": 1416743036.3,
         "close": 4.37,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002578",
-        "name": "闽发铝业",
-        "votes": 1,
-        "score": 1,
-        "amount": 584404200.0,
-        "close": 4.54,
         "closed_at_limit": true
       },
       {
@@ -4622,7 +4512,7 @@
         "name": "伟星新材",
         "votes": 1,
         "score": 1,
-        "amount": 271661400.0,
+        "amount": 271661374.12,
         "close": 8.65,
         "closed_at_limit": true
       },
@@ -4631,17 +4521,8 @@
         "name": "巴比食品",
         "votes": 1,
         "score": 1,
-        "amount": 244564000.0,
+        "amount": 244564044.0,
         "close": 22.79,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600356",
-        "name": "恒丰纸业",
-        "votes": 1,
-        "score": 1,
-        "amount": 139459200.0,
-        "close": 10.58,
         "closed_at_limit": true
       },
       {
@@ -4649,7 +4530,7 @@
         "name": "岩山科技",
         "votes": 1,
         "score": 0,
-        "amount": 648232200.0,
+        "amount": 648232189.22,
         "close": 5.7,
         "closed_at_limit": true
       },
@@ -4658,17 +4539,8 @@
         "name": "星光股份",
         "votes": 1,
         "score": 0,
-        "amount": 431414400.0,
+        "amount": 431414394.78,
         "close": 2.34,
-        "closed_at_limit": true
-      },
-      {
-        "code": "003010",
-        "name": "若羽臣",
-        "votes": 1,
-        "score": 0,
-        "amount": 286806800.0,
-        "close": 29.32,
         "closed_at_limit": true
       },
       {
@@ -4676,7 +4548,7 @@
         "name": "丸美生物",
         "votes": 1,
         "score": 0,
-        "amount": 117913500.0,
+        "amount": 117913463.0,
         "close": 30.72,
         "closed_at_limit": true
       },
@@ -4685,7 +4557,7 @@
         "name": "麒盛科技",
         "votes": 1,
         "score": 0,
-        "amount": 72906200.0,
+        "amount": 72906175.0,
         "close": 9.91,
         "closed_at_limit": true
       },
@@ -4694,7 +4566,7 @@
         "name": "法尔胜",
         "votes": 1,
         "score": 0,
-        "amount": 63434600.0,
+        "amount": 63434643.0,
         "close": 5.39,
         "closed_at_limit": true
       }
