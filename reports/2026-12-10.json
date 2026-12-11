@@ -3886,7 +3886,10 @@
       "000668": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000799": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000978": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002059": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002123": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002248": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002406": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002696": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002811": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600712": "Remote end closed connection without response; Tencent: quote date/close mismatch",
@@ -3907,7 +3910,15 @@
       "000895": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000902": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000910": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "001328": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002066": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002086": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002104": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002119": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002148": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002199": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002262": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002354": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002421": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002557": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002568": "Remote end closed connection without response; Tencent: quote date/close mismatch",
@@ -3934,7 +3945,10 @@
       "600566": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600576": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600583": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600600": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600622": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600702": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600721": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600754": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "600797": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "601579": "Remote end closed connection without response; Tencent: quote date/close mismatch",
@@ -3960,134 +3974,7 @@
       "605577": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
-    "pool": [
-      {
-        "code": "002248",
-        "name": "华东数控",
-        "votes": 2,
-        "score": 3,
-        "amount": 726261196.14,
-        "close": 10.2,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002059",
-        "name": "云南旅游",
-        "votes": 2,
-        "score": 2,
-        "amount": 346203666.37,
-        "close": 4.09,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002406",
-        "name": "远东传动",
-        "votes": 2,
-        "score": 0,
-        "amount": 317099594.51,
-        "close": 6.89,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002354",
-        "name": "天娱数科",
-        "votes": 1,
-        "score": 2,
-        "amount": 2687980490.79,
-        "close": 7.14,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002119",
-        "name": "康强电子",
-        "votes": 1,
-        "score": 1,
-        "amount": 1536108107.65,
-        "close": 20.84,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "votes": 1,
-        "score": 0,
-        "amount": 3992072827.02,
-        "close": 6.64,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002104",
-        "name": "恒宝股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 1399199527.46,
-        "close": 11.19,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002148",
-        "name": "北纬科技",
-        "votes": 1,
-        "score": 0,
-        "amount": 1208857155.86,
-        "close": 8.87,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600600",
-        "name": "青岛啤酒",
-        "votes": 1,
-        "score": 0,
-        "amount": 492420658.0,
-        "close": 58.97,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600702",
-        "name": "舍得酒业",
-        "votes": 1,
-        "score": 0,
-        "amount": 353789108.0,
-        "close": 34.45,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600721",
-        "name": "百花医药",
-        "votes": 1,
-        "score": 0,
-        "amount": 280264607.0,
-        "close": 8.1,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002262",
-        "name": "恩华药业",
-        "votes": 1,
-        "score": 0,
-        "amount": 256649144.05,
-        "close": 23.65,
-        "closed_at_limit": false
-      },
-      {
-        "code": "001328",
-        "name": "登康口腔",
-        "votes": 1,
-        "score": 0,
-        "amount": 128251325.1,
-        "close": 38.45,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002066",
-        "name": "瑞泰科技",
-        "votes": 1,
-        "score": 0,
-        "amount": 42363220.0,
-        "close": 11.53,
-        "closed_at_limit": true
-      }
-    ]
+    "pool": []
   },
   "h1": {
     "title": "H1 BF主线 / FB补位",
