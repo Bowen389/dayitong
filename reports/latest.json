@@ -3882,43 +3882,92 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
+      "603027": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000668": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000799": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000978": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002123": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002696": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002811": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600712": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603324": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603662": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605179": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000037": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000158": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000430": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000530": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000568": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000592": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000596": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000721": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000812": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000858": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000888": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000895": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000902": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000910": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002199": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002421": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002557": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002568": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002570": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002612": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002631": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002685": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002867": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002868": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003004": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003010": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003029": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600009": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600085": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600114": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600132": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600185": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600258": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600285": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600381": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600436": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600482": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600535": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600566": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600576": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600583": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600622": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600754": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600797": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601579": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601696": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601717": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601888": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603009": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603031": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603122": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603166": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603191": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603260": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603345": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603402": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603477": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603486": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603589": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603737": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603890": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603939": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605338": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605499": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605577": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
     "pool": [
-      {
-        "code": "603027",
-        "name": "千禾味业",
-        "votes": 3,
-        "score": 2,
-        "amount": 567405400.0,
-        "close": 7.66,
-        "closed_at_limit": true
-      },
       {
         "code": "002248",
         "name": "华东数控",
         "votes": 2,
         "score": 3,
-        "amount": 726261200.0,
+        "amount": 726261196.14,
         "close": 10.2,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603662",
-        "name": "柯力传感",
-        "votes": 2,
-        "score": 2,
-        "amount": 1542662100.0,
-        "close": 60.24,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000799",
-        "name": "酒鬼酒",
-        "votes": 2,
-        "score": 2,
-        "amount": 726192600.0,
-        "close": 35.04,
         "closed_at_limit": true
       },
       {
@@ -3926,71 +3975,8 @@
         "name": "云南旅游",
         "votes": 2,
         "score": 2,
-        "amount": 346203700.0,
+        "amount": 346203666.37,
         "close": 4.09,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000668",
-        "name": "荣丰控股",
-        "votes": 2,
-        "score": 2,
-        "amount": 100970100.0,
-        "close": 14.22,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605179",
-        "name": "一鸣食品",
-        "votes": 2,
-        "score": 1,
-        "amount": 628514800.0,
-        "close": 21.55,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603324",
-        "name": "盛剑科技",
-        "votes": 2,
-        "score": 1,
-        "amount": 604525600.0,
-        "close": 29.23,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000978",
-        "name": "桂林旅游",
-        "votes": 2,
-        "score": 1,
-        "amount": 453936100.0,
-        "close": 6.79,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002696",
-        "name": "百洋股份",
-        "votes": 2,
-        "score": 1,
-        "amount": 335404000.0,
-        "close": 7.06,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002123",
-        "name": "梦网科技",
-        "votes": 2,
-        "score": 1,
-        "amount": 203831800.0,
-        "close": 8.13,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600712",
-        "name": "南宁百货",
-        "votes": 2,
-        "score": 1,
-        "amount": 191798700.0,
-        "close": 4.65,
         "closed_at_limit": true
       },
       {
@@ -3998,44 +3984,8 @@
         "name": "远东传动",
         "votes": 2,
         "score": 0,
-        "amount": 317099600.0,
+        "amount": 317099594.51,
         "close": 6.89,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002811",
-        "name": "郑中设计",
-        "votes": 2,
-        "score": 0,
-        "amount": 262124400.0,
-        "close": 13.75,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000592",
-        "name": "平潭发展",
-        "votes": 1,
-        "score": 3,
-        "amount": 2545691800.0,
-        "close": 6.94,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002421",
-        "name": "达实智能",
-        "votes": 1,
-        "score": 3,
-        "amount": 828746900.0,
-        "close": 2.82,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000430",
-        "name": "张家界",
-        "votes": 1,
-        "score": 3,
-        "amount": 260219100.0,
-        "close": 6.26,
         "closed_at_limit": true
       },
       {
@@ -4043,242 +3993,17 @@
         "name": "天娱数科",
         "votes": 1,
         "score": 2,
-        "amount": 2687980500.0,
+        "amount": 2687980490.79,
         "close": 7.14,
         "closed_at_limit": true
-      },
-      {
-        "code": "601888",
-        "name": "中国中免",
-        "votes": 1,
-        "score": 2,
-        "amount": 2519634300.0,
-        "close": 53.78,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600114",
-        "name": "东睦股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 1005459900.0,
-        "close": 21.2,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603260",
-        "name": "合盛硅业",
-        "votes": 1,
-        "score": 2,
-        "amount": 755201500.0,
-        "close": 26.97,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603031",
-        "name": "安孚科技",
-        "votes": 1,
-        "score": 2,
-        "amount": 718565200.0,
-        "close": 27.09,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600085",
-        "name": "同仁堂",
-        "votes": 1,
-        "score": 2,
-        "amount": 639812200.0,
-        "close": 24.94,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603122",
-        "name": "合富中国",
-        "votes": 1,
-        "score": 2,
-        "amount": 605496900.0,
-        "close": 11.06,
-        "closed_at_limit": false
-      },
-      {
-        "code": "601696",
-        "name": "中银证券",
-        "votes": 1,
-        "score": 2,
-        "amount": 574073600.0,
-        "close": 10.0,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603402",
-        "name": "陕西旅游",
-        "votes": 1,
-        "score": 2,
-        "amount": 324862800.0,
-        "close": 56.99,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000037",
-        "name": "深南电A",
-        "votes": 1,
-        "score": 2,
-        "amount": 127837200.0,
-        "close": 7.99,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600576",
-        "name": "祥源文旅",
-        "votes": 1,
-        "score": 2,
-        "amount": 110152400.0,
-        "close": 5.11,
-        "closed_at_limit": false
       },
       {
         "code": "002119",
         "name": "康强电子",
         "votes": 1,
         "score": 1,
-        "amount": 1536108100.0,
+        "amount": 1536108107.65,
         "close": 20.84,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002685",
-        "name": "华东重机",
-        "votes": 1,
-        "score": 1,
-        "amount": 833073900.0,
-        "close": 9.35,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "votes": 1,
-        "score": 1,
-        "amount": 551432400.0,
-        "close": 8.31,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605577",
-        "name": "龙版传媒",
-        "votes": 1,
-        "score": 1,
-        "amount": 533822200.0,
-        "close": 18.48,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002568",
-        "name": "百润股份",
-        "votes": 1,
-        "score": 1,
-        "amount": 515398700.0,
-        "close": 20.08,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603737",
-        "name": "三棵树",
-        "votes": 1,
-        "score": 1,
-        "amount": 405473600.0,
-        "close": 25.5,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600185",
-        "name": "珠免集团",
-        "votes": 1,
-        "score": 1,
-        "amount": 380384200.0,
-        "close": 4.94,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "votes": 1,
-        "score": 1,
-        "amount": 335013300.0,
-        "close": 5.79,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002868",
-        "name": "绿康生化",
-        "votes": 1,
-        "score": 1,
-        "amount": 259027900.0,
-        "close": 23.66,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002199",
-        "name": "东晶电子",
-        "votes": 1,
-        "score": 1,
-        "amount": 246866400.0,
-        "close": 10.13,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603890",
-        "name": "春秋电子",
-        "votes": 1,
-        "score": 1,
-        "amount": 161894500.0,
-        "close": 11.83,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603191",
-        "name": "望变电气",
-        "votes": 1,
-        "score": 1,
-        "amount": 134840200.0,
-        "close": 11.18,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600622",
-        "name": "光大嘉宝",
-        "votes": 1,
-        "score": 1,
-        "amount": 107966200.00000001,
-        "close": 1.99,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002631",
-        "name": "德尔未来",
-        "votes": 1,
-        "score": 1,
-        "amount": 96320100.0,
-        "close": 8.56,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000910",
-        "name": "大亚圣象",
-        "votes": 1,
-        "score": 1,
-        "amount": 36765400.0,
-        "close": 5.07,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000158",
-        "name": "常山北明",
-        "votes": 1,
-        "score": 0,
-        "amount": 10763468600.000002,
-        "close": 25.4,
         "closed_at_limit": false
       },
       {
@@ -4286,44 +4011,8 @@
         "name": "东方海洋",
         "votes": 1,
         "score": 0,
-        "amount": 3992072800.0000005,
+        "amount": 3992072827.02,
         "close": 6.64,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000858",
-        "name": "五 粮 液",
-        "votes": 1,
-        "score": 0,
-        "amount": 3594215400.0,
-        "close": 79.24,
-        "closed_at_limit": false
-      },
-      {
-        "code": "601579",
-        "name": "会稽山",
-        "votes": 1,
-        "score": 0,
-        "amount": 2303830300.0,
-        "close": 29.3,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000530",
-        "name": "冰山冷热",
-        "votes": 1,
-        "score": 0,
-        "amount": 2239392900.0,
-        "close": 11.72,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000568",
-        "name": "泸州老窖",
-        "votes": 1,
-        "score": 0,
-        "amount": 2090109100.0,
-        "close": 92.35,
         "closed_at_limit": false
       },
       {
@@ -4331,251 +4020,26 @@
         "name": "恒宝股份",
         "votes": 1,
         "score": 0,
-        "amount": 1399199500.0,
+        "amount": 1399199527.46,
         "close": 11.19,
         "closed_at_limit": true
-      },
-      {
-        "code": "603009",
-        "name": "北特科技",
-        "votes": 1,
-        "score": 0,
-        "amount": 1388327400.0,
-        "close": 69.71,
-        "closed_at_limit": false
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "votes": 1,
-        "score": 0,
-        "amount": 1261211100.0,
-        "close": 24.87,
-        "closed_at_limit": false
       },
       {
         "code": "002148",
         "name": "北纬科技",
         "votes": 1,
         "score": 0,
-        "amount": 1208857200.0,
+        "amount": 1208857155.86,
         "close": 8.87,
         "closed_at_limit": true
-      },
-      {
-        "code": "600436",
-        "name": "片仔癀",
-        "votes": 1,
-        "score": 0,
-        "amount": 1094973400.0,
-        "close": 143.8,
-        "closed_at_limit": false
-      },
-      {
-        "code": "605499",
-        "name": "东鹏饮料",
-        "votes": 1,
-        "score": 0,
-        "amount": 1018191400.0,
-        "close": 123.06,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600482",
-        "name": "中国动力",
-        "votes": 1,
-        "score": 0,
-        "amount": 910354200.0,
-        "close": 30.6,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000596",
-        "name": "古井贡酒",
-        "votes": 1,
-        "score": 0,
-        "amount": 819853000.0,
-        "close": 118.41,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603486",
-        "name": "科沃斯",
-        "votes": 1,
-        "score": 0,
-        "amount": 750350600.0,
-        "close": 56.88,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603345",
-        "name": "安井食品",
-        "votes": 1,
-        "score": 0,
-        "amount": 749223100.0,
-        "close": 96.6,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600258",
-        "name": "首旅酒店",
-        "votes": 1,
-        "score": 0,
-        "amount": 699003900.0,
-        "close": 14.86,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000888",
-        "name": "峨眉山Ａ",
-        "votes": 1,
-        "score": 0,
-        "amount": 619891900.0,
-        "close": 13.11,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000895",
-        "name": "双汇发展",
-        "votes": 1,
-        "score": 0,
-        "amount": 590628300.0,
-        "close": 27.59,
-        "closed_at_limit": false
-      },
-      {
-        "code": "003010",
-        "name": "若羽臣",
-        "votes": 1,
-        "score": 0,
-        "amount": 577262400.0,
-        "close": 32.85,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603939",
-        "name": "益丰药房",
-        "votes": 1,
-        "score": 0,
-        "amount": 537014500.0,
-        "close": 28.25,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600583",
-        "name": "海油工程",
-        "votes": 1,
-        "score": 0,
-        "amount": 536806200.0,
-        "close": 7.22,
-        "closed_at_limit": false
       },
       {
         "code": "600600",
         "name": "青岛啤酒",
         "votes": 1,
         "score": 0,
-        "amount": 492420700.0,
+        "amount": 492420658.0,
         "close": 58.97,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600754",
-        "name": "锦江酒店",
-        "votes": 1,
-        "score": 0,
-        "amount": 490962699.99999994,
-        "close": 23.32,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002557",
-        "name": "洽洽食品",
-        "votes": 1,
-        "score": 0,
-        "amount": 484594300.0,
-        "close": 22.97,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600797",
-        "name": "浙大网新",
-        "votes": 1,
-        "score": 0,
-        "amount": 445557100.0,
-        "close": 7.39,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002570",
-        "name": "贝因美",
-        "votes": 1,
-        "score": 0,
-        "amount": 444156400.0,
-        "close": 4.83,
-        "closed_at_limit": true
-      },
-      {
-        "code": "601717",
-        "name": "中创智领",
-        "votes": 1,
-        "score": 0,
-        "amount": 428955199.99999994,
-        "close": 16.48,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600566",
-        "name": "济川药业",
-        "votes": 1,
-        "score": 0,
-        "amount": 407792800.0,
-        "close": 32.63,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603166",
-        "name": "福达股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 397957900.0,
-        "close": 12.13,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600285",
-        "name": "羚锐制药",
-        "votes": 1,
-        "score": 0,
-        "amount": 393163200.0,
-        "close": 26.0,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600009",
-        "name": "上海机场",
-        "votes": 1,
-        "score": 0,
-        "amount": 384116500.0,
-        "close": 25.04,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603589",
-        "name": "口子窖",
-        "votes": 1,
-        "score": 0,
-        "amount": 382626100.0,
-        "close": 17.97,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603477",
-        "name": "巨星农牧",
-        "votes": 1,
-        "score": 0,
-        "amount": 356568200.0,
-        "close": 17.24,
         "closed_at_limit": false
       },
       {
@@ -4583,115 +4047,43 @@
         "name": "舍得酒业",
         "votes": 1,
         "score": 0,
-        "amount": 353789100.00000006,
+        "amount": 353789108.0,
         "close": 34.45,
         "closed_at_limit": true
-      },
-      {
-        "code": "600132",
-        "name": "重庆啤酒",
-        "votes": 1,
-        "score": 0,
-        "amount": 311213900.0,
-        "close": 44.52,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000902",
-        "name": "新洋丰",
-        "votes": 1,
-        "score": 0,
-        "amount": 303290000.0,
-        "close": 15.26,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002867",
-        "name": "周大生",
-        "votes": 1,
-        "score": 0,
-        "amount": 287125000.0,
-        "close": 12.43,
-        "closed_at_limit": false
       },
       {
         "code": "600721",
         "name": "百花医药",
         "votes": 1,
         "score": 0,
-        "amount": 280264600.0,
+        "amount": 280264607.0,
         "close": 8.1,
         "closed_at_limit": false
-      },
-      {
-        "code": "002612",
-        "name": "朗姿股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 267652100.0,
-        "close": 17.59,
-        "closed_at_limit": true
       },
       {
         "code": "002262",
         "name": "恩华药业",
         "votes": 1,
         "score": 0,
-        "amount": 256649100.0,
+        "amount": 256649144.05,
         "close": 23.65,
         "closed_at_limit": false
-      },
-      {
-        "code": "605338",
-        "name": "巴比食品",
-        "votes": 1,
-        "score": 0,
-        "amount": 254820200.0,
-        "close": 23.7,
-        "closed_at_limit": false
-      },
-      {
-        "code": "600535",
-        "name": "天士力",
-        "votes": 1,
-        "score": 0,
-        "amount": 242924800.0,
-        "close": 15.01,
-        "closed_at_limit": false
-      },
-      {
-        "code": "000812",
-        "name": "陕西金叶",
-        "votes": 1,
-        "score": 0,
-        "amount": 135260100.0,
-        "close": 3.7,
-        "closed_at_limit": true
       },
       {
         "code": "001328",
         "name": "登康口腔",
         "votes": 1,
         "score": 0,
-        "amount": 128251299.99999999,
+        "amount": 128251325.1,
         "close": 38.45,
         "closed_at_limit": false
-      },
-      {
-        "code": "003004",
-        "name": "声迅股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 81068300.0,
-        "close": 40.7,
-        "closed_at_limit": true
       },
       {
         "code": "002066",
         "name": "瑞泰科技",
         "votes": 1,
         "score": 0,
-        "amount": 42363200.0,
+        "amount": 42363220.0,
         "close": 11.53,
         "closed_at_limit": true
       }
