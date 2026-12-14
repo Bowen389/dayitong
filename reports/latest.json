@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "partial",
   "issues": [
     "s9-duoyinzi: 待补齐（HTTP Error 404: Not Found）",
@@ -16,7 +16,7 @@
   ],
   "sources": {
     "top": "已读取",
-    "top/V3": "仅观察：沪深300未站上MA20，展示 68 只",
+    "top/V3": "仅观察：沪深300未站上MA20，展示 90 只",
     "zonghe": "已读取",
     "ceshi": "已读取",
     "s9-duoyinzi": "待补齐（HTTP Error 404: Not Found）",
@@ -35,257 +35,149 @@
   },
   "candidates": [
     {
-      "code": "002045",
-      "name": "国光电器",
-      "votes": 3,
+      "code": "000993",
+      "name": "闽东电力",
+      "votes": 2,
       "families": [
         "反包",
-        "量价转强",
         "首板"
       ],
       "signals": [
         {
-          "name": "国光电器",
+          "name": "闽东电力",
           "family": "反包",
-          "route": "top/BF",
-          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
+          "route": "ceshi/V6",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "close": 9.55,
-            "status": "raw",
-            "S": 380912753.3055,
-            "prior_limits": 1,
-            "score_bits": [
-              1,
-              1,
-              0
-            ],
-            "score": 2,
-            "category": "B",
-            "previous_broken_limit": false,
-            "bf_static_ok": true
+            "code": "000993",
+            "name": "闽东电力",
+            "arm": "深跌",
+            "mean": 600358360.5810001
           }
         },
         {
-          "name": "国光电器",
+          "name": "闽东电力",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "000993",
+            "name": "闽东电力",
+            "close": 13.13,
+            "amount": 1090959800.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "votes": 2,
+      "families": [
+        "反包",
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "中旗新材",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
+            "code": "001212",
+            "name": "中旗新材",
             "route": "待缺口",
-            "close": 9.55,
+            "close": 27.01,
             "score": null
           }
         },
         {
-          "name": "国光电器",
-          "family": "反包",
-          "route": "zonghe/H1",
-          "rule": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "route": "BF B",
-            "close": 9.55,
-            "score": 2.0
-          }
-        },
-        {
-          "name": "国光电器",
+          "name": "中旗新材",
           "family": "反包",
           "route": "ceshi/U4",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
-          "rank": 1,
+          "rank": 5,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "arm": "U4a+U4b",
-            "mean": 380912753.3055
+            "code": "001212",
+            "name": "中旗新材",
+            "arm": "U4b",
+            "mean": 140036273.2575
           }
         },
         {
-          "name": "国光电器",
-          "family": "量价转强",
-          "route": "主力捉妖",
-          "rule": "优先[-2%, -1%)，其次[0%, +3%)",
+          "name": "中旗新材",
+          "family": "反包",
+          "route": "ceshi/V6",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
-          "rank": 1,
+          "rank": 4,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "turnover": 9.4,
-            "volume_lots": 528023.0,
-            "float_cap": 5364488989.361702
-          }
-        },
-        {
-          "name": "国光电器",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 8,
-          "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "close": 9.55,
-            "amount": 480102699.99999994
+            "code": "001212",
+            "name": "中旗新材",
+            "arm": "深跌",
+            "mean": 140036273.2575
           }
         }
       ]
     },
     {
-      "code": "603991",
-      "name": "领先股份",
-      "votes": 3,
+      "code": "002086",
+      "name": "东方海洋",
+      "votes": 2,
       "families": [
         "反包",
-        "机构",
-        "首板"
+        "机构"
       ],
       "signals": [
         {
-          "name": "领先股份",
+          "name": "东方海洋",
           "family": "机构",
           "route": "top/LH",
           "rule": "开盘避开涨跌停及停牌",
           "reason": "",
           "rank": 1,
           "detail": {
-            "date": "2026-12-11",
-            "code": "603991",
-            "name": "领先股份",
-            "close": 125.09,
-            "gain_pct": 9.9982,
-            "trade_id": "100463202",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
-            "qualifying_amount_yuan": 261439927.11999997,
-            "reason": "institution_buy_sum_gt20m",
-            "n3_tag": "换手率未超过10%",
-            "volume_tag": "符合量价",
-            "volume_ratio_20": 2.8093973038367626,
-            "low_multiple_120": 1.2142302465540673
+            "date": "2026-12-14",
+            "code": "002086",
+            "name": "东方海洋",
+            "close": 6.58,
+            "gain_pct": 10.0334,
+            "trade_id": "100463591",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": 93978528,
+            "reason": "single_institution_buy_gt20m_sell_zero",
+            "n3_tag": "★N1+N3",
+            "volume_tag": "未通过：低点倍数≥4",
+            "volume_ratio_20": 1.05009686053543,
+            "low_multiple_120": 4.191082802547768
           }
         },
         {
-          "name": "领先股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 33,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "signal_close_raw": 125.09,
-            "status": "ok",
-            "gain": 0.09998241294407317,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        },
-        {
-          "name": "领先股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "route": "待缺口",
-            "close": 125.09,
-            "score": null
-          }
-        },
-        {
-          "name": "领先股份",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 5,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "arm": "深跌",
-            "mean": 279195979.35
-          }
-        },
-        {
-          "name": "领先股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 5,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "close": 125.09,
-            "amount": 806354900.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "000409",
-      "name": "云鼎科技",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "云鼎科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000409",
-            "name": "云鼎科技",
-            "route": "待缺口",
-            "close": 10.12,
-            "score": null
-          }
-        },
-        {
-          "name": "云鼎科技",
+          "name": "东方海洋",
           "family": "反包",
           "route": "ceshi/U4",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
-          "rank": 2,
+          "rank": 1,
           "detail": {
-            "code": "000409",
-            "name": "云鼎科技",
+            "code": "002086",
+            "name": "东方海洋",
             "arm": "U4b",
-            "mean": 258992019.5765
+            "mean": 2979216822.541
           }
         }
       ]
     },
     {
-      "code": "001219",
-      "name": "青岛食品",
+      "code": "002248",
+      "name": "华东数控",
       "votes": 2,
       "families": [
         "反包",
@@ -293,286 +185,227 @@
       ],
       "signals": [
         {
-          "name": "青岛食品",
+          "name": "华东数控",
           "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "001219",
-            "name": "青岛食品",
-            "arm": "深跌",
-            "mean": 593478192.8130001
-          }
-        },
-        {
-          "name": "青岛食品",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 9,
-          "detail": {
-            "code": "001219",
-            "name": "青岛食品",
-            "close": 17.11,
-            "amount": 475853200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600127",
-      "name": "金健米业",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "金健米业",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "route": "top/BF",
+          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "600127",
-            "name": "金健米业",
-            "arm": "深跌",
-            "mean": 1358224439.55
+            "code": "002248",
+            "name": "华东数控",
+            "close": 10.26,
+            "status": "raw",
+            "S": 260370708.179,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
           }
         },
         {
-          "name": "金健米业",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "600127",
-            "name": "金健米业",
-            "close": 9.57,
-            "amount": 1284542200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "华电辽能",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 30,
-          "detail": {
-            "code": "600396",
-            "name": "华电辽能",
-            "signal_close_raw": 9.21,
-            "status": "ok",
-            "gain": 0.1003584229390686,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        },
-        {
-          "name": "华电辽能",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "name": "华东数控",
+          "family": "反包",
+          "route": "zonghe/H1",
+          "rule": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "600396",
-            "name": "华电辽能",
-            "route": "待缺口",
-            "close": 9.21,
-            "score": null
+            "code": "002248",
+            "name": "华东数控",
+            "route": "BF A",
+            "close": 10.26,
+            "score": 3.0
           }
         },
         {
-          "name": "华电辽能",
+          "name": "华东数控",
           "family": "反包",
-          "route": "ceshi/V6",
+          "route": "ceshi/U4",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
           "rank": 4,
           "detail": {
-            "code": "600396",
-            "name": "华电辽能",
-            "arm": "深跌",
-            "mean": 405359124.55
+            "code": "002248",
+            "name": "华东数控",
+            "arm": "U4a+U4b",
+            "mean": 260370708.179
           }
         },
         {
-          "name": "华电辽能",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "600396",
-            "name": "华电辽能",
-            "close": 9.21,
-            "amount": 841987100.0000001
-          }
-        }
-      ]
-    },
-    {
-      "code": "601086",
-      "name": "国芳集团",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "国芳集团",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "601086",
-            "name": "国芳集团",
-            "route": "待缺口",
-            "close": 11.35,
-            "score": null
-          }
-        },
-        {
-          "name": "国芳集团",
+          "name": "华东数控",
           "family": "反包",
           "route": "ceshi/V6",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
           "rank": 3,
           "detail": {
-            "code": "601086",
-            "name": "国芳集团",
-            "arm": "深跌",
-            "mean": 574006666.85
+            "code": "002248",
+            "name": "华东数控",
+            "arm": "A类",
+            "mean": 260370708.179
           }
         },
         {
-          "name": "国芳集团",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 3,
-          "detail": {
-            "code": "601086",
-            "name": "国芳集团",
-            "close": 11.35,
-            "amount": 926875600.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "000759",
-      "name": "中百集团",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "中百集团",
+          "name": "华东数控",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
           "rank": 7,
           "detail": {
-            "code": "000759",
-            "name": "中百集团",
-            "close": 5.85,
-            "amount": 710564700.0
+            "code": "002248",
+            "name": "华东数控",
+            "close": 10.26,
+            "amount": 475576800.0
           }
         }
       ]
     },
     {
-      "code": "000818",
-      "name": "航锦科技",
-      "votes": 1,
+      "code": "603119",
+      "name": "浙江荣泰",
+      "votes": 2,
       "families": [
+        "反包",
         "首板"
       ],
       "signals": [
         {
-          "name": "航锦科技",
+          "name": "浙江荣泰",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "000818",
-            "name": "航锦科技",
+            "code": "603119",
+            "name": "浙江荣泰",
             "route": "待缺口",
-            "close": 10.32,
+            "close": 56.24,
             "score": null
           }
         },
         {
-          "name": "航锦科技",
+          "name": "浙江荣泰",
+          "family": "反包",
+          "route": "ceshi/U4",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "603119",
+            "name": "浙江荣泰",
+            "arm": "U4b",
+            "mean": 937646356.85
+          }
+        }
+      ]
+    },
+    {
+      "code": "000533",
+      "name": "顺钠股份",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "顺钠股份",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "000533",
+            "name": "顺钠股份",
+            "route": "待缺口",
+            "close": 10.15,
+            "score": null
+          }
+        },
+        {
+          "name": "顺钠股份",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 3,
+          "detail": {
+            "code": "000533",
+            "name": "顺钠股份",
+            "close": 10.15,
+            "amount": 834107600.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "000572",
+      "name": "海马汽车",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "海马汽车",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "000572",
+            "name": "海马汽车",
+            "route": "待缺口",
+            "close": 3.1,
+            "score": null
+          }
+        },
+        {
+          "name": "海马汽车",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
           "rank": 11,
           "detail": {
-            "code": "000818",
-            "name": "航锦科技",
-            "close": 10.32,
-            "amount": 319783300.0
+            "code": "000572",
+            "name": "海马汽车",
+            "close": 3.1,
+            "amount": 382096700.0
           }
         }
       ]
     },
     {
-      "code": "001221",
-      "name": "悍高集团",
+      "code": "001201",
+      "name": "东瑞股份",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "悍高集团",
+          "name": "东瑞股份",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "001221",
-            "name": "悍高集团",
+            "code": "001201",
+            "name": "东瑞股份",
             "route": "待缺口",
-            "close": 42.86,
+            "close": 22.28,
             "score": null
           }
         }
@@ -583,7 +416,7 @@
       "name": "劲旅环境",
       "votes": 1,
       "families": [
-        "首板"
+        "趋势"
       ],
       "signals": [
         {
@@ -592,13 +425,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 32,
+          "rank": 39,
           "detail": {
             "code": "001230",
             "name": "劲旅环境",
-            "signal_close_raw": 14.74,
+            "signal_close_raw": 16.21,
             "status": "ok",
-            "gain": 0.10000000000000009,
+            "gain": 0.09972862957937556,
             "strength": 1,
             "conditions": [
               true,
@@ -609,600 +442,362 @@
         },
         {
           "name": "劲旅环境",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "001230",
-            "name": "劲旅环境",
-            "route": "待缺口",
-            "close": 14.74,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "001338",
-      "name": "永顺泰",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "永顺泰",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "001338",
-            "name": "永顺泰",
-            "route": "待缺口",
-            "close": 9.1,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "002162",
-      "name": "悦心健康",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "悦心健康",
           "family": "趋势",
           "route": "zonghe/S2_1",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "002162",
-            "name": "悦心健康",
+            "code": "001230",
+            "name": "劲旅环境",
             "route": "观察",
-            "close": 3.81,
-            "score": 14.872058
+            "close": 16.21,
+            "score": 15.639149
           }
         },
         {
-          "name": "悦心健康",
+          "name": "劲旅环境",
           "family": "趋势",
           "route": "zonghe/S2_2",
           "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "路线只执行Top1",
+          "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002162",
-            "name": "悦心健康",
+            "code": "001230",
+            "name": "劲旅环境",
             "route": "可复核",
-            "close": 3.81,
-            "score": 14.872058
+            "close": 16.21,
+            "score": 15.639149
           }
         },
         {
-          "name": "悦心健康",
+          "name": "劲旅环境",
           "family": "趋势",
           "route": "zonghe/S2_3",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "002162",
-            "name": "悦心健康",
+            "code": "001230",
+            "name": "劲旅环境",
             "route": "观察",
-            "close": 3.81,
-            "score": 14.653172
+            "close": 16.21,
+            "score": 15.257696
           }
         },
         {
-          "name": "悦心健康",
+          "name": "劲旅环境",
           "family": "趋势",
           "route": "zonghe/S2_4",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "002162",
-            "name": "悦心健康",
+            "code": "001230",
+            "name": "劲旅环境",
             "route": "观察",
-            "close": 3.81,
-            "score": 14.872058
-          }
-        },
-        {
-          "name": "悦心健康",
-          "family": "首板",
-          "route": "2j3/ma10_up_index_below",
-          "rule": "缺口[+2%, +5%]，高开幅度降序",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002162",
-            "name": "悦心健康",
-            "market": "sz",
-            "close": "3.81"
+            "close": 16.21,
+            "score": 15.639149
           }
         }
       ]
     },
     {
-      "code": "002191",
-      "name": "劲嘉股份",
+      "code": "001232",
+      "name": "嘉立创",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "劲嘉股份",
+          "name": "嘉立创",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002191",
-            "name": "劲嘉股份",
+            "code": "001232",
+            "name": "嘉立创",
             "route": "待缺口",
-            "close": 3.39,
+            "close": 188.5,
             "score": null
           }
         },
         {
-          "name": "劲嘉股份",
-          "family": "首板",
-          "route": "2j3/ma10_up_index_below",
-          "rule": "缺口[+2%, +5%]，高开幅度降序",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "002191",
-            "name": "劲嘉股份",
-            "market": "sz",
-            "close": "3.39"
-          }
-        }
-      ]
-    },
-    {
-      "code": "002432",
-      "name": "九安医疗",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "九安医疗",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002432",
-            "name": "九安医疗",
-            "route": "待缺口",
-            "close": 55.01,
-            "score": null
-          }
-        },
-        {
-          "name": "九安医疗",
+          "name": "嘉立创",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 1,
+          "rank": 2,
           "detail": {
-            "code": "002432",
-            "name": "九安医疗",
-            "close": 55.01,
-            "amount": 1810826000.0
+            "code": "001232",
+            "name": "嘉立创",
+            "close": 188.5,
+            "amount": 844629200.0
           }
         }
       ]
     },
     {
-      "code": "002599",
-      "name": "盛通股份",
+      "code": "001896",
+      "name": "豫能控股",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "盛通股份",
+          "name": "豫能控股",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002599",
-            "name": "盛通股份",
+            "code": "001896",
+            "name": "豫能控股",
             "route": "待缺口",
-            "close": 5.72,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "002623",
-      "name": "亚玛顿",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "亚玛顿",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002623",
-            "name": "亚玛顿",
-            "route": "待缺口",
-            "close": 20.34,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "600126",
-      "name": "杭钢股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "杭钢股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600126",
-            "name": "杭钢股份",
-            "route": "待缺口",
-            "close": 5.92,
+            "close": 9.37,
             "score": null
           }
         },
         {
-          "name": "杭钢股份",
+          "name": "豫能控股",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
           "rank": 6,
           "detail": {
-            "code": "600126",
-            "name": "杭钢股份",
-            "close": 5.92,
-            "amount": 737766700.0
+            "code": "001896",
+            "name": "豫能控股",
+            "close": 9.37,
+            "amount": 598741400.0
           }
         }
       ]
     },
     {
-      "code": "600149",
-      "name": "廊坊发展",
+      "code": "002010",
+      "name": "传化智联",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "廊坊发展",
+          "name": "传化智联",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "600149",
-            "name": "廊坊发展",
+            "code": "002010",
+            "name": "传化智联",
             "route": "待缺口",
-            "close": 4.31,
+            "close": 4.73,
             "score": null
           }
         },
         {
-          "name": "廊坊发展",
-          "family": "首板",
-          "route": "2j3/ma10_up_index_below",
-          "rule": "缺口[+2%, +5%]，高开幅度降序",
-          "reason": "",
-          "rank": 3,
-          "detail": {
-            "code": "600149",
-            "name": "廊坊发展",
-            "market": "sh",
-            "close": "4.31"
-          }
-        }
-      ]
-    },
-    {
-      "code": "600356",
-      "name": "恒丰纸业",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "恒丰纸业",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600356",
-            "name": "恒丰纸业",
-            "route": "待缺口",
-            "close": 12.22,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "600467",
-      "name": "好当家",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "好当家",
-          "family": "首板",
-          "route": "2j3/ma10_up_index_below",
-          "rule": "缺口[+2%, +5%]，高开幅度降序",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "600467",
-            "name": "好当家",
-            "market": "sh",
-            "close": "3.82"
-          }
-        }
-      ]
-    },
-    {
-      "code": "600571",
-      "name": "信雅达",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "信雅达",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600571",
-            "name": "信雅达",
-            "route": "待缺口",
-            "close": 11.94,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "600682",
-      "name": "南京新百",
-      "votes": 1,
-      "families": [
-        "趋势"
-      ],
-      "signals": [
-        {
-          "name": "南京新百",
+          "name": "传化智联",
           "family": "趋势",
           "route": "zonghe/S2_1",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "600682",
-            "name": "南京新百",
+            "code": "002010",
+            "name": "传化智联",
             "route": "观察",
-            "close": 5.25,
-            "score": 16.40602
+            "close": 4.73,
+            "score": 11.832573
           }
         },
         {
-          "name": "南京新百",
+          "name": "传化智联",
           "family": "趋势",
           "route": "zonghe/S2_2",
           "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "",
+          "reason": "路线只执行Top1",
           "rank": 1,
           "detail": {
-            "code": "600682",
-            "name": "南京新百",
+            "code": "002010",
+            "name": "传化智联",
             "route": "可复核",
-            "close": 5.25,
-            "score": 16.40602
+            "close": 4.73,
+            "score": 11.832573
           }
         },
         {
-          "name": "南京新百",
+          "name": "传化智联",
           "family": "趋势",
           "route": "zonghe/S2_3",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "600682",
-            "name": "南京新百",
+            "code": "002010",
+            "name": "传化智联",
             "route": "观察",
-            "close": 5.25,
-            "score": 15.893986
+            "close": 4.73,
+            "score": 12.127419
           }
         },
         {
-          "name": "南京新百",
+          "name": "传化智联",
           "family": "趋势",
           "route": "zonghe/S2_4",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "600682",
-            "name": "南京新百",
+            "code": "002010",
+            "name": "传化智联",
             "route": "观察",
-            "close": 5.25,
-            "score": 16.40602
+            "close": 4.73,
+            "score": 11.832573
+          }
+        },
+        {
+          "name": "传化智联",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 10,
+          "detail": {
+            "code": "002010",
+            "name": "传化智联",
+            "close": 4.73,
+            "amount": 414482000.0
           }
         }
       ]
     },
     {
-      "code": "600865",
-      "name": "百大集团",
+      "code": "002364",
+      "name": "中恒电气",
+      "votes": 1,
+      "families": [
+        "反包"
+      ],
+      "signals": [
+        {
+          "name": "中恒电气",
+          "family": "反包",
+          "route": "ceshi/V6",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "002364",
+            "name": "中恒电气",
+            "arm": "深跌",
+            "mean": 319556871.06650007
+          }
+        }
+      ]
+    },
+    {
+      "code": "002467",
+      "name": "二六三",
+      "votes": 1,
+      "families": [
+        "反包"
+      ],
+      "signals": [
+        {
+          "name": "二六三",
+          "family": "反包",
+          "route": "ceshi/U4",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 3,
+          "detail": {
+            "code": "002467",
+            "name": "二六三",
+            "arm": "U4b",
+            "mean": 297354650.52250004
+          }
+        }
+      ]
+    },
+    {
+      "code": "002580",
+      "name": "圣阳股份",
       "votes": 1,
       "families": [
         "量价转强"
       ],
       "signals": [
         {
-          "name": "百大集团",
+          "name": "圣阳股份",
           "family": "量价转强",
           "route": "主力捉妖",
           "rule": "优先[-2%, -1%)，其次[0%, +3%)",
           "reason": "",
-          "rank": 2,
+          "rank": 1,
           "detail": {
-            "code": "600865",
-            "name": "百大集团",
-            "turnover": 10.42,
-            "volume_lots": 391884.0,
-            "float_cap": 3678143493.282149
+            "code": "002580",
+            "name": "圣阳股份",
+            "turnover": 9.12,
+            "volume_lots": 412426.0,
+            "float_cap": 6986822039.473684
           }
         }
       ]
     },
     {
-      "code": "603091",
-      "name": "众鑫股份",
+      "code": "600173",
+      "name": "卧龙新能",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "众鑫股份",
+          "name": "卧龙新能",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "603091",
-            "name": "众鑫股份",
+            "code": "600173",
+            "name": "卧龙新能",
             "route": "待缺口",
-            "close": 43.71,
+            "close": 5.52,
             "score": null
           }
         }
       ]
     },
     {
-      "code": "603103",
-      "name": "横店影视",
+      "code": "600576",
+      "name": "祥源文旅",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "横店影视",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 13,
-          "detail": {
-            "code": "603103",
-            "name": "横店影视",
-            "close": 18.55,
-            "amount": 311762600.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603112",
-      "name": "华翔股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "华翔股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603112",
-            "name": "华翔股份",
-            "route": "待缺口",
-            "close": 21.79,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "603696",
-      "name": "安记食品",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "安记食品",
+          "name": "祥源文旅",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 31,
+          "rank": 40,
           "detail": {
-            "code": "603696",
-            "name": "安记食品",
-            "signal_close_raw": 13.06,
+            "code": "600576",
+            "name": "祥源文旅",
+            "signal_close_raw": 5.63,
             "status": "ok",
-            "gain": 0.10025273799494538,
+            "gain": 0.09960937500000022,
             "strength": 1,
             "conditions": [
               true,
@@ -1212,222 +807,375 @@
           }
         },
         {
-          "name": "安记食品",
+          "name": "祥源文旅",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "603696",
-            "name": "安记食品",
+            "code": "600576",
+            "name": "祥源文旅",
             "route": "待缺口",
-            "close": 13.06,
+            "close": 5.63,
             "score": null
           }
         },
         {
-          "name": "安记食品",
+          "name": "祥源文旅",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 10,
+          "rank": 9,
           "detail": {
-            "code": "603696",
-            "name": "安记食品",
-            "close": 13.06,
-            "amount": 404874500.0
+            "code": "600576",
+            "name": "祥源文旅",
+            "close": 5.63,
+            "amount": 441098100.0
           }
         }
       ]
     },
     {
-      "code": "605011",
-      "name": "杭州热电",
+      "code": "600726",
+      "name": "华电能源",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "杭州热电",
+          "name": "华电能源",
           "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 1,
+          "rank": 4,
           "detail": {
-            "code": "605011",
-            "name": "杭州热电",
-            "route": "待缺口",
-            "close": 15.96,
-            "score": null
+            "code": "600726",
+            "name": "华电能源",
+            "close": 4.6,
+            "amount": 823269500.0
           }
         }
       ]
     },
     {
-      "code": "605258",
-      "name": "协和电子",
+      "code": "600821",
+      "name": "金开新能",
       "votes": 1,
       "families": [
         "首板"
       ],
       "signals": [
         {
-          "name": "协和电子",
+          "name": "金开新能",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "605258",
-            "name": "协和电子",
+            "code": "600821",
+            "name": "金开新能",
             "route": "待缺口",
-            "close": 39.37,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "605378",
-      "name": "野马电池",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "野马电池",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "605378",
-            "name": "野马电池",
-            "route": "待缺口",
-            "close": 17.04,
+            "close": 5.4,
             "score": null
           }
         },
         {
-          "name": "野马电池",
+          "name": "金开新能",
           "family": "首板",
           "route": "首板最低缺口Top1（PTrade版）",
           "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 12,
+          "rank": 8,
           "detail": {
-            "code": "605378",
-            "name": "野马电池",
-            "close": 17.04,
-            "amount": 311874500.0
+            "code": "600821",
+            "name": "金开新能",
+            "close": 5.4,
+            "amount": 457611500.0
           }
         }
       ]
     },
     {
-      "code": "688785",
-      "name": "恒运昌",
+      "code": "601633",
+      "name": "长城汽车",
       "votes": 1,
       "families": [
-        "机构"
+        "首板"
       ],
       "signals": [
         {
-          "name": "恒运昌",
-          "family": "机构",
-          "route": "top/LH",
-          "rule": "开盘避开涨跌停及停牌",
+          "name": "长城汽车",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 5,
+          "detail": {
+            "code": "601633",
+            "name": "长城汽车",
+            "close": 12.78,
+            "amount": 729218800.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "603158",
+      "name": "腾龙股份",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "腾龙股份",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "603158",
+            "name": "腾龙股份",
+            "route": "待缺口",
+            "close": 9.17,
+            "score": null
+          }
+        }
+      ]
+    },
+    {
+      "code": "603169",
+      "name": "兰石重装",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "兰石重装",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "603169",
+            "name": "兰石重装",
+            "route": "待缺口",
+            "close": 6.29,
+            "score": null
+          }
+        }
+      ]
+    },
+    {
+      "code": "603230",
+      "name": "内蒙新华",
+      "votes": 1,
+      "families": [
+        "量价转强"
+      ],
+      "signals": [
+        {
+          "name": "内蒙新华",
+          "family": "量价转强",
+          "route": "主力捉妖",
+          "rule": "优先[-2%, -1%)，其次[0%, +3%)",
           "reason": "",
           "rank": 2,
           "detail": {
-            "date": "2026-12-11",
-            "code": "688785",
-            "name": "恒运昌",
-            "close": 323.6,
-            "gain_pct": 8.8939,
-            "trade_id": "100463130",
-            "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
-            "qualifying_amount_yuan": 209609090.29,
-            "reason": "institution_buy_sum_gt20m",
-            "n3_tag": "前一交易日已入基础池",
-            "volume_tag": "符合量价",
-            "volume_ratio_20": 1.9105188944668794,
-            "low_multiple_120": 1.8170587904991855
+            "code": "603230",
+            "name": "内蒙新华",
+            "turnover": 8.52,
+            "volume_lots": 301120.0,
+            "float_cap": 3428244131.455399
           }
         }
       ]
     },
     {
-      "code": "000030",
-      "name": "富奥股份",
-      "votes": 0,
-      "families": [],
+      "code": "603307",
+      "name": "扬州金泉",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
       "signals": [
         {
-          "name": "富奥股份",
+          "name": "扬州金泉",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "603307",
+            "name": "扬州金泉",
+            "route": "待缺口",
+            "close": 24.81,
+            "score": null
+          }
+        }
+      ]
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "五洲新春",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 4,
+          "detail": {
+            "code": "603667",
+            "name": "五洲新春",
+            "signal_close_raw": 61.04,
+            "status": "ok",
+            "gain": 0.10001802126509274,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        },
+        {
+          "name": "五洲新春",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "603667",
+            "name": "五洲新春",
+            "route": "待缺口",
+            "close": 61.04,
+            "score": null
+          }
+        }
+      ]
+    },
+    {
+      "code": "603915",
+      "name": "国茂股份",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "国茂股份",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "603915",
+            "name": "国茂股份",
+            "route": "待缺口",
+            "close": 17.6,
+            "score": null
+          }
+        },
+        {
+          "name": "国茂股份",
           "family": "趋势",
           "route": "zonghe/S2_1",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "000030",
-            "name": "富奥股份",
+            "code": "603915",
+            "name": "国茂股份",
             "route": "观察",
-            "close": 4.08,
-            "score": 15.266515
+            "close": 17.6,
+            "score": 12.12793
           }
         },
         {
-          "name": "富奥股份",
+          "name": "国茂股份",
           "family": "趋势",
           "route": "zonghe/S2_2",
           "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "路线只执行Top1",
           "rank": 1,
           "detail": {
-            "code": "000030",
-            "name": "富奥股份",
+            "code": "603915",
+            "name": "国茂股份",
             "route": "可复核",
-            "close": 4.08,
-            "score": 15.266515
+            "close": 17.6,
+            "score": 12.12793
           }
         },
         {
-          "name": "富奥股份",
+          "name": "国茂股份",
           "family": "趋势",
           "route": "zonghe/S2_3",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "000030",
-            "name": "富奥股份",
+            "code": "603915",
+            "name": "国茂股份",
             "route": "观察",
-            "close": 4.08,
-            "score": 14.997284
+            "close": 17.6,
+            "score": 12.685241
           }
         },
         {
-          "name": "富奥股份",
+          "name": "国茂股份",
           "family": "趋势",
           "route": "zonghe/S2_4",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "000030",
-            "name": "富奥股份",
+            "code": "603915",
+            "name": "国茂股份",
             "route": "观察",
-            "close": 4.08,
-            "score": 15.266515
+            "close": 17.6,
+            "score": 12.12793
+          }
+        }
+      ]
+    },
+    {
+      "code": "605068",
+      "name": "明新旭腾",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "明新旭腾",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "605068",
+            "name": "明新旭腾",
+            "route": "待缺口",
+            "close": 18.83,
+            "score": null
           }
         }
       ]
@@ -1444,75 +1192,17 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 16,
+          "rank": 57,
           "detail": {
             "code": "000039",
             "name": "中集集团",
-            "signal_close_raw": 9.99,
+            "signal_close_raw": 10.4,
             "status": "ok",
-            "gain": 0.0183486238532109,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "000070",
-      "name": "特发信息",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "特发信息",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 43,
-          "detail": {
-            "code": "000070",
-            "name": "特发信息",
-            "signal_close_raw": 12.63,
-            "status": "ok",
-            "gain": 0.039506172839506304,
+            "gain": 0.041041041041041115,
             "strength": 1,
             "conditions": [
-              true,
               false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "000417",
-      "name": "合百集团",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "合百集团",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 26,
-          "detail": {
-            "code": "000417",
-            "name": "合百集团",
-            "signal_close_raw": 6.55,
-            "status": "ok",
-            "gain": 0.001529051987767538,
-            "strength": 2,
-            "conditions": [
               false,
-              true,
               true
             ]
           }
@@ -1520,28 +1210,28 @@
       ]
     },
     {
-      "code": "000525",
-      "name": "红太阳",
+      "code": "000400",
+      "name": "许继电气",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "红太阳",
+          "name": "许继电气",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 7,
+          "rank": 82,
           "detail": {
-            "code": "000525",
-            "name": "红太阳",
-            "signal_close_raw": 6.15,
+            "code": "000400",
+            "name": "许继电气",
+            "signal_close_raw": 27.2,
             "status": "ok",
-            "gain": 0.10017889087656529,
-            "strength": 2,
+            "gain": 0.014168530947054503,
+            "strength": 1,
             "conditions": [
               false,
-              true,
+              false,
               true
             ]
           }
@@ -1549,24 +1239,88 @@
       ]
     },
     {
-      "code": "000530",
-      "name": "冰山冷热",
+      "code": "000415",
+      "name": "渤海租赁",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "冰山冷热",
+          "name": "渤海租赁",
           "family": "趋势",
-          "route": "zonghe/HGB",
-          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
-          "reason": "门控关闭",
-          "rank": 1,
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 50,
           "detail": {
-            "code": "000530",
-            "name": "冰山冷热",
-            "route": "仅观察",
-            "close": 12.89,
-            "score": 0.020787
+            "code": "000415",
+            "name": "渤海租赁",
+            "signal_close_raw": 4.99,
+            "status": "ok",
+            "gain": 0.05720338983050888,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "东阿阿胶",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 85,
+          "detail": {
+            "code": "000423",
+            "name": "东阿阿胶",
+            "signal_close_raw": 54.4,
+            "status": "ok",
+            "gain": 0.01209302325581385,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000538",
+      "name": "云南白药",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "云南白药",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 83,
+          "detail": {
+            "code": "000538",
+            "name": "云南白药",
+            "signal_close_raw": 58.44,
+            "status": "ok",
+            "gain": 0.013176144244105403,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
           }
         }
       ]
@@ -1583,19 +1337,87 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 53,
+          "rank": 68,
           "detail": {
             "code": "000625",
             "name": "长安汽车",
-            "signal_close_raw": 6.58,
+            "signal_close_raw": 6.76,
             "status": "ok",
-            "gain": 0.023328149300155587,
+            "gain": 0.027355623100303816,
             "strength": 1,
             "conditions": [
               true,
               false,
               false
             ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "西安饮食",
+          "family": "趋势",
+          "route": "zonghe/S2_1",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "000721",
+            "name": "西安饮食",
+            "route": "观察",
+            "close": 10.05,
+            "score": 14.543304
+          }
+        },
+        {
+          "name": "西安饮食",
+          "family": "趋势",
+          "route": "zonghe/S2_2",
+          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "路线只执行Top1",
+          "rank": 1,
+          "detail": {
+            "code": "000721",
+            "name": "西安饮食",
+            "route": "可复核",
+            "close": 10.05,
+            "score": 14.543304
+          }
+        },
+        {
+          "name": "西安饮食",
+          "family": "趋势",
+          "route": "zonghe/S2_3",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "000721",
+            "name": "西安饮食",
+            "route": "观察",
+            "close": 10.05,
+            "score": 15.281151
+          }
+        },
+        {
+          "name": "西安饮食",
+          "family": "趋势",
+          "route": "zonghe/S2_4",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "000721",
+            "name": "西安饮食",
+            "route": "观察",
+            "close": 10.05,
+            "score": 14.543304
           }
         }
       ]
@@ -1612,17 +1434,17 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 62,
+          "rank": 24,
           "detail": {
             "code": "000729",
             "name": "燕京啤酒",
-            "signal_close_raw": 12.83,
+            "signal_close_raw": 13.1,
             "status": "ok",
-            "gain": 0.00864779874213828,
-            "strength": 1,
+            "gain": 0.021044427123928067,
+            "strength": 2,
             "conditions": [
               false,
-              false,
+              true,
               true
             ]
           }
@@ -1630,79 +1452,32 @@
       ]
     },
     {
-      "code": "000812",
-      "name": "陕西金叶",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "陕西金叶",
-          "family": "趋势",
-          "route": "zonghe/S2_1",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "000812",
-            "name": "陕西金叶",
-            "route": "观察",
-            "close": 4.07,
-            "score": 15.488207
-          }
-        },
-        {
-          "name": "陕西金叶",
-          "family": "趋势",
-          "route": "zonghe/S2_2",
-          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "路线只执行Top1",
-          "rank": 1,
-          "detail": {
-            "code": "000812",
-            "name": "陕西金叶",
-            "route": "可复核",
-            "close": 4.07,
-            "score": 15.488207
-          }
-        },
-        {
-          "name": "陕西金叶",
-          "family": "趋势",
-          "route": "zonghe/S2_3",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "000812",
-            "name": "陕西金叶",
-            "route": "观察",
-            "close": 4.07,
-            "score": 13.729047
-          }
-        },
-        {
-          "name": "陕西金叶",
-          "family": "趋势",
-          "route": "zonghe/S2_4",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "000812",
-            "name": "陕西金叶",
-            "route": "观察",
-            "close": 4.07,
-            "score": 15.488207
-          }
-        }
-      ]
-    },
-    {
       "code": "000888",
-      "name": "峨眉山A",
+      "name": "峨眉山Ａ",
       "votes": 0,
       "families": [],
       "signals": [
+        {
+          "name": "峨眉山Ａ",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 3,
+          "detail": {
+            "code": "000888",
+            "name": "峨眉山Ａ",
+            "signal_close_raw": 15.04,
+            "status": "ok",
+            "gain": 0.04299583911234395,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
         {
           "name": "峨眉山A",
           "family": "趋势",
@@ -1714,8 +1489,66 @@
             "code": "000888",
             "name": "峨眉山A",
             "route": "仅观察",
-            "close": 14.42,
-            "score": 0.034657
+            "close": 15.04,
+            "score": 0.022871
+          }
+        }
+      ]
+    },
+    {
+      "code": "000895",
+      "name": "双汇发展",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "双汇发展",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 10,
+          "detail": {
+            "code": "000895",
+            "name": "双汇发展",
+            "signal_close_raw": 27.94,
+            "status": "ok",
+            "gain": 0.04214845207012319,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000902",
+      "name": "新洋丰",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "新洋丰",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 87,
+          "detail": {
+            "code": "000902",
+            "name": "新洋丰",
+            "signal_close_raw": 15.32,
+            "status": "ok",
+            "gain": 0.011221122112211157,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
           }
         }
       ]
@@ -1732,13 +1565,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 23,
+          "rank": 21,
           "detail": {
             "code": "000999",
             "name": "华润三九",
-            "signal_close_raw": 27.0,
+            "signal_close_raw": 27.61,
             "status": "ok",
-            "gain": 0.007086907870197834,
+            "gain": 0.022592592592592498,
             "strength": 2,
             "conditions": [
               false,
@@ -1761,13 +1594,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 36,
+          "rank": 43,
           "detail": {
             "code": "001258",
             "name": "立新能源",
-            "signal_close_raw": 8.43,
+            "signal_close_raw": 9.04,
             "status": "ok",
-            "gain": 0.05506883604505619,
+            "gain": 0.07236061684460227,
             "strength": 1,
             "conditions": [
               true,
@@ -1779,24 +1612,24 @@
       ]
     },
     {
-      "code": "001270",
-      "name": "铖昌科技",
+      "code": "002015",
+      "name": "协鑫能科",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "铖昌科技",
+          "name": "协鑫能科",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 35,
+          "rank": 58,
           "detail": {
-            "code": "001270",
-            "name": "铖昌科技",
-            "signal_close_raw": 89.95,
+            "code": "002015",
+            "name": "协鑫能科",
+            "signal_close_raw": 12.47,
             "status": "ok",
-            "gain": 0.05798635615149372,
+            "gain": 0.039166666666666794,
             "strength": 1,
             "conditions": [
               true,
@@ -1808,58 +1641,58 @@
       ]
     },
     {
-      "code": "001328",
-      "name": "登康口腔",
+      "code": "002045",
+      "name": "国光电器",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "登康口腔",
+          "name": "国光电器",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 57,
+          "rank": 65,
           "detail": {
-            "code": "001328",
-            "name": "登康口腔",
-            "signal_close_raw": 38.97,
+            "code": "002045",
+            "name": "国光电器",
+            "signal_close_raw": 9.84,
             "status": "ok",
-            "gain": 0.01352405721716532,
+            "gain": 0.030366492146596702,
             "strength": 1,
             "conditions": [
+              true,
               false,
-              false,
-              true
+              false
             ]
           }
         }
       ]
     },
     {
-      "code": "002043",
-      "name": "兔 宝 宝",
+      "code": "002120",
+      "name": "韵达股份",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "兔 宝 宝",
+          "name": "韵达股份",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 12,
+          "rank": 72,
           "detail": {
-            "code": "002043",
-            "name": "兔 宝 宝",
-            "signal_close_raw": 14.68,
+            "code": "002120",
+            "name": "韵达股份",
+            "signal_close_raw": 6.19,
             "status": "ok",
-            "gain": 0.0359915314043755,
-            "strength": 2,
+            "gain": 0.024834437086092676,
+            "strength": 1,
             "conditions": [
-              false,
               true,
-              true
+              false,
+              false
             ]
           }
         }
@@ -1877,17 +1710,17 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 1,
+          "rank": 90,
           "detail": {
             "code": "002223",
             "name": "鱼跃医疗",
-            "signal_close_raw": 30.77,
+            "signal_close_raw": 30.94,
             "status": "ok",
-            "gain": 0.04517663043478248,
-            "strength": 3,
+            "gain": 0.005524861878453136,
+            "strength": 1,
             "conditions": [
-              true,
-              true,
+              false,
+              false,
               true
             ]
           }
@@ -1906,18 +1739,105 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 3,
+          "rank": 22,
           "detail": {
             "code": "002270",
             "name": "华明装备",
-            "signal_close_raw": 20.59,
+            "signal_close_raw": 21.03,
             "status": "ok",
-            "gain": 0.03832576903681306,
-            "strength": 3,
+            "gain": 0.021369596891695153,
+            "strength": 2,
             "conditions": [
-              true,
+              false,
               true,
               true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002300",
+      "name": "太阳电缆",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "太阳电缆",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 61,
+          "detail": {
+            "code": "002300",
+            "name": "太阳电缆",
+            "signal_close_raw": 7.05,
+            "status": "ok",
+            "gain": 0.03676470588235303,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002304",
+      "name": "洋河股份",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "洋河股份",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 13,
+          "detail": {
+            "code": "002304",
+            "name": "洋河股份",
+            "signal_close_raw": 39.9,
+            "status": "ok",
+            "gain": 0.035019455252918386,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002307",
+      "name": "北新路桥",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "北新路桥",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 54,
+          "detail": {
+            "code": "002307",
+            "name": "北新路桥",
+            "signal_close_raw": 2.73,
+            "status": "ok",
+            "gain": 0.04597701149425282,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
             ]
           }
         }
@@ -1935,13 +1855,42 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 37,
+          "rank": 53,
           "detail": {
             "code": "002365",
             "name": "永安药业",
-            "signal_close_raw": 11.88,
+            "signal_close_raw": 12.45,
             "status": "ok",
-            "gain": 0.05225863596102753,
+            "gain": 0.04797979797979757,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002425",
+      "name": "凯撒文化",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "凯撒文化",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 74,
+          "detail": {
+            "code": "002425",
+            "name": "凯撒文化",
+            "signal_close_raw": 2.97,
+            "status": "ok",
+            "gain": 0.024137931034482696,
             "strength": 1,
             "conditions": [
               true,
@@ -1964,13 +1913,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 28,
+          "rank": 32,
           "detail": {
             "code": "002557",
             "name": "洽洽食品",
-            "signal_close_raw": 22.97,
+            "signal_close_raw": 23.08,
             "status": "ok",
-            "gain": 0.0,
+            "gain": 0.004788855028297734,
             "strength": 2,
             "conditions": [
               false,
@@ -1982,53 +1931,82 @@
       ]
     },
     {
-      "code": "002568",
-      "name": "百润股份",
+      "code": "002558",
+      "name": "巨人网络",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "百润股份",
+          "name": "巨人网络",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 27,
+          "rank": 77,
           "detail": {
-            "code": "002568",
-            "name": "百润股份",
-            "signal_close_raw": 20.09,
+            "code": "002558",
+            "name": "巨人网络",
+            "signal_close_raw": 19.65,
             "status": "ok",
-            "gain": 0.0004980079681278227,
-            "strength": 2,
+            "gain": 0.020779220779220786,
+            "strength": 1,
             "conditions": [
-              false,
               true,
-              true
+              false,
+              false
             ]
           }
         }
       ]
     },
     {
-      "code": "002580",
-      "name": "圣阳股份",
+      "code": "002594",
+      "name": "比亚迪",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "圣阳股份",
+          "name": "比亚迪",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 40,
+          "rank": 51,
           "detail": {
-            "code": "002580",
-            "name": "圣阳股份",
-            "signal_close_raw": 15.45,
+            "code": "002594",
+            "name": "比亚迪",
+            "signal_close_raw": 77.15,
             "status": "ok",
-            "gain": 0.04462474645030423,
+            "gain": 0.05166303162486385,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002603",
+      "name": "以岭药业",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "以岭药业",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 59,
+          "detail": {
+            "code": "002603",
+            "name": "以岭药业",
+            "signal_close_raw": 15.97,
+            "status": "ok",
+            "gain": 0.039037085230969604,
             "strength": 1,
             "conditions": [
               true,
@@ -2051,105 +2029,18 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 44,
+          "rank": 14,
           "detail": {
             "code": "002612",
             "name": "朗姿股份",
-            "signal_close_raw": 18.25,
+            "signal_close_raw": 18.88,
             "status": "ok",
-            "gain": 0.03752131893121091,
-            "strength": 1,
+            "gain": 0.034520547945205315,
+            "strength": 2,
             "conditions": [
+              false,
               true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002708",
-      "name": "光洋股份",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "光洋股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 41,
-          "detail": {
-            "code": "002708",
-            "name": "光洋股份",
-            "signal_close_raw": 30.44,
-            "status": "ok",
-            "gain": 0.042465753424657526,
-            "strength": 1,
-            "conditions": [
-              false,
-              false,
               true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002862",
-      "name": "实丰文化",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "实丰文化",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 49,
-          "detail": {
-            "code": "002862",
-            "name": "实丰文化",
-            "signal_close_raw": 11.85,
-            "status": "ok",
-            "gain": 0.031331592689294974,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002866",
-      "name": "传艺科技",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "传艺科技",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 47,
-          "detail": {
-            "code": "002866",
-            "name": "传艺科技",
-            "signal_close_raw": 12.3,
-            "status": "ok",
-            "gain": 0.03187919463087252,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
             ]
           }
         }
@@ -2167,13 +2058,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 13,
+          "rank": 7,
           "detail": {
             "code": "002867",
             "name": "周大生",
-            "signal_close_raw": 12.83,
+            "signal_close_raw": 13.52,
             "status": "ok",
-            "gain": 0.032180209171359664,
+            "gain": 0.05378020265003891,
             "strength": 2,
             "conditions": [
               false,
@@ -2185,24 +2076,24 @@
       ]
     },
     {
-      "code": "002891",
-      "name": "中宠股份",
+      "code": "002920",
+      "name": "德赛西威",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "中宠股份",
+          "name": "德赛西威",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 48,
+          "rank": 41,
           "detail": {
-            "code": "002891",
-            "name": "中宠股份",
-            "signal_close_raw": 26.61,
+            "code": "002920",
+            "name": "德赛西威",
+            "signal_close_raw": 78.69,
             "status": "ok",
-            "gain": 0.03139534883720918,
+            "gain": 0.08254230293025189,
             "strength": 1,
             "conditions": [
               true,
@@ -2214,58 +2105,58 @@
       ]
     },
     {
-      "code": "002946",
-      "name": "新乳业",
+      "code": "002922",
+      "name": "伊戈尔",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "新乳业",
+          "name": "伊戈尔",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 65,
+          "rank": 42,
           "detail": {
-            "code": "002946",
-            "name": "新乳业",
-            "signal_close_raw": 19.26,
+            "code": "002922",
+            "name": "伊戈尔",
+            "signal_close_raw": 20.67,
             "status": "ok",
-            "gain": 0.006795608991113644,
+            "gain": 0.07376623376623392,
             "strength": 1,
             "conditions": [
+              true,
               false,
-              false,
-              true
+              false
             ]
           }
         }
       ]
     },
     {
-      "code": "002956",
-      "name": "西麦食品",
+      "code": "002928",
+      "name": "华夏航空",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "西麦食品",
+          "name": "华夏航空",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 39,
+          "rank": 49,
           "detail": {
-            "code": "002956",
-            "name": "西麦食品",
-            "signal_close_raw": 22.23,
+            "code": "002928",
+            "name": "华夏航空",
+            "signal_close_raw": 7.04,
             "status": "ok",
-            "gain": 0.04759660697455237,
+            "gain": 0.05864661654135328,
             "strength": 1,
             "conditions": [
+              true,
               false,
-              false,
-              true
+              false
             ]
           }
         }
@@ -2283,18 +2174,47 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 11,
+          "rank": 89,
           "detail": {
             "code": "003010",
             "name": "若羽臣",
-            "signal_close_raw": 34.38,
+            "signal_close_raw": 34.57,
             "status": "ok",
-            "gain": 0.046575342465753566,
-            "strength": 2,
+            "gain": 0.005526468877254054,
+            "strength": 1,
             "conditions": [
               false,
-              true,
+              false,
               true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "003019",
+      "name": "宸展光电",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "宸展光电",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 48,
+          "detail": {
+            "code": "003019",
+            "name": "宸展光电",
+            "signal_close_raw": 24.9,
+            "status": "ok",
+            "gain": 0.06002554278416361,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
             ]
           }
         }
@@ -2317,35 +2237,151 @@
             "code": "003029",
             "name": "吉大正元",
             "route": "仅观察",
-            "close": 25.91,
-            "score": 0.020419
+            "close": 24.27,
+            "score": 0.020705
           }
         }
       ]
     },
     {
-      "code": "600060",
-      "name": "海信视像",
+      "code": "003032",
+      "name": "传智教育",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "海信视像",
+          "name": "传智教育",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 61,
+          "rank": 62,
           "detail": {
-            "code": "600060",
-            "name": "海信视像",
-            "signal_close_raw": 29.78,
+            "code": "003032",
+            "name": "传智教育",
+            "signal_close_raw": 10.02,
             "status": "ok",
-            "gain": 0.009491525423728886,
+            "gain": 0.03619441571871773,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600009",
+      "name": "上海机场",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "上海机场",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 88,
+          "detail": {
+            "code": "600009",
+            "name": "上海机场",
+            "signal_close_raw": 25.3,
+            "status": "ok",
+            "gain": 0.008369868473495412,
             "strength": 1,
             "conditions": [
               false,
               false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600021",
+      "name": "上海电力",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "上海电力",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 70,
+          "detail": {
+            "code": "600021",
+            "name": "上海电力",
+            "signal_close_raw": 11.01,
+            "status": "ok",
+            "gain": 0.026095060577819185,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600085",
+      "name": "同仁堂",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "同仁堂",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 11,
+          "detail": {
+            "code": "600085",
+            "name": "同仁堂",
+            "signal_close_raw": 25.75,
+            "status": "ok",
+            "gain": 0.03914447134786103,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600115",
+      "name": "中国东航",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国东航",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 15,
+          "detail": {
+            "code": "600115",
+            "name": "中国东航",
+            "signal_close_raw": 3.7,
+            "status": "ok",
+            "gain": 0.033519553072625774,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
               true
             ]
           }
@@ -2364,13 +2400,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 21,
+          "rank": 26,
           "detail": {
             "code": "600132",
             "name": "重庆啤酒",
-            "signal_close_raw": 44.96,
+            "signal_close_raw": 45.84,
             "status": "ok",
-            "gain": 0.009883198562443685,
+            "gain": 0.019572953736654908,
             "strength": 2,
             "conditions": [
               false,
@@ -2382,24 +2418,82 @@
       ]
     },
     {
-      "code": "600258",
-      "name": "首旅酒店",
+      "code": "600177",
+      "name": "雅戈尔",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "首旅酒店",
+          "name": "雅戈尔",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 8,
+          "detail": {
+            "code": "600177",
+            "name": "雅戈尔",
+            "signal_close_raw": 9.8,
+            "status": "ok",
+            "gain": 0.05263157894736814,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "广汇能源",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 75,
+          "detail": {
+            "code": "600256",
+            "name": "广汇能源",
+            "signal_close_raw": 7.41,
+            "status": "ok",
+            "gain": 0.022068965517241468,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600285",
+      "name": "羚锐制药",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "羚锐制药",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
           "rank": 19,
           "detail": {
-            "code": "600258",
-            "name": "首旅酒店",
-            "signal_close_raw": 15.06,
+            "code": "600285",
+            "name": "羚锐制药",
+            "signal_close_raw": 26.9,
             "status": "ok",
-            "gain": 0.013458950201884257,
+            "gain": 0.026717557251908497,
             "strength": 2,
             "conditions": [
               false,
@@ -2411,58 +2505,29 @@
       ]
     },
     {
-      "code": "600271",
-      "name": "航天信息",
+      "code": "600299",
+      "name": "安迪苏",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "航天信息",
+          "name": "安迪苏",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 42,
+          "rank": 78,
           "detail": {
-            "code": "600271",
-            "name": "航天信息",
-            "signal_close_raw": 7.2,
+            "code": "600299",
+            "name": "安迪苏",
+            "signal_close_raw": 8.73,
             "status": "ok",
-            "gain": 0.04046242774566511,
+            "gain": 0.019859813084112332,
             "strength": 1,
             "conditions": [
-              true,
               false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "600272",
-      "name": "开开实业",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "开开实业",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 34,
-          "detail": {
-            "code": "600272",
-            "name": "开开实业",
-            "signal_close_raw": 12.47,
-            "status": "ok",
-            "gain": 0.06218057921635434,
-            "strength": 1,
-            "conditions": [
-              true,
               false,
-              false
+              true
             ]
           }
         }
@@ -2480,13 +2545,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 56,
+          "rank": 73,
           "detail": {
             "code": "600312",
             "name": "平高电气",
-            "signal_close_raw": 24.74,
+            "signal_close_raw": 25.35,
             "status": "ok",
-            "gain": 0.01810699588477349,
+            "gain": 0.024656426839126944,
             "strength": 1,
             "conditions": [
               false,
@@ -2498,24 +2563,140 @@
       ]
     },
     {
-      "code": "600519",
-      "name": "贵州茅台",
+      "code": "600396",
+      "name": "华电辽能",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "贵州茅台",
+          "name": "华电辽能",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 59,
+          "rank": 38,
           "detail": {
-            "code": "600519",
-            "name": "贵州茅台",
-            "signal_close_raw": 1542.0,
+            "code": "600396",
+            "name": "华电辽能",
+            "signal_close_raw": 10.13,
             "status": "ok",
-            "gain": 0.010802873774188537,
+            "gain": 0.09989142236699244,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600398",
+      "name": "海澜之家",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "海澜之家",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 9,
+          "detail": {
+            "code": "600398",
+            "name": "海澜之家",
+            "signal_close_raw": 7.12,
+            "status": "ok",
+            "gain": 0.05014749262536866,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600403",
+      "name": "大有能源",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "大有能源",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 69,
+          "detail": {
+            "code": "600403",
+            "name": "大有能源",
+            "signal_close_raw": 5.4,
+            "status": "ok",
+            "gain": 0.026615969581749388,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600408",
+      "name": "安泰集团",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "安泰集团",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 47,
+          "detail": {
+            "code": "600408",
+            "name": "安泰集团",
+            "signal_close_raw": 3.79,
+            "status": "ok",
+            "gain": 0.06162464985994398,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600419",
+      "name": "天润乳业",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "天润乳业",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 80,
+          "detail": {
+            "code": "600419",
+            "name": "天润乳业",
+            "signal_close_raw": 10.18,
+            "status": "ok",
+            "gain": 0.015968063872255467,
             "strength": 1,
             "conditions": [
               false,
@@ -2527,24 +2708,82 @@
       ]
     },
     {
-      "code": "600535",
-      "name": "天士力",
+      "code": "600436",
+      "name": "片仔癀",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "天士力",
+          "name": "片仔癀",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 68,
+          "rank": 12,
           "detail": {
-            "code": "600535",
-            "name": "天士力",
-            "signal_close_raw": 15.04,
+            "code": "600436",
+            "name": "片仔癀",
+            "signal_close_raw": 145.9,
             "status": "ok",
-            "gain": 0.0019986675549632515,
+            "gain": 0.037621790768792795,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600438",
+      "name": "通威股份",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "通威股份",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 55,
+          "detail": {
+            "code": "600438",
+            "name": "通威股份",
+            "signal_close_raw": 11.95,
+            "status": "ok",
+            "gain": 0.045494313210848514,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "600511",
+      "name": "国药股份",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "国药股份",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 79,
+          "detail": {
+            "code": "600511",
+            "name": "国药股份",
+            "signal_close_raw": 29.51,
+            "status": "ok",
+            "gain": 0.016884906960716872,
             "strength": 1,
             "conditions": [
               false,
@@ -2556,24 +2795,24 @@
       ]
     },
     {
-      "code": "600570",
-      "name": "恒生电子",
+      "code": "600566",
+      "name": "济川药业",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "恒生电子",
+          "name": "济川药业",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 20,
+          "rank": 5,
           "detail": {
-            "code": "600570",
-            "name": "恒生电子",
-            "signal_close_raw": 23.9,
+            "code": "600566",
+            "name": "济川药业",
+            "signal_close_raw": 33.79,
             "status": "ok",
-            "gain": 0.012282930961456717,
+            "gain": 0.07508749602290798,
             "strength": 2,
             "conditions": [
               false,
@@ -2596,16 +2835,16 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 5,
+          "rank": 34,
           "detail": {
             "code": "600582",
             "name": "天地科技",
-            "signal_close_raw": 5.58,
+            "signal_close_raw": 5.6,
             "status": "ok",
-            "gain": 0.029520295202952074,
-            "strength": 3,
+            "gain": 0.0035842293906811484,
+            "strength": 2,
             "conditions": [
-              true,
+              false,
               true,
               true
             ]
@@ -2625,13 +2864,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 18,
+          "rank": 29,
           "detail": {
             "code": "600583",
             "name": "海油工程",
-            "signal_close_raw": 7.32,
+            "signal_close_raw": 7.4,
             "status": "ok",
-            "gain": 0.013850415512465464,
+            "gain": 0.01092896174863367,
             "strength": 2,
             "conditions": [
               false,
@@ -2643,24 +2882,24 @@
       ]
     },
     {
-      "code": "600598",
-      "name": "北大荒",
+      "code": "600633",
+      "name": "浙数文化",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "北大荒",
+          "name": "浙数文化",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 50,
+          "rank": 56,
           "detail": {
-            "code": "600598",
-            "name": "北大荒",
-            "signal_close_raw": 13.29,
+            "code": "600633",
+            "name": "浙数文化",
+            "signal_close_raw": 10.18,
             "status": "ok",
-            "gain": 0.03023255813953485,
+            "gain": 0.045174537987679564,
             "strength": 1,
             "conditions": [
               true,
@@ -2672,29 +2911,29 @@
       ]
     },
     {
-      "code": "600600",
-      "name": "青岛啤酒",
+      "code": "600637",
+      "name": "东方明珠",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "青岛啤酒",
+          "name": "东方明珠",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 22,
+          "rank": 71,
           "detail": {
-            "code": "600600",
-            "name": "青岛啤酒",
-            "signal_close_raw": 59.39,
+            "code": "600637",
+            "name": "东方明珠",
+            "signal_close_raw": 8.01,
             "status": "ok",
-            "gain": 0.007122265558758389,
-            "strength": 2,
+            "gain": 0.025608194622279035,
+            "strength": 1,
             "conditions": [
-              false,
               true,
-              true
+              false,
+              false
             ]
           }
         }
@@ -2712,42 +2951,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 6,
+          "rank": 33,
           "detail": {
             "code": "600642",
             "name": "申能股份",
-            "signal_close_raw": 9.92,
+            "signal_close_raw": 9.96,
             "status": "ok",
-            "gain": 0.020576131687242816,
-            "strength": 3,
-            "conditions": [
-              true,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "600690",
-      "name": "海尔智家",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "海尔智家",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 8,
-          "detail": {
-            "code": "600690",
-            "name": "海尔智家",
-            "signal_close_raw": 23.86,
-            "status": "ok",
-            "gain": 0.053421633554084025,
+            "gain": 0.0040322580645162365,
             "strength": 2,
             "conditions": [
               false,
@@ -2759,51 +2969,28 @@
       ]
     },
     {
-      "code": "600712",
-      "name": "南宁百货",
+      "code": "600702",
+      "name": "舍得酒业",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "南宁百货",
-          "family": "趋势",
-          "route": "zonghe/S2_3",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "600712",
-            "name": "南宁百货",
-            "route": "观察",
-            "close": 5.12,
-            "score": 13.153045
-          }
-        }
-      ]
-    },
-    {
-      "code": "600754",
-      "name": "锦江酒店",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "锦江酒店",
+          "name": "舍得酒业",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 63,
+          "rank": 27,
           "detail": {
-            "code": "600754",
-            "name": "锦江酒店",
-            "signal_close_raw": 23.5,
+            "code": "600702",
+            "name": "舍得酒业",
+            "signal_close_raw": 34.66,
             "status": "ok",
-            "gain": 0.007718696397941427,
-            "strength": 1,
+            "gain": 0.014043300175541118,
+            "strength": 2,
             "conditions": [
               false,
-              false,
+              true,
               true
             ]
           }
@@ -2811,58 +2998,29 @@
       ]
     },
     {
-      "code": "600803",
-      "name": "新奥股份",
+      "code": "600704",
+      "name": "物产中大",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "新奥股份",
+          "name": "物产中大",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 51,
+          "rank": 17,
           "detail": {
-            "code": "600803",
-            "name": "新奥股份",
-            "signal_close_raw": 21.74,
+            "code": "600704",
+            "name": "物产中大",
+            "signal_close_raw": 5.23,
             "status": "ok",
-            "gain": 0.028868906767628655,
-            "strength": 1,
+            "gain": 0.02750491159135593,
+            "strength": 2,
             "conditions": [
-              true,
               false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "600845",
-      "name": "宝信软件",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "宝信软件",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 52,
-          "detail": {
-            "code": "600845",
-            "name": "宝信软件",
-            "signal_close_raw": 17.15,
-            "status": "ok",
-            "gain": 0.028177458033572744,
-            "strength": 1,
-            "conditions": [
               true,
-              false,
-              false
+              true
             ]
           }
         }
@@ -2880,13 +3038,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 60,
+          "rank": 81,
           "detail": {
             "code": "600872",
             "name": "中炬高新",
-            "signal_close_raw": 20.62,
+            "signal_close_raw": 20.92,
             "status": "ok",
-            "gain": 0.01078431372549038,
+            "gain": 0.014548981571290032,
             "strength": 1,
             "conditions": [
               false,
@@ -2898,58 +3056,29 @@
       ]
     },
     {
-      "code": "600901",
-      "name": "XD江苏金",
+      "code": "600993",
+      "name": "马应龙",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "XD江苏金",
+          "name": "马应龙",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 17,
+          "rank": 23,
           "detail": {
-            "code": "600901",
-            "name": "XD江苏金",
-            "signal_close_raw": 7.99,
+            "code": "600993",
+            "name": "马应龙",
+            "signal_close_raw": 27.88,
             "status": "ok",
-            "gain": 0.01653944020356235,
+            "gain": 0.02124542124542117,
             "strength": 2,
             "conditions": [
               false,
               true,
               true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "601019",
-      "name": "山东出版",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "山东出版",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 45,
-          "detail": {
-            "code": "601019",
-            "name": "山东出版",
-            "signal_close_raw": 7.5,
-            "status": "ok",
-            "gain": 0.03591160220994505,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
             ]
           }
         }
@@ -2967,16 +3096,16 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 4,
+          "rank": 31,
           "detail": {
             "code": "601021",
             "name": "春秋航空",
-            "signal_close_raw": 46.02,
+            "signal_close_raw": 46.3,
             "status": "ok",
-            "gain": 0.032301480484522305,
-            "strength": 3,
+            "gain": 0.006084311169056722,
+            "strength": 2,
             "conditions": [
-              true,
+              false,
               true,
               true
             ]
@@ -2985,24 +3114,24 @@
       ]
     },
     {
-      "code": "601058",
-      "name": "赛轮轮胎",
+      "code": "601126",
+      "name": "四方股份",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "赛轮轮胎",
+          "name": "四方股份",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 54,
+          "rank": 46,
           "detail": {
-            "code": "601058",
-            "name": "赛轮轮胎",
-            "signal_close_raw": 12.87,
+            "code": "601126",
+            "name": "四方股份",
+            "signal_close_raw": 29.61,
             "status": "ok",
-            "gain": 0.0230524642289347,
+            "gain": 0.06510791366906465,
             "strength": 1,
             "conditions": [
               true,
@@ -3014,28 +3143,202 @@
       ]
     },
     {
-      "code": "601225",
-      "name": "陕西煤业",
+      "code": "601179",
+      "name": "中国西电",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "陕西煤业",
+          "name": "中国西电",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 64,
+          "rank": 63,
           "detail": {
-            "code": "601225",
-            "name": "陕西煤业",
-            "signal_close_raw": 29.4,
+            "code": "601179",
+            "name": "中国西电",
+            "signal_close_raw": 10.83,
             "status": "ok",
-            "gain": 0.006849315068493178,
+            "gain": 0.03142857142857136,
             "strength": 1,
             "conditions": [
+              true,
               false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601186",
+      "name": "中国铁建",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国铁建",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 60,
+          "detail": {
+            "code": "601186",
+            "name": "中国铁建",
+            "signal_close_raw": 6.12,
+            "status": "ok",
+            "gain": 0.037288135593220195,
+            "strength": 1,
+            "conditions": [
+              true,
               false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601216",
+      "name": "君正集团",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "君正集团",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 6,
+          "detail": {
+            "code": "601216",
+            "name": "君正集团",
+            "signal_close_raw": 4.97,
+            "status": "ok",
+            "gain": 0.05744680851063788,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601390",
+      "name": "中国中铁",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国中铁",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 18,
+          "detail": {
+            "code": "601390",
+            "name": "中国中铁",
+            "signal_close_raw": 4.49,
+            "status": "ok",
+            "gain": 0.027459954233409745,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601618",
+      "name": "中国中冶",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国中冶",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 25,
+          "detail": {
+            "code": "601618",
+            "name": "中国中冶",
+            "signal_close_raw": 2.6,
+            "status": "ok",
+            "gain": 0.019607843137255276,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601668",
+      "name": "中国建筑",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国建筑",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 16,
+          "detail": {
+            "code": "601668",
+            "name": "中国建筑",
+            "signal_close_raw": 4.84,
+            "status": "ok",
+            "gain": 0.03198294243070321,
+            "strength": 2,
+            "conditions": [
+              false,
+              true,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601669",
+      "name": "中国电建",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国电建",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 1,
+          "detail": {
+            "code": "601669",
+            "name": "中国电建",
+            "signal_close_raw": 4.68,
+            "status": "ok",
+            "gain": 0.051685393258426915,
+            "strength": 3,
+            "conditions": [
+              true,
+              true,
               true
             ]
           }
@@ -3054,18 +3357,76 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 29,
+          "rank": 67,
           "detail": {
             "code": "601717",
             "name": "中创智领",
-            "signal_close_raw": 16.48,
+            "signal_close_raw": 16.94,
             "status": "ok",
-            "gain": 0.0,
-            "strength": 2,
+            "gain": 0.027912621359223344,
+            "strength": 1,
             "conditions": [
               false,
+              false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601800",
+      "name": "中国交建",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国交建",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 2,
+          "detail": {
+            "code": "601800",
+            "name": "中国交建",
+            "signal_close_raw": 6.55,
+            "status": "ok",
+            "gain": 0.051364365971107384,
+            "strength": 3,
+            "conditions": [
+              true,
               true,
               true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "601868",
+      "name": "中国能建",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "中国能建",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 64,
+          "detail": {
+            "code": "601868",
+            "name": "中国能建",
+            "signal_close_raw": 2.37,
+            "status": "ok",
+            "gain": 0.0304347826086957,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
             ]
           }
         }
@@ -3083,47 +3444,18 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 46,
+          "rank": 44,
           "detail": {
             "code": "601991",
             "name": "大唐发电",
-            "signal_close_raw": 4.54,
+            "signal_close_raw": 4.85,
             "status": "ok",
-            "gain": 0.034168564920273425,
+            "gain": 0.06828193832599116,
             "strength": 1,
             "conditions": [
               true,
               false,
               false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603009",
-      "name": "北特科技",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "北特科技",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 14,
-          "detail": {
-            "code": "603009",
-            "name": "北特科技",
-            "signal_close_raw": 71.95,
-            "status": "ok",
-            "gain": 0.032133122937885616,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
             ]
           }
         }
@@ -3141,13 +3473,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 25,
+          "rank": 30,
           "detail": {
             "code": "603027",
             "name": "千禾味业",
-            "signal_close_raw": 7.7,
+            "signal_close_raw": 7.75,
             "status": "ok",
-            "gain": 0.005221932114882533,
+            "gain": 0.006493506493506551,
             "strength": 2,
             "conditions": [
               false,
@@ -3159,111 +3491,58 @@
       ]
     },
     {
-      "code": "603288",
-      "name": "海天味业",
+      "code": "603103",
+      "name": "横店影视",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "海天味业",
+          "name": "横店影视",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 24,
+          "rank": 66,
           "detail": {
-            "code": "603288",
-            "name": "海天味业",
-            "signal_close_raw": 37.21,
+            "code": "603103",
+            "name": "横店影视",
+            "signal_close_raw": 19.1,
             "status": "ok",
-            "gain": 0.005675675675675729,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603370",
-      "name": "华新精科",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "华新精科",
-          "family": "趋势",
-          "route": "zonghe/S2_1",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "603370",
-            "name": "华新精科",
-            "route": "观察",
-            "close": 30.23,
-            "score": 13.409733
-          }
-        },
-        {
-          "name": "华新精科",
-          "family": "趋势",
-          "route": "zonghe/S2_2",
-          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "路线只执行Top1",
-          "rank": 1,
-          "detail": {
-            "code": "603370",
-            "name": "华新精科",
-            "route": "可复核",
-            "close": 30.23,
-            "score": 13.409733
-          }
-        },
-        {
-          "name": "华新精科",
-          "family": "趋势",
-          "route": "zonghe/S2_4",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "603370",
-            "name": "华新精科",
-            "route": "观察",
-            "close": 30.23,
-            "score": 13.409733
-          }
-        }
-      ]
-    },
-    {
-      "code": "603379",
-      "name": "三美股份",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "三美股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 38,
-          "detail": {
-            "code": "603379",
-            "name": "三美股份",
-            "signal_close_raw": 47.3,
-            "status": "ok",
-            "gain": 0.04785112981834283,
+            "gain": 0.029649595687331498,
             "strength": 1,
             "conditions": [
               true,
               false,
               false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "603477",
+      "name": "巨星农牧",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "巨星农牧",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 76,
+          "detail": {
+            "code": "603477",
+            "name": "巨星农牧",
+            "signal_close_raw": 17.63,
+            "status": "ok",
+            "gain": 0.021436848203939318,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
             ]
           }
         }
@@ -3281,47 +3560,18 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 9,
+          "rank": 35,
           "detail": {
             "code": "603486",
             "name": "科沃斯",
-            "signal_close_raw": 59.7,
+            "signal_close_raw": 59.86,
             "status": "ok",
-            "gain": 0.04957805907172985,
+            "gain": 0.0026800670016748906,
             "strength": 2,
             "conditions": [
               false,
               true,
               true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603528",
-      "name": "多伦科技",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "多伦科技",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 55,
-          "detail": {
-            "code": "603528",
-            "name": "多伦科技",
-            "signal_close_raw": 6.72,
-            "status": "ok",
-            "gain": 0.022831050228310446,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
             ]
           }
         }
@@ -3339,13 +3589,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 67,
+          "rank": 86,
           "detail": {
             "code": "603587",
             "name": "地素时尚",
-            "signal_close_raw": 16.03,
+            "signal_close_raw": 16.22,
             "status": "ok",
-            "gain": 0.0037570444583594487,
+            "gain": 0.011852776044915636,
             "strength": 1,
             "conditions": [
               false,
@@ -3357,53 +3607,24 @@
       ]
     },
     {
-      "code": "603662",
-      "name": "柯力传感",
+      "code": "603658",
+      "name": "安图生物",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "柯力传感",
+          "name": "安图生物",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 2,
+          "rank": 84,
           "detail": {
-            "code": "603662",
-            "name": "柯力传感",
-            "signal_close_raw": 62.78,
+            "code": "603658",
+            "name": "安图生物",
+            "signal_close_raw": 40.69,
             "status": "ok",
-            "gain": 0.04216467463479412,
-            "strength": 3,
-            "conditions": [
-              true,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603737",
-      "name": "三棵树",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "三棵树",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 58,
-          "detail": {
-            "code": "603737",
-            "name": "三棵树",
-            "signal_close_raw": 25.8,
-            "status": "ok",
-            "gain": 0.0117647058823529,
+            "gain": 0.01218905472636811,
             "strength": 1,
             "conditions": [
               false,
@@ -3415,30 +3636,200 @@
       ]
     },
     {
-      "code": "603766",
-      "name": "隆鑫通用",
+      "code": "603730",
+      "name": "岱美股份",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "隆鑫通用",
+          "name": "岱美股份",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 10,
+          "rank": 52,
           "detail": {
-            "code": "603766",
-            "name": "隆鑫通用",
-            "signal_close_raw": 17.75,
+            "code": "603730",
+            "name": "岱美股份",
+            "signal_close_raw": 9.31,
             "status": "ok",
-            "gain": 0.04781582054309319,
+            "gain": 0.048423423423423095,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "603773",
+      "name": "沃格光电",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "沃格光电",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 45,
+          "detail": {
+            "code": "603773",
+            "name": "沃格光电",
+            "signal_close_raw": 51.9,
+            "status": "ok",
+            "gain": 0.0657084188911703,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "603885",
+      "name": "吉祥航空",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "吉祥航空",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 20,
+          "detail": {
+            "code": "603885",
+            "name": "吉祥航空",
+            "signal_close_raw": 11.0,
+            "status": "ok",
+            "gain": 0.025163094128611396,
             "strength": 2,
             "conditions": [
               false,
               true,
               true
             ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "605011",
+      "name": "杭州热电",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "杭州热电",
+          "family": "趋势",
+          "route": "zonghe/S2_1",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "605011",
+            "name": "杭州热电",
+            "route": "观察",
+            "close": 17.56,
+            "score": 13.461888
+          }
+        },
+        {
+          "name": "杭州热电",
+          "family": "趋势",
+          "route": "zonghe/S2_2",
+          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "路线只执行Top1",
+          "rank": 1,
+          "detail": {
+            "code": "605011",
+            "name": "杭州热电",
+            "route": "可复核",
+            "close": 17.56,
+            "score": 13.461888
+          }
+        },
+        {
+          "name": "杭州热电",
+          "family": "趋势",
+          "route": "zonghe/S2_3",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "605011",
+            "name": "杭州热电",
+            "route": "观察",
+            "close": 17.56,
+            "score": 13.391337
+          }
+        },
+        {
+          "name": "杭州热电",
+          "family": "趋势",
+          "route": "zonghe/S2_4",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "605011",
+            "name": "杭州热电",
+            "route": "观察",
+            "close": 17.56,
+            "score": 13.461888
+          }
+        }
+      ]
+    },
+    {
+      "code": "605179",
+      "name": "一鸣食品",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "一鸣食品",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 37,
+          "detail": {
+            "code": "605179",
+            "name": "一鸣食品",
+            "signal_close_raw": 26.08,
+            "status": "ok",
+            "gain": 0.09995782370307893,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "name": "一鸣食品",
+          "family": "趋势",
+          "route": "zonghe/HGB",
+          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "605179",
+            "name": "一鸣食品",
+            "route": "仅观察",
+            "close": 26.08,
+            "score": 0.027705
           }
         }
       ]
@@ -3455,17 +3846,17 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 66,
+          "rank": 36,
           "detail": {
             "code": "605338",
             "name": "巴比食品",
             "signal_close_raw": 23.8,
             "status": "ok",
-            "gain": 0.0042194092827005925,
-            "strength": 1,
+            "gain": 0.0,
+            "strength": 2,
             "conditions": [
               false,
-              false,
+              true,
               true
             ]
           }
@@ -3484,13 +3875,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 15,
+          "rank": 28,
           "detail": {
             "code": "605499",
             "name": "东鹏饮料",
-            "signal_close_raw": 125.85,
+            "signal_close_raw": 127.38,
             "status": "ok",
-            "gain": 0.022671867381764965,
+            "gain": 0.012157330154946688,
             "strength": 2,
             "conditions": [
               false,
@@ -3506,186 +3897,209 @@
   "systems": {
     "factor": [
       {
-        "code": "603991",
-        "name": "领先股份",
+        "code": "002086",
+        "name": "东方海洋",
         "anchor": {
-          "name": "领先股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "route": "待缺口",
-            "close": 125.09,
-            "score": null
-          }
-        },
-        "score": 49.211,
-        "parts": {
-          "机构买入": 25.0,
-          "量能适度": 1.906,
-          "位置克制": 13.929,
-          "流动性": 8.376
-        }
-      },
-      {
-        "code": "002045",
-        "name": "国光电器",
-        "anchor": {
-          "name": "国光电器",
-          "family": "反包",
-          "route": "zonghe/H1",
-          "rule": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "route": "BF B",
-            "close": 9.55,
-            "score": 2.0
-          }
-        },
-        "score": 29.677,
-        "parts": {
-          "反包结构": 10.0,
-          "流动性": 11.427,
-          "换手适度": 8.25
-        }
-      }
-    ],
-    "confirmation": [
-      {
-        "code": "603991",
-        "name": "领先股份",
-        "anchor": {
-          "name": "领先股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603991",
-            "name": "领先股份",
-            "route": "待缺口",
-            "close": 125.09,
-            "score": null
-          }
-        },
-        "evidence": {
-          "name": "领先股份",
+          "name": "东方海洋",
           "family": "机构",
           "route": "top/LH",
           "rule": "开盘避开涨跌停及停牌",
           "reason": "",
           "rank": 1,
           "detail": {
-            "date": "2026-12-11",
-            "code": "603991",
-            "name": "领先股份",
-            "close": 125.09,
-            "gain_pct": 9.9982,
-            "trade_id": "100463202",
-            "disclosure_reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
-            "qualifying_amount_yuan": 261439927.11999997,
-            "reason": "institution_buy_sum_gt20m",
-            "n3_tag": "换手率未超过10%",
-            "volume_tag": "符合量价",
-            "volume_ratio_20": 2.8093973038367626,
-            "low_multiple_120": 1.2142302465540673
+            "date": "2026-12-14",
+            "code": "002086",
+            "name": "东方海洋",
+            "close": 6.58,
+            "gain_pct": 10.0334,
+            "trade_id": "100463591",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": 93978528,
+            "reason": "single_institution_buy_gt20m_sell_zero",
+            "n3_tag": "★N1+N3",
+            "volume_tag": "未通过：低点倍数≥4",
+            "volume_ratio_20": 1.05009686053543,
+            "low_multiple_120": 4.191082802547768
           }
         },
-        "families": [
-          "反包",
-          "机构",
-          "首板"
-        ],
+        "score": 48.996,
         "parts": {
-          "主信号": 16,
-          "辅证": 20,
-          "因子分": 17.224
-        },
-        "score": 53.224
+          "机构买入": 23.495,
+          "量能适度": 10.501,
+          "位置克制": 0.0,
+          "流动性": 15.0
+        }
       },
       {
-        "code": "002045",
-        "name": "国光电器",
+        "code": "002248",
+        "name": "华东数控",
         "anchor": {
-          "name": "国光电器",
+          "name": "华东数控",
           "family": "反包",
-          "route": "zonghe/H1",
-          "rule": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "route": "top/BF",
+          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "route": "BF B",
-            "close": 9.55,
-            "score": 2.0
+            "code": "002248",
+            "name": "华东数控",
+            "close": 10.26,
+            "status": "raw",
+            "S": 260370708.179,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
+          }
+        },
+        "score": 27.811,
+        "parts": {
+          "反包结构": 20.0,
+          "流动性": 7.811
+        }
+      }
+    ],
+    "confirmation": [
+      {
+        "code": "002248",
+        "name": "华东数控",
+        "anchor": {
+          "name": "华东数控",
+          "family": "反包",
+          "route": "top/BF",
+          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002248",
+            "name": "华东数控",
+            "close": 10.26,
+            "status": "raw",
+            "S": 260370708.179,
+            "prior_limits": 1,
+            "score_bits": [
+              1,
+              1,
+              1
+            ],
+            "score": 3,
+            "category": "A",
+            "previous_broken_limit": false,
+            "bf_static_ok": true
           }
         },
         "evidence": {
-          "name": "国光电器",
-          "family": "量价转强",
-          "route": "主力捉妖",
-          "rule": "优先[-2%, -1%)，其次[0%, +3%)",
+          "name": "华东数控",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 1,
+          "rank": 7,
           "detail": {
-            "code": "002045",
-            "name": "国光电器",
-            "turnover": 9.4,
-            "volume_lots": 528023.0,
-            "float_cap": 5364488989.361702
+            "code": "002248",
+            "name": "华东数控",
+            "close": 10.26,
+            "amount": 475576800.0
           }
         },
         "families": [
           "反包",
-          "量价转强",
           "首板"
         ],
         "parts": {
-          "主信号": 18,
-          "辅证": 13,
-          "因子分": 10.387
+          "主信号": 20,
+          "辅证": 10,
+          "因子分": 9.734
         },
-        "score": 41.387
+        "score": 39.734
       },
       {
-        "code": "601086",
-        "name": "国芳集团",
+        "code": "002086",
+        "name": "东方海洋",
         "anchor": {
-          "name": "国芳集团",
+          "name": "东方海洋",
+          "family": "机构",
+          "route": "top/LH",
+          "rule": "开盘避开涨跌停及停牌",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "date": "2026-12-14",
+            "code": "002086",
+            "name": "东方海洋",
+            "close": 6.58,
+            "gain_pct": 10.0334,
+            "trade_id": "100463591",
+            "disclosure_reason": "日涨幅偏离值达到7%的前5只证券",
+            "qualifying_amount_yuan": 93978528,
+            "reason": "single_institution_buy_gt20m_sell_zero",
+            "n3_tag": "★N1+N3",
+            "volume_tag": "未通过：低点倍数≥4",
+            "volume_ratio_20": 1.05009686053543,
+            "low_multiple_120": 4.191082802547768
+          }
+        },
+        "evidence": {
+          "name": "东方海洋",
+          "family": "反包",
+          "route": "ceshi/U4",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002086",
+            "name": "东方海洋",
+            "arm": "U4b",
+            "mean": 2979216822.541
+          }
+        },
+        "families": [
+          "反包",
+          "机构"
+        ],
+        "parts": {
+          "主信号": 11,
+          "辅证": 10,
+          "因子分": 17.149
+        },
+        "score": 38.149
+      },
+      {
+        "code": "603119",
+        "name": "浙江荣泰",
+        "anchor": {
+          "name": "浙江荣泰",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "601086",
-            "name": "国芳集团",
+            "code": "603119",
+            "name": "浙江荣泰",
             "route": "待缺口",
-            "close": 11.35,
+            "close": 56.24,
             "score": null
           }
         },
         "evidence": {
-          "name": "国芳集团",
+          "name": "浙江荣泰",
           "family": "反包",
-          "route": "ceshi/V6",
+          "route": "ceshi/U4",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
-          "rank": 3,
+          "rank": 2,
           "detail": {
-            "code": "601086",
-            "name": "国芳集团",
-            "arm": "深跌",
-            "mean": 574006666.85
+            "code": "603119",
+            "name": "浙江荣泰",
+            "arm": "U4b",
+            "mean": 937646356.85
           }
         },
         "families": [
@@ -3709,282 +4123,246 @@
     },
     "pool": [
       {
-        "code": "603991",
-        "name": "领先股份",
-        "votes": 3,
-        "score": 1,
-        "amount": 806354900.0,
-        "close": 125.09,
+        "code": "603119",
+        "name": "浙江荣泰",
+        "votes": 2,
+        "score": 2,
+        "amount": 2127190900.0,
+        "close": 56.24,
         "closed_at_limit": true
       },
       {
-        "code": "002045",
-        "name": "国光电器",
-        "votes": 3,
+        "code": "002086",
+        "name": "东方海洋",
+        "votes": 2,
         "score": 0,
-        "amount": 480102699.99999994,
-        "close": 9.55,
+        "amount": 4156182000.0,
+        "close": 6.58,
         "closed_at_limit": true
       },
       {
-        "code": "600396",
-        "name": "华电辽能",
+        "code": "000993",
+        "name": "闽东电力",
         "votes": 2,
-        "score": 3,
-        "amount": 841987100.0000001,
-        "close": 9.21,
+        "score": 0,
+        "amount": 1090959800.0,
+        "close": 13.13,
         "closed_at_limit": true
       },
       {
-        "code": "601086",
-        "name": "国芳集团",
+        "code": "002248",
+        "name": "华东数控",
         "votes": 2,
-        "score": 2,
-        "amount": 926875600.0,
-        "close": 11.35,
+        "score": 0,
+        "amount": 475576800.0,
+        "close": 10.26,
         "closed_at_limit": true
       },
       {
-        "code": "000409",
-        "name": "云鼎科技",
+        "code": "001212",
+        "name": "中旗新材",
         "votes": 2,
-        "score": 2,
-        "amount": 856164400.0,
-        "close": 10.12,
+        "score": 0,
+        "amount": 280533300.0,
+        "close": 27.01,
         "closed_at_limit": true
       },
       {
-        "code": "600127",
-        "name": "金健米业",
-        "votes": 2,
-        "score": 1,
-        "amount": 1284542200.0,
-        "close": 9.57,
-        "closed_at_limit": true
-      },
-      {
-        "code": "001219",
-        "name": "青岛食品",
-        "votes": 2,
-        "score": 1,
-        "amount": 475853200.0,
-        "close": 17.11,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002599",
-        "name": "盛通股份",
+        "code": "001232",
+        "name": "嘉立创",
         "votes": 1,
         "score": 3,
-        "amount": 179482400.00000003,
-        "close": 5.72,
+        "amount": 844629200.0,
+        "close": 188.5,
         "closed_at_limit": true
       },
       {
-        "code": "001221",
-        "name": "悍高集团",
+        "code": "600576",
+        "name": "祥源文旅",
         "votes": 1,
-        "score": 2,
-        "amount": 443495400.0,
-        "close": 42.86,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603696",
-        "name": "安记食品",
-        "votes": 1,
-        "score": 2,
-        "amount": 404874500.0,
-        "close": 13.06,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605011",
-        "name": "杭州热电",
-        "votes": 1,
-        "score": 2,
-        "amount": 212174700.0,
-        "close": 15.96,
-        "closed_at_limit": true
-      },
-      {
-        "code": "001338",
-        "name": "永顺泰",
-        "votes": 1,
-        "score": 2,
-        "amount": 184915900.0,
-        "close": 9.1,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600682",
-        "name": "南京新百",
-        "votes": 1,
-        "score": 2,
-        "amount": 155510000.0,
-        "close": 5.25,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603091",
-        "name": "众鑫股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 87432000.0,
-        "close": 43.71,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002432",
-        "name": "九安医疗",
-        "votes": 1,
-        "score": 1,
-        "amount": 1810826000.0,
-        "close": 55.01,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600467",
-        "name": "好当家",
-        "votes": 1,
-        "score": 1,
-        "amount": 1547265700.0,
-        "close": 3.82,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600865",
-        "name": "百大集团",
-        "votes": 1,
-        "score": 1,
-        "amount": 377478500.0,
-        "close": 9.78,
-        "closed_at_limit": false
-      },
-      {
-        "code": "605378",
-        "name": "野马电池",
-        "votes": 1,
-        "score": 1,
-        "amount": 311874500.0,
-        "close": 17.04,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603103",
-        "name": "横店影视",
-        "votes": 1,
-        "score": 1,
-        "amount": 311762600.0,
-        "close": 18.55,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605258",
-        "name": "协和电子",
-        "votes": 1,
-        "score": 1,
-        "amount": 297188000.0,
-        "close": 39.37,
+        "score": 3,
+        "amount": 441098100.0,
+        "close": 5.63,
         "closed_at_limit": true
       },
       {
         "code": "001230",
         "name": "劲旅环境",
         "votes": 1,
-        "score": 1,
-        "amount": 75167900.0,
-        "close": 14.74,
+        "score": 3,
+        "amount": 189751300.0,
+        "close": 16.21,
         "closed_at_limit": true
       },
       {
-        "code": "600149",
-        "name": "廊坊发展",
+        "code": "600726",
+        "name": "华电能源",
+        "votes": 1,
+        "score": 2,
+        "amount": 823269500.0,
+        "close": 4.6,
+        "closed_at_limit": true
+      },
+      {
+        "code": "001896",
+        "name": "豫能控股",
+        "votes": 1,
+        "score": 2,
+        "amount": 598741400.0,
+        "close": 9.37,
+        "closed_at_limit": true
+      },
+      {
+        "code": "600821",
+        "name": "金开新能",
+        "votes": 1,
+        "score": 2,
+        "amount": 457611500.0,
+        "close": 5.4,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002010",
+        "name": "传化智联",
+        "votes": 1,
+        "score": 2,
+        "amount": 414482000.0,
+        "close": 4.73,
+        "closed_at_limit": true
+      },
+      {
+        "code": "000572",
+        "name": "海马汽车",
+        "votes": 1,
+        "score": 2,
+        "amount": 382096700.0,
+        "close": 3.1,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603230",
+        "name": "内蒙新华",
+        "votes": 1,
+        "score": 2,
+        "amount": 300418800.0,
+        "close": 9.7,
+        "closed_at_limit": false
+      },
+      {
+        "code": "603158",
+        "name": "腾龙股份",
+        "votes": 1,
+        "score": 2,
+        "amount": 271843000.0,
+        "close": 9.17,
+        "closed_at_limit": true
+      },
+      {
+        "code": "605068",
+        "name": "明新旭腾",
+        "votes": 1,
+        "score": 2,
+        "amount": 125863600.0,
+        "close": 18.83,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603307",
+        "name": "扬州金泉",
+        "votes": 1,
+        "score": 2,
+        "amount": 111860000.0,
+        "close": 24.81,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
         "votes": 1,
         "score": 1,
-        "amount": 53164799.99999999,
-        "close": 4.31,
+        "amount": 2891424500.0,
+        "close": 61.04,
         "closed_at_limit": true
       },
       {
-        "code": "603112",
-        "name": "华翔股份",
+        "code": "000533",
+        "name": "顺钠股份",
         "votes": 1,
-        "score": 0,
-        "amount": 885753700.0,
-        "close": 21.79,
+        "score": 1,
+        "amount": 834107600.0,
+        "close": 10.15,
         "closed_at_limit": true
       },
       {
-        "code": "600126",
-        "name": "杭钢股份",
+        "code": "601633",
+        "name": "长城汽车",
         "votes": 1,
-        "score": 0,
-        "amount": 737766700.0,
-        "close": 5.92,
+        "score": 1,
+        "amount": 729218800.0,
+        "close": 12.78,
         "closed_at_limit": true
       },
       {
-        "code": "000759",
-        "name": "中百集团",
+        "code": "603915",
+        "name": "国茂股份",
         "votes": 1,
-        "score": 0,
-        "amount": 710564700.0,
-        "close": 5.85,
+        "score": 1,
+        "amount": 674843700.0,
+        "close": 17.6,
         "closed_at_limit": true
       },
       {
-        "code": "600571",
-        "name": "信雅达",
+        "code": "603169",
+        "name": "兰石重装",
         "votes": 1,
-        "score": 0,
-        "amount": 425854000.0,
-        "close": 11.94,
+        "score": 1,
+        "amount": 559383900.0,
+        "close": 6.29,
         "closed_at_limit": true
       },
       {
-        "code": "002623",
-        "name": "亚玛顿",
+        "code": "600173",
+        "name": "卧龙新能",
         "votes": 1,
-        "score": 0,
-        "amount": 369265899.99999994,
-        "close": 20.34,
+        "score": 1,
+        "amount": 196042100.0,
+        "close": 5.52,
         "closed_at_limit": true
       },
       {
-        "code": "000818",
-        "name": "航锦科技",
+        "code": "002467",
+        "name": "二六三",
         "votes": 1,
         "score": 0,
-        "amount": 319783300.0,
-        "close": 10.32,
+        "amount": 1726838299.9999998,
+        "close": 5.79,
         "closed_at_limit": true
       },
       {
-        "code": "002191",
-        "name": "劲嘉股份",
+        "code": "002580",
+        "name": "圣阳股份",
         "votes": 1,
         "score": 0,
-        "amount": 240623500.0,
-        "close": 3.39,
+        "amount": 638697600.0,
+        "close": 15.45,
+        "closed_at_limit": false
+      },
+      {
+        "code": "001201",
+        "name": "东瑞股份",
+        "votes": 1,
+        "score": 0,
+        "amount": 241429300.0,
+        "close": 22.28,
         "closed_at_limit": true
       },
       {
-        "code": "600356",
-        "name": "恒丰纸业",
+        "code": "002364",
+        "name": "中恒电气",
         "votes": 1,
         "score": 0,
-        "amount": 214623800.0,
-        "close": 12.22,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002162",
-        "name": "悦心健康",
-        "votes": 1,
-        "score": 0,
-        "amount": 99477200.0,
-        "close": 3.81,
+        "amount": 79964700.0,
+        "close": 23.64,
         "closed_at_limit": true
       }
     ]
@@ -3995,11 +4373,11 @@
     "note": "BF门控通过，FB门控关闭。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
     "candidates": [
       {
-        "code": "002045",
-        "name": "国光电器",
-        "route": "BF B",
-        "close": 9.55,
-        "score": 2.0
+        "code": "002248",
+        "name": "华东数控",
+        "route": "BF A",
+        "close": 10.26,
+        "score": 3.0
       }
     ]
   }
