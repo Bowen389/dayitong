@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "status": "partial",
+  "issues": [
+    "top: 待补齐（HTTP Error 404: Not Found）",
+    "top/lh: 模块缺失",
+    "top/n3: 模块缺失",
+    "top/v3: 模块缺失",
+    "top/s2: 模块缺失",
+    "top/bf: 模块缺失",
+    "top/fb: 模块缺失",
+    "zonghe: 待补齐（HTTP Error 404: Not Found）",
+    "ceshi: 日期不符（2026-12-14）",
+    "s9-duoyinzi: 待补齐（HTTP Error 404: Not Found）",
+    "s9-duoyinzi/champion: 模块缺失或数据异常",
+    "s9-duoyinzi/balanced: 模块缺失或数据异常",
+    "s9-duoyinzi/runner: 模块缺失或数据异常",
+    "s9-duoyinzi/original: 模块缺失或数据异常",
+    "s9-duoyinzi/wild: 模块缺失或数据异常",
+    "s9-duoyinzi/B0: 模块缺失或数据异常",
+    "s9-duoyinzi/K3: 模块缺失或数据异常",
+    "s9-duoyinzi/K5: 模块缺失或数据异常",
+    "s9-duoyinzi/DUAL55: 模块缺失或数据异常",
+    "zhulizhuoyao: 待补齐（HTTP Error 404: Not Found）",
+    "2j3: 待补齐（HTTP Error 404: Not Found）",
+    "首板最低缺口Top1: 独立扫描行情待补齐",
+    "Top5行情未齐，禁止锁榜"
+  ],
+  "sources": {
+    "top": "待补齐（HTTP Error 404: Not Found）",
+    "top/lh": "模块缺失",
+    "top/n3": "模块缺失",
+    "top/v3": "模块缺失",
+    "top/V3": "市场门控未通过或待核验，展示 0 只",
+    "top/s2": "模块缺失",
+    "top/bf": "模块缺失",
+    "top/fb": "模块缺失",
+    "zonghe": "待补齐（HTTP Error 404: Not Found）",
+    "ceshi": "日期不符（2026-12-14）",
+    "s9-duoyinzi": "待补齐（HTTP Error 404: Not Found）",
+    "s9-duoyinzi/champion": "模块缺失或数据异常",
+    "s9-duoyinzi/balanced": "模块缺失或数据异常",
+    "s9-duoyinzi/runner": "模块缺失或数据异常",
+    "s9-duoyinzi/original": "模块缺失或数据异常",
+    "s9-duoyinzi/wild": "模块缺失或数据异常",
+    "s9-duoyinzi/B0": "模块缺失或数据异常",
+    "s9-duoyinzi/K3": "模块缺失或数据异常",
+    "s9-duoyinzi/K5": "模块缺失或数据异常",
+    "s9-duoyinzi/DUAL55": "模块缺失或数据异常",
+    "zhulizhuoyao": "待补齐（HTTP Error 404: Not Found）",
+    "2j3": "待补齐（HTTP Error 404: Not Found）",
+    "首板最低缺口Top1": "独立扫描行情待补齐"
+  },
+  "candidates": [
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "法尔胜",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 4,
+          "detail": {
+            "code": "000890",
+            "name": "法尔胜",
+            "close": 6.47,
+            "amount": 520698352.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002031",
+      "name": "巨轮智能",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "巨轮智能",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 1,
+          "detail": {
+            "code": "002031",
+            "name": "巨轮智能",
+            "close": 5.1,
+            "amount": 1095163852.06
+          }
+        }
+      ]
+    },
+    {
+      "code": "003021",
+      "name": "兆威机电",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "兆威机电",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 2,
+          "detail": {
+            "code": "003021",
+            "name": "兆威机电",
+            "close": 99.88,
+            "amount": 877481914.44
+          }
+        }
+      ]
+    },
+    {
+      "code": "600403",
+      "name": "大有能源",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "大有能源",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 3,
+          "detail": {
+            "code": "600403",
+            "name": "大有能源",
+            "close": 5.94,
+            "amount": 747533312.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "电科芯片",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "独立扫描行情待补齐",
+          "rank": 5,
+          "detail": {
+            "code": "600877",
+            "name": "电科芯片",
+            "close": 11.32,
+            "amount": 335162613.0
+          }
+        }
+      ]
+    }
+  ],
+  "etfs": {},
+  "systems": {
+    "factor": [],
+    "confirmation": []
+  },
+  "top5": {
+    "status": "incomplete",
+    "candidates": [],
+    "missing": {
+      "上游来源": "top, zonghe, ceshi, s9-duoyinzi, zhulizhuoyao, 2j3"
+    },
+    "pool": []
+  },
+  "h1": {}
+}
