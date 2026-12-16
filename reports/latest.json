@@ -2387,18 +2387,10 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
-      "002058": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "600641": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "601127": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603203": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603400": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000559": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "000593": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "000890": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002031": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002077": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002133": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002196": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002480": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002576": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "002674": "Remote end closed connection without response; Tencent: quote date/close mismatch",
@@ -2419,7 +2411,80 @@
       "605488": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
-    "pool": []
+    "pool": [
+      {
+        "code": "600641",
+        "name": "先导基电",
+        "votes": 2,
+        "score": 3,
+        "amount": 3142454380.0,
+        "close": 33.21,
+        "closed_at_limit": true
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "votes": 2,
+        "score": 2,
+        "amount": 2485375734.0,
+        "close": 45.38,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "votes": 2,
+        "score": 2,
+        "amount": 322186520.0,
+        "close": 21.51,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603400",
+        "name": "华之杰",
+        "votes": 2,
+        "score": 2,
+        "amount": 107305903.0,
+        "close": 34.1,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603203",
+        "name": "快克智能",
+        "votes": 2,
+        "score": 1,
+        "amount": 1104598307.0,
+        "close": 41.42,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002031",
+        "name": "巨轮智能",
+        "votes": 1,
+        "score": 2,
+        "amount": 1095163852.06,
+        "close": 5.1,
+        "closed_at_limit": true
+      },
+      {
+        "code": "000890",
+        "name": "法尔胜",
+        "votes": 1,
+        "score": 1,
+        "amount": 520698352.0,
+        "close": 6.47,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002196",
+        "name": "方正电机",
+        "votes": 1,
+        "score": 0,
+        "amount": 396219106.0,
+        "close": 8.88,
+        "closed_at_limit": false
+      }
+    ]
   },
   "h1": {
     "title": "H1 BF主线 / FB补位",
