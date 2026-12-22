@@ -3769,505 +3769,64 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
+      "000066": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "001326": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002021": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "002131": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "002212": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "002491": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002903": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003029": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600391": "<urlopen error [Errno 101] Network is unreachable>; Tencent: quote date/close mismatch",
+      "600571": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "601595": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603051": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "603119": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603135": "<urlopen error [Errno 101] Network is unreachable>; Tencent: quote date/close mismatch",
+      "603232": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603955": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605577": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000525": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000555": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "001311": "<urlopen error _ssl.c:1001: The handshake operation timed out>; Tencent: quote date/close mismatch",
+      "002045": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002076": "<urlopen error [Errno 101] Network is unreachable>; Tencent: quote date/close mismatch",
+      "002099": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002139": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002317": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002432": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002439": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002474": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002482": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002506": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002530": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002842": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002878": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002912": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002987": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003004": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600446": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600536": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600611": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "600650": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "601360": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603039": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603080": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603108": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603221": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603293": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603668": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603712": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603777": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603895": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603926": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603956": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605186": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605289": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "605488": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
-    "pool": [
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "votes": 2,
-        "score": 3,
-        "amount": 4497119600.0,
-        "close": 13.77,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002212",
-        "name": "天融信",
-        "votes": 2,
-        "score": 2,
-        "amount": 1099297200.0,
-        "close": 7.55,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002903",
-        "name": "宇环数控",
-        "votes": 2,
-        "score": 2,
-        "amount": 246810300.0,
-        "close": 21.26,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002021",
-        "name": "中捷资源",
-        "votes": 2,
-        "score": 2,
-        "amount": 147125600.0,
-        "close": 2.27,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002131",
-        "name": "利欧股份",
-        "votes": 2,
-        "score": 1,
-        "amount": 2116530900.0,
-        "close": 4.35,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002491",
-        "name": "通鼎互联",
-        "votes": 2,
-        "score": 1,
-        "amount": 1005092500.0,
-        "close": 14.05,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605577",
-        "name": "龙版传媒",
-        "votes": 2,
-        "score": 1,
-        "amount": 508947200.0,
-        "close": 17.39,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603135",
-        "name": "中重科技",
-        "votes": 2,
-        "score": 1,
-        "amount": 304090300.0,
-        "close": 9.72,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603955",
-        "name": "灵动股份",
-        "votes": 2,
-        "score": 1,
-        "amount": 233395000.0,
-        "close": 32.52,
-        "closed_at_limit": true
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "votes": 2,
-        "score": 1,
-        "amount": 214900200.0,
-        "close": 23.67,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "votes": 2,
-        "score": 1,
-        "amount": 185174300.0,
-        "close": 11.14,
-        "closed_at_limit": true
-      },
-      {
-        "code": "001326",
-        "name": "联域股份",
-        "votes": 2,
-        "score": 1,
-        "amount": 82417700.0,
-        "close": 62.8,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603119",
-        "name": "浙江荣泰",
-        "votes": 2,
-        "score": 0,
-        "amount": 1545684800.0,
-        "close": 71.82,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600391",
-        "name": "航发科技",
-        "votes": 2,
-        "score": 0,
-        "amount": 600840600.0,
-        "close": 36.75,
-        "closed_at_limit": true
-      },
-      {
-        "code": "601595",
-        "name": "上海电影",
-        "votes": 2,
-        "score": 0,
-        "amount": 487487699.99999994,
-        "close": 30.26,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "votes": 2,
-        "score": 0,
-        "amount": 480725100.0,
-        "close": 23.01,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "votes": 2,
-        "score": 0,
-        "amount": 425476100.0,
-        "close": 35.39,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002842",
-        "name": "翔鹭钨业",
-        "votes": 1,
-        "score": 4,
-        "amount": 735878100.0,
-        "close": 22.56,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002139",
-        "name": "拓邦股份",
-        "votes": 1,
-        "score": 3,
-        "amount": 1358112200.0,
-        "close": 11.91,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603039",
-        "name": "泛微网络",
-        "votes": 1,
-        "score": 3,
-        "amount": 721543200.0000001,
-        "close": 34.62,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603668",
-        "name": "天马科技",
-        "votes": 1,
-        "score": 3,
-        "amount": 338976000.0,
-        "close": 5.03,
-        "closed_at_limit": false
-      },
-      {
-        "code": "002432",
-        "name": "九安医疗",
-        "votes": 1,
-        "score": 2,
-        "amount": 4310662100.0,
-        "close": 69.85,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002045",
-        "name": "国光电器",
-        "votes": 1,
-        "score": 2,
-        "amount": 3108515400.0,
-        "close": 14.81,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605488",
-        "name": "福莱新材",
-        "votes": 1,
-        "score": 2,
-        "amount": 2413609800.0,
-        "close": 54.96,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000555",
-        "name": "神州信息",
-        "votes": 1,
-        "score": 2,
-        "amount": 1941809700.0,
-        "close": 14.54,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002506",
-        "name": "协鑫集成",
-        "votes": 1,
-        "score": 2,
-        "amount": 849596000.0,
-        "close": 1.62,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002530",
-        "name": "金财互联",
-        "votes": 1,
-        "score": 2,
-        "amount": 475377200.0,
-        "close": 7.17,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600446",
-        "name": "金证股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 427690500.0,
-        "close": 10.26,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603777",
-        "name": "来伊份",
-        "votes": 1,
-        "score": 2,
-        "amount": 242856100.0,
-        "close": 13.19,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002099",
-        "name": "海翔药业",
-        "votes": 1,
-        "score": 2,
-        "amount": 214370800.00000003,
-        "close": 6.44,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600650",
-        "name": "锦江在线",
-        "votes": 1,
-        "score": 2,
-        "amount": 162881500.0,
-        "close": 10.13,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002482",
-        "name": "广田集团",
-        "votes": 1,
-        "score": 2,
-        "amount": 116273799.99999999,
-        "close": 0.97,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605186",
-        "name": "健麾信息",
-        "votes": 1,
-        "score": 2,
-        "amount": 96826700.0,
-        "close": 21.52,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603895",
-        "name": "天永智能",
-        "votes": 1,
-        "score": 2,
-        "amount": 88334200.0,
-        "close": 27.06,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000525",
-        "name": "红太阳",
-        "votes": 1,
-        "score": 1,
-        "amount": 1002289800.0,
-        "close": 5.51,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002317",
-        "name": "众生药业",
-        "votes": 1,
-        "score": 1,
-        "amount": 914113200.0000001,
-        "close": 22.26,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "votes": 1,
-        "score": 1,
-        "amount": 674836100.0,
-        "close": 33.11,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603926",
-        "name": "铁流股份",
-        "votes": 1,
-        "score": 1,
-        "amount": 437316500.0,
-        "close": 27.2,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002076",
-        "name": "星光股份",
-        "votes": 1,
-        "score": 1,
-        "amount": 408523300.0,
-        "close": 2.24,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600611",
-        "name": "大众交通",
-        "votes": 1,
-        "score": 1,
-        "amount": 306437100.0,
-        "close": 4.18,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603108",
-        "name": "润达医疗",
-        "votes": 1,
-        "score": 1,
-        "amount": 242492800.0,
-        "close": 8.05,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002474",
-        "name": "榕基软件",
-        "votes": 1,
-        "score": 1,
-        "amount": 191654800.0,
-        "close": 5.87,
-        "closed_at_limit": false
-      },
-      {
-        "code": "003004",
-        "name": "声迅股份",
-        "votes": 1,
-        "score": 1,
-        "amount": 188677400.00000003,
-        "close": 44.32,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603956",
-        "name": "威派格",
-        "votes": 1,
-        "score": 1,
-        "amount": 143127700.0,
-        "close": 7.66,
-        "closed_at_limit": true
-      },
-      {
-        "code": "601360",
-        "name": "三六零",
-        "votes": 1,
-        "score": 0,
-        "amount": 920471700.0,
-        "close": 8.76,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002439",
-        "name": "启明星辰",
-        "votes": 1,
-        "score": 0,
-        "amount": 875583700.0,
-        "close": 16.49,
-        "closed_at_limit": true
-      },
-      {
-        "code": "600536",
-        "name": "中国软件",
-        "votes": 1,
-        "score": 0,
-        "amount": 713251500.0,
-        "close": 31.57,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603712",
-        "name": "七一二",
-        "votes": 1,
-        "score": 0,
-        "amount": 475829600.0,
-        "close": 12.56,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002987",
-        "name": "京北方",
-        "votes": 1,
-        "score": 0,
-        "amount": 471036400.0,
-        "close": 11.97,
-        "closed_at_limit": true
-      },
-      {
-        "code": "605289",
-        "name": "罗曼股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 295033100.0,
-        "close": 67.84,
-        "closed_at_limit": true
-      },
-      {
-        "code": "001311",
-        "name": "多利科技",
-        "votes": 1,
-        "score": 0,
-        "amount": 179177200.0,
-        "close": 16.7,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002912",
-        "name": "中新赛克",
-        "votes": 1,
-        "score": 0,
-        "amount": 142582900.0,
-        "close": 23.93,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002878",
-        "name": "元隆雅图",
-        "votes": 1,
-        "score": 0,
-        "amount": 135854400.0,
-        "close": 12.27,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603293",
-        "name": "埃泰克",
-        "votes": 1,
-        "score": 0,
-        "amount": 105719400.0,
-        "close": 30.87,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603221",
-        "name": "爱丽家居",
-        "votes": 1,
-        "score": 0,
-        "amount": 80987200.0,
-        "close": 15.51,
-        "closed_at_limit": true
-      }
-    ]
+    "pool": []
   },
   "h1": {
     "title": "H1 BF主线 / FB补位",
