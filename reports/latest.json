@@ -1752,145 +1752,24 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
+      "000736": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000795": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "000985": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002366": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002406": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002642": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "002918": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "003026": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603069": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603178": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603196": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603352": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603696": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603755": "Remote end closed connection without response; Tencent: quote date/close mismatch",
+      "603956": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
-    "pool": [
-      {
-        "code": "603069",
-        "name": "海汽集团",
-        "votes": 1,
-        "score": 4,
-        "amount": 419619100.00000006,
-        "close": 13.37,
-        "closed_at_limit": true
-      },
-      {
-        "code": "003026",
-        "name": "中晶科技",
-        "votes": 1,
-        "score": 2,
-        "amount": 1004323200.0000001,
-        "close": 29.02,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000795",
-        "name": "英洛华",
-        "votes": 1,
-        "score": 2,
-        "amount": 774296600.0,
-        "close": 9.17,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002366",
-        "name": "融发核电",
-        "votes": 1,
-        "score": 2,
-        "amount": 573054600.0,
-        "close": 5.47,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000736",
-        "name": "中交发展",
-        "votes": 1,
-        "score": 2,
-        "amount": 151118000.0,
-        "close": 4.38,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603755",
-        "name": "日辰股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 145779700.0,
-        "close": 28.4,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002918",
-        "name": "蒙娜丽莎",
-        "votes": 1,
-        "score": 2,
-        "amount": 144203600.0,
-        "close": 9.12,
-        "closed_at_limit": true
-      },
-      {
-        "code": "000985",
-        "name": "大庆华科",
-        "votes": 1,
-        "score": 2,
-        "amount": 112250900.0,
-        "close": 16.47,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603352",
-        "name": "至信股份",
-        "votes": 1,
-        "score": 2,
-        "amount": 96698300.0,
-        "close": 22.87,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002642",
-        "name": "荣联科技",
-        "votes": 1,
-        "score": 1,
-        "amount": 3652118100.0,
-        "close": 12.93,
-        "closed_at_limit": true
-      },
-      {
-        "code": "002406",
-        "name": "远东传动",
-        "votes": 1,
-        "score": 1,
-        "amount": 564787000.0,
-        "close": 7.11,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603956",
-        "name": "威派格",
-        "votes": 1,
-        "score": 1,
-        "amount": 386192400.0,
-        "close": 7.7,
-        "closed_at_limit": false
-      },
-      {
-        "code": "603696",
-        "name": "安记食品",
-        "votes": 1,
-        "score": 0,
-        "amount": 479611100.0,
-        "close": 13.76,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603196",
-        "name": "璞源材料",
-        "votes": 1,
-        "score": 0,
-        "amount": 175517599.99999997,
-        "close": 16.39,
-        "closed_at_limit": true
-      },
-      {
-        "code": "603178",
-        "name": "圣龙股份",
-        "votes": 1,
-        "score": 0,
-        "amount": 141571700.0,
-        "close": 16.62,
-        "closed_at_limit": true
-      }
-    ]
+    "pool": []
   },
   "h1": {
     "title": "H1 BF主线 / FB补位",
