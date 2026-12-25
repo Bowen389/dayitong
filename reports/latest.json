@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "partial",
   "issues": [
+    "top/lh: 数据待核验",
     "s9-duoyinzi: 待补齐（HTTP Error 404: Not Found）",
     "s9-duoyinzi/champion: 模块缺失或数据异常",
     "s9-duoyinzi/balanced: 模块缺失或数据异常",
@@ -16,7 +17,8 @@
   ],
   "sources": {
     "top": "已读取",
-    "top/V3": "仅观察：沪深300未站上MA20，展示 25 只",
+    "top/lh": "数据待核验",
+    "top/V3": "仅观察：沪深300未站上MA20，展示 19 只",
     "zonghe": "已读取",
     "ceshi": "已读取",
     "s9-duoyinzi": "待补齐（HTTP Error 404: Not Found）",
@@ -35,8 +37,8 @@
   },
   "candidates": [
     {
-      "code": "001326",
-      "name": "联域股份",
+      "code": "603906",
+      "name": "龙蟠科技",
       "votes": 2,
       "families": [
         "反包",
@@ -44,543 +46,461 @@
       ],
       "signals": [
         {
-          "name": "联域股份",
+          "name": "龙蟠科技",
           "family": "首板",
           "route": "top/FB",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
           "reason": "",
-          "rank": 13,
+          "rank": 6,
           "detail": {
-            "code": "001326",
-            "name": "联域股份",
-            "close": 63.88,
-            "pos60_med": 0.762323596980637,
-            "money_t": 200777488.79,
-            "B_MA20": -0.014338081801781088
+            "code": "603906",
+            "name": "龙蟠科技",
+            "close": 14.91,
+            "pos60_med": 0.954897815362932,
+            "money_t": 781408863.0,
+            "B_MA20": -0.035689596842961246
           }
         },
         {
-          "name": "联域股份",
+          "name": "龙蟠科技",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "001326",
-            "name": "联域股份",
+            "code": "603906",
+            "name": "龙蟠科技",
             "route": "待缺口",
-            "close": 63.88,
+            "close": 14.91,
             "score": null
           }
         },
         {
-          "name": "联域股份",
+          "name": "龙蟠科技",
           "family": "首板",
           "route": "zonghe/H1",
           "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "001326",
-            "name": "联域股份",
+            "code": "603906",
+            "name": "龙蟠科技",
             "route": "FB C1",
-            "close": 63.88,
+            "close": 14.91,
             "score": null
           }
         },
         {
-          "name": "联域股份",
+          "name": "龙蟠科技",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 10,
+          "detail": {
+            "code": "603906",
+            "name": "龙蟠科技",
+            "arm": "C1",
+            "pos": 0.9548978153629323,
+            "amount": 781408863.0
+          }
+        },
+        {
+          "name": "龙蟠科技",
+          "family": "反包",
+          "route": "ceshi/V6",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "603906",
+            "name": "龙蟠科技",
+            "arm": "深跌",
+            "mean": 329108730.75
+          }
+        },
+        {
+          "name": "龙蟠科技",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 4,
+          "detail": {
+            "code": "603906",
+            "name": "龙蟠科技",
+            "close": 14.91,
+            "amount": 781408900.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002104",
+      "name": "恒宝股份",
+      "votes": 1,
+      "families": [
+        "趋势"
+      ],
+      "signals": [
+        {
+          "name": "恒宝股份",
+          "family": "趋势",
+          "route": "zonghe/S2_1",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002104",
+            "name": "恒宝股份",
+            "route": "观察",
+            "close": 13.43,
+            "score": 16.153519
+          }
+        },
+        {
+          "name": "恒宝股份",
+          "family": "趋势",
+          "route": "zonghe/S2_2",
+          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002104",
+            "name": "恒宝股份",
+            "route": "可复核",
+            "close": 13.43,
+            "score": 16.153519
+          }
+        },
+        {
+          "name": "恒宝股份",
+          "family": "趋势",
+          "route": "zonghe/S2_3",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002104",
+            "name": "恒宝股份",
+            "route": "观察",
+            "close": 13.43,
+            "score": 15.91299
+          }
+        },
+        {
+          "name": "恒宝股份",
+          "family": "趋势",
+          "route": "zonghe/S2_4",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002104",
+            "name": "恒宝股份",
+            "route": "观察",
+            "close": 13.43,
+            "score": 16.153519
+          }
+        }
+      ]
+    },
+    {
+      "code": "002235",
+      "name": "安妮股份",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "安妮股份",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 7,
+          "detail": {
+            "code": "002235",
+            "name": "安妮股份",
+            "close": 7.26,
+            "pos60_med": 0.9843400447427293,
+            "money_t": 611299798.75,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "安妮股份",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002235",
+            "name": "安妮股份",
+            "route": "FB C1",
+            "close": 7.26,
+            "score": null
+          }
+        },
+        {
+          "name": "安妮股份",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002235",
+            "name": "安妮股份",
+            "arm": "C1",
+            "pos": 0.9843400447427294,
+            "amount": 611299798.75
+          }
+        },
+        {
+          "name": "安妮股份",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 6,
+          "detail": {
+            "code": "002235",
+            "name": "安妮股份",
+            "close": 7.26,
+            "amount": 611299800.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002279",
+      "name": "久其软件",
+      "votes": 1,
+      "families": [
+        "量价转强"
+      ],
+      "signals": [
+        {
+          "name": "久其软件",
+          "family": "量价转强",
+          "route": "主力捉妖",
+          "rule": "优先[-2%, -1%)，其次[0%, +3%)",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002279",
+            "name": "久其软件",
+            "turnover": 7.2,
+            "volume_lots": 572931.0,
+            "float_cap": 4702808625.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002474",
+      "name": "榕基软件",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "榕基软件",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 5,
+          "detail": {
+            "code": "002474",
+            "name": "榕基软件",
+            "close": 6.31,
+            "amount": 648866900.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002645",
+      "name": "华宏科技",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "华宏科技",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 8,
+          "detail": {
+            "code": "002645",
+            "name": "华宏科技",
+            "close": 13.54,
+            "pos60_med": 0.9520494972931166,
+            "money_t": 836751330.59,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "华宏科技",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002645",
+            "name": "华宏科技",
+            "route": "待缺口",
+            "close": 13.54,
+            "score": null
+          }
+        },
+        {
+          "name": "华宏科技",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002645",
+            "name": "华宏科技",
+            "route": "FB C1",
+            "close": 13.54,
+            "score": null
+          }
+        },
+        {
+          "name": "华宏科技",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "002645",
+            "name": "华宏科技",
+            "arm": "C1",
+            "pos": 0.9520494972931167,
+            "amount": 836751330.59
+          }
+        },
+        {
+          "name": "华宏科技",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 3,
+          "detail": {
+            "code": "002645",
+            "name": "华宏科技",
+            "close": 13.54,
+            "amount": 836751300.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002702",
+      "name": "海欣食品",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "海欣食品",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 9,
+          "detail": {
+            "code": "002702",
+            "name": "海欣食品",
+            "close": 5.17,
+            "pos60_med": 0.8909952606635074,
+            "money_t": 365203265.01,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "海欣食品",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002702",
+            "name": "海欣食品",
+            "route": "FB C1",
+            "close": 5.17,
+            "score": null
+          }
+        },
+        {
+          "name": "海欣食品",
           "family": "首板",
           "route": "ceshi/FB_DUAL_K4",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
           "reason": "",
           "rank": 3,
           "detail": {
-            "code": "001326",
-            "name": "联域股份",
+            "code": "002702",
+            "name": "海欣食品",
             "arm": "C1",
-            "pos": 0.7623235969806371,
-            "amount": 200777488.79
+            "pos": 0.8909952606635072,
+            "amount": 365203265.01
           }
         },
         {
-          "name": "联域股份",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 10,
-          "detail": {
-            "code": "001326",
-            "name": "联域股份",
-            "arm": "U4b",
-            "mean": 120661645.42749998
-          }
-        },
-        {
-          "name": "联域股份",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 6,
-          "detail": {
-            "code": "001326",
-            "name": "联域股份",
-            "arm": "深跌",
-            "mean": 120661645.42749998
-          }
-        }
-      ]
-    },
-    {
-      "code": "002472",
-      "name": "双环传动",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "双环传动",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 4,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "signal_close_raw": 56.9,
-            "status": "ok",
-            "gain": 0.09994200657258845,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        },
-        {
-          "name": "双环传动",
-          "family": "反包",
-          "route": "top/BF",
-          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
-          "reason": "市场门控未通过或待核验",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "close": 56.9,
-            "status": "raw",
-            "S": 1761322238.6130002,
-            "prior_limits": 1,
-            "score_bits": [
-              1,
-              1,
-              1
-            ],
-            "score": 3,
-            "category": "A",
-            "previous_broken_limit": false,
-            "bf_static_ok": true
-          }
-        },
-        {
-          "name": "双环传动",
+          "name": "海欣食品",
           "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "route": "待缺口",
-            "close": 56.9,
-            "score": null
-          }
-        },
-        {
-          "name": "双环传动",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "arm": "U4a",
-            "mean": 1761322238.6130002
-          }
-        },
-        {
-          "name": "双环传动",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "arm": "A类",
-            "mean": 1761322238.6130002
-          }
-        }
-      ]
-    },
-    {
-      "code": "002903",
-      "name": "宇环数控",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "宇环数控",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 21,
-          "detail": {
-            "code": "002903",
-            "name": "宇环数控",
-            "close": 21.36,
-            "pos60_med": 0.8406926406926406,
-            "money_t": 242717529.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "宇环数控",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002903",
-            "name": "宇环数控",
-            "route": "待缺口",
-            "close": 21.36,
-            "score": null
-          }
-        },
-        {
-          "name": "宇环数控",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002903",
-            "name": "宇环数控",
-            "route": "FB C1",
-            "close": 21.36,
-            "score": null
-          }
-        },
-        {
-          "name": "宇环数控",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 11,
-          "detail": {
-            "code": "002903",
-            "name": "宇环数控",
-            "arm": "C1",
-            "pos": 0.8406926406926413,
-            "amount": 242717529.0
-          }
-        },
-        {
-          "name": "宇环数控",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
           "rank": 8,
           "detail": {
-            "code": "002903",
-            "name": "宇环数控",
-            "arm": "U4b",
-            "mean": 175131833.963
+            "code": "002702",
+            "name": "海欣食品",
+            "close": 5.17,
+            "amount": 365203300.0
           }
         }
       ]
     },
     {
-      "code": "002979",
-      "name": "雷赛智能",
-      "votes": 2,
+      "code": "002882",
+      "name": "金龙羽",
+      "votes": 1,
       "families": [
-        "反包",
         "首板"
       ],
       "signals": [
         {
-          "name": "雷赛智能",
+          "name": "金龙羽",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 2,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "signal_close_raw": 62.47,
-            "status": "ok",
-            "gain": 0.10001760873393217,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        },
-        {
-          "name": "雷赛智能",
-          "family": "反包",
-          "route": "top/BF",
-          "rule": "A优先，同档按20日均额降序，开盘缺口至多+8%",
-          "reason": "市场门控未通过或待核验",
-          "rank": 2,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "close": 62.47,
-            "status": "raw",
-            "S": 847962140.329,
-            "prior_limits": 1,
-            "score_bits": [
-              1,
-              1,
-              1
-            ],
-            "score": 3,
-            "category": "A",
-            "previous_broken_limit": false,
-            "bf_static_ok": true
-          }
-        },
-        {
-          "name": "雷赛智能",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "route": "待缺口",
-            "close": 62.47,
-            "score": null
-          }
-        },
-        {
-          "name": "雷赛智能",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "arm": "U4a+U4b",
-            "mean": 847962140.329
-          }
-        },
-        {
-          "name": "雷赛智能",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "arm": "A类",
-            "mean": 847962140.329
-          }
-        },
-        {
-          "name": "雷赛智能",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002979",
-            "name": "雷赛智能",
-            "close": 62.47,
-            "amount": 1509224300.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600293",
-      "name": "三峡新材",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "三峡新材",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "600293",
-            "name": "三峡新材",
-            "close": 3.03,
-            "pos60_med": 0.7554945054945056,
-            "money_t": 479724522.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "三峡新材",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600293",
-            "name": "三峡新材",
-            "route": "待缺口",
-            "close": 3.03,
-            "score": null
-          }
-        },
-        {
-          "name": "三峡新材",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 14,
-          "detail": {
-            "code": "600293",
-            "name": "三峡新材",
-            "arm": "C1",
-            "pos": 0.755494505494506,
-            "amount": 479724522.0
-          }
-        },
-        {
-          "name": "三峡新材",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "600293",
-            "name": "三峡新材",
-            "arm": "深跌",
-            "mean": 165343359.75
-          }
-        },
-        {
-          "name": "三峡新材",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 17,
-          "detail": {
-            "code": "600293",
-            "name": "三峡新材",
-            "close": 3.03,
-            "amount": 479724500.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600376",
-      "name": "首开股份",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "首开股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600376",
-            "name": "首开股份",
-            "route": "待缺口",
-            "close": 3.22,
-            "score": null
-          }
-        },
-        {
-          "name": "首开股份",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
           "rank": 5,
           "detail": {
-            "code": "600376",
-            "name": "首开股份",
-            "arm": "U4b",
-            "mean": 423462358.15
-          }
-        }
-      ]
-    },
-    {
-      "code": "600721",
-      "name": "百花医药",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "百花医药",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 14,
-          "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "signal_close_raw": 9.01,
+            "code": "002882",
+            "name": "金龙羽",
+            "signal_close_raw": 21.02,
             "status": "ok",
-            "gain": 0.10012210012210021,
+            "gain": 0.09994767137624305,
             "strength": 1,
             "conditions": [
               true,
@@ -590,637 +510,543 @@
           }
         },
         {
-          "name": "百花医药",
+          "name": "金龙羽",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 10,
+          "detail": {
+            "code": "002882",
+            "name": "金龙羽",
+            "close": 21.02,
+            "pos60_med": 0.9505098234270075,
+            "money_t": 340127559.46,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "金龙羽",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002882",
+            "name": "金龙羽",
+            "route": "待缺口",
+            "close": 21.02,
+            "score": null
+          }
+        },
+        {
+          "name": "金龙羽",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002882",
+            "name": "金龙羽",
+            "route": "FB C1",
+            "close": 21.02,
+            "score": null
+          }
+        },
+        {
+          "name": "金龙羽",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 4,
+          "detail": {
+            "code": "002882",
+            "name": "金龙羽",
+            "arm": "C1",
+            "pos": 0.9505098234270077,
+            "amount": 340127559.46
+          }
+        },
+        {
+          "name": "金龙羽",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 9,
+          "detail": {
+            "code": "002882",
+            "name": "金龙羽",
+            "close": 21.02,
+            "amount": 340127600.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "002889",
+      "name": "东方嘉盛",
+      "votes": 1,
+      "families": [
+        "反包"
+      ],
+      "signals": [
+        {
+          "name": "东方嘉盛",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 4,
+          "detail": {
+            "code": "002889",
+            "name": "东方嘉盛",
+            "signal_close_raw": 18.33,
+            "status": "ok",
+            "gain": 0.10024009603841533,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        },
+        {
+          "name": "东方嘉盛",
+          "family": "趋势",
+          "route": "zonghe/HGB",
+          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002889",
+            "name": "东方嘉盛",
+            "route": "仅观察",
+            "close": 18.33,
+            "score": 0.026161
+          }
+        },
+        {
+          "name": "东方嘉盛",
+          "family": "反包",
+          "route": "ceshi/V6",
+          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "002889",
+            "name": "东方嘉盛",
+            "arm": "A类",
+            "mean": 548132179.6765
+          }
+        }
+      ]
+    },
+    {
+      "code": "600058",
+      "name": "五矿发展",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "五矿发展",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600058",
+            "name": "五矿发展",
+            "close": 8.36,
+            "pos60_med": 0.9245742092457422,
+            "money_t": 169581316.0,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "五矿发展",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600058",
+            "name": "五矿发展",
+            "route": "FB C1",
+            "close": 8.36,
+            "score": null
+          }
+        },
+        {
+          "name": "五矿发展",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 5,
+          "detail": {
+            "code": "600058",
+            "name": "五矿发展",
+            "arm": "C1",
+            "pos": 0.9245742092457421,
+            "amount": 169581316.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "600120",
+      "name": "浙江东方",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "close": 4.77,
+            "pos60_med": 0.9852440408626556,
+            "money_t": 1018826891.0,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "route": "待缺口",
+            "close": 4.77,
+            "score": null
+          }
+        },
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "route": "FB C1",
+            "close": 4.77,
+            "score": null
+          }
+        },
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 6,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "arm": "C1",
+            "pos": 0.9852440408626562,
+            "amount": 1018826891.0
+          }
+        },
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "2j3/ma10_down_below_2pct",
+          "rule": "缺口[+2%, +5%]，高开幅度降序",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "market": "sh",
+            "close": "4.77"
+          }
+        },
+        {
+          "name": "浙江东方",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 2,
+          "detail": {
+            "code": "600120",
+            "name": "浙江东方",
+            "close": 4.77,
+            "amount": 1018826900.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "600152",
+      "name": "维科技术",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "维科技术",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 7,
+          "detail": {
+            "code": "600152",
+            "name": "维科技术",
+            "close": 7.07,
+            "amount": 549319400.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "600392",
+      "name": "盛和资源",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "盛和资源",
+          "family": "首板",
+          "route": "top/FB",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 3,
+          "detail": {
+            "code": "600392",
+            "name": "盛和资源",
+            "close": 15.65,
+            "pos60_med": 0.9278510532599619,
+            "money_t": 1494507897.0,
+            "B_MA20": -0.035689596842961246
+          }
+        },
+        {
+          "name": "盛和资源",
+          "family": "首板",
+          "route": "zonghe/P2",
+          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600392",
+            "name": "盛和资源",
+            "route": "待缺口",
+            "close": 15.65,
+            "score": null
+          }
+        },
+        {
+          "name": "盛和资源",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600392",
+            "name": "盛和资源",
+            "route": "FB C1",
+            "close": 15.65,
+            "score": null
+          }
+        },
+        {
+          "name": "盛和资源",
+          "family": "首板",
+          "route": "ceshi/FB_DUAL_K4",
+          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
+          "reason": "",
+          "rank": 7,
+          "detail": {
+            "code": "600392",
+            "name": "盛和资源",
+            "arm": "C1",
+            "pos": 0.927851053259962,
+            "amount": 1494507897.0
+          }
+        },
+        {
+          "name": "盛和资源",
+          "family": "首板",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
+          "reason": "",
+          "rank": 1,
+          "detail": {
+            "code": "600392",
+            "name": "盛和资源",
+            "close": 15.65,
+            "amount": 1494507900.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "600868",
+      "name": "梅雁吉祥",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
+        {
+          "name": "梅雁吉祥",
           "family": "首板",
           "route": "top/FB",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
           "reason": "",
           "rank": 4,
           "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "close": 9.01,
-            "pos60_med": 0.8965517241379308,
-            "money_t": 907065737.0,
-            "B_MA20": -0.014338081801781088
+            "code": "600868",
+            "name": "梅雁吉祥",
+            "close": 2.63,
+            "pos60_med": 0.9245647969052223,
+            "money_t": 332134948.0,
+            "B_MA20": -0.035689596842961246
           }
         },
         {
-          "name": "百花医药",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "route": "FB C1",
-            "close": 9.01,
-            "score": null
-          }
-        },
-        {
-          "name": "百花医药",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 16,
-          "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "arm": "C1",
-            "pos": 0.896551724137931,
-            "amount": 907065737.0
-          }
-        },
-        {
-          "name": "百花医药",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 3,
-          "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "arm": "深跌",
-            "mean": 359407485.0
-          }
-        },
-        {
-          "name": "百花医药",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 9,
-          "detail": {
-            "code": "600721",
-            "name": "百花医药",
-            "close": 9.01,
-            "amount": 907065700.0000001
-          }
-        }
-      ]
-    },
-    {
-      "code": "601777",
-      "name": "千里科技",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "千里科技",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 6,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "close": 6.82,
-            "pos60_med": 0.8605135322692574,
-            "money_t": 267218422.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "千里科技",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "route": "FB C1",
-            "close": 6.82,
-            "score": null
-          }
-        },
-        {
-          "name": "千里科技",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 18,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "arm": "C1",
-            "pos": 0.8605135322692572,
-            "amount": 267218422.0
-          }
-        },
-        {
-          "name": "千里科技",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "arm": "U4b",
-            "mean": 315757181.7
-          }
-        }
-      ]
-    },
-    {
-      "code": "603028",
-      "name": "赛福天",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "赛福天",
+          "name": "梅雁吉祥",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "603028",
-            "name": "赛福天",
+            "code": "600868",
+            "name": "梅雁吉祥",
             "route": "待缺口",
-            "close": 6.61,
+            "close": 2.63,
             "score": null
           }
         },
         {
-          "name": "赛福天",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 8,
-          "detail": {
-            "code": "603028",
-            "name": "赛福天",
-            "arm": "深跌",
-            "mean": 68617252.95
-          }
-        }
-      ]
-    },
-    {
-      "code": "603135",
-      "name": "中重科技",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "中重科技",
+          "name": "梅雁吉祥",
           "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603135",
-            "name": "中重科技",
-            "route": "待缺口",
-            "close": 10.38,
-            "score": null
-          }
-        },
-        {
-          "name": "中重科技",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 9,
-          "detail": {
-            "code": "603135",
-            "name": "中重科技",
-            "arm": "U4b",
-            "mean": 161996909.45
-          }
-        },
-        {
-          "name": "中重科技",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 23,
-          "detail": {
-            "code": "603135",
-            "name": "中重科技",
-            "close": 10.38,
-            "amount": 373398900.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603580",
-      "name": "艾艾精工",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "艾艾精工",
-          "family": "首板",
-          "route": "top/FB",
+          "route": "ceshi/FB_DUAL_K4",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
           "reason": "",
           "rank": 8,
           "detail": {
-            "code": "603580",
-            "name": "艾艾精工",
-            "close": 45.07,
-            "pos60_med": 0.6943479366155413,
-            "money_t": 296721251.0,
-            "B_MA20": -0.014338081801781088
+            "code": "600868",
+            "name": "梅雁吉祥",
+            "arm": "C1",
+            "pos": 0.9245647969052229,
+            "amount": 332134948.0
           }
         },
         {
-          "name": "艾艾精工",
+          "name": "梅雁吉祥",
           "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
+          "route": "首板最低缺口Top1（PTrade版）",
+          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
           "reason": "",
-          "rank": 1,
+          "rank": 10,
           "detail": {
-            "code": "603580",
-            "name": "艾艾精工",
-            "route": "待缺口",
-            "close": 45.07,
-            "score": null
+            "code": "600868",
+            "name": "梅雁吉祥",
+            "close": 2.63,
+            "amount": 332134900.0
           }
-        },
+        }
+      ]
+    },
+    {
+      "code": "603138",
+      "name": "海量数据",
+      "votes": 1,
+      "families": [
+        "首板"
+      ],
+      "signals": [
         {
-          "name": "艾艾精工",
+          "name": "海量数据",
           "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
+          "route": "top/FB",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 20,
-          "detail": {
-            "code": "603580",
-            "name": "艾艾精工",
-            "arm": "C2",
-            "pos": 0.6943479366155413,
-            "amount": 296721251.0
-          }
-        },
-        {
-          "name": "艾艾精工",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
           "rank": 5,
           "detail": {
-            "code": "603580",
-            "name": "艾艾精工",
-            "arm": "深跌",
-            "mean": 140557971.95
-          }
-        }
-      ]
-    },
-    {
-      "code": "603662",
-      "name": "柯力传感",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "柯力传感",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 3,
-          "detail": {
-            "code": "603662",
-            "name": "柯力传感",
-            "signal_close_raw": 67.98,
-            "status": "ok",
-            "gain": 0.10000000000000009,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
+            "code": "603138",
+            "name": "海量数据",
+            "close": 14.33,
+            "pos60_med": 0.9333810888252155,
+            "money_t": 261936077.0,
+            "B_MA20": -0.035689596842961246
           }
         },
         {
-          "name": "柯力传感",
+          "name": "海量数据",
           "family": "首板",
           "route": "zonghe/P2",
           "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "603662",
-            "name": "柯力传感",
+            "code": "603138",
+            "name": "海量数据",
             "route": "待缺口",
-            "close": 67.98,
+            "close": 14.33,
             "score": null
           }
         },
         {
-          "name": "柯力传感",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
+          "name": "海量数据",
+          "family": "首板",
+          "route": "zonghe/H1",
+          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
           "reason": "",
-          "rank": 3,
+          "rank": 1,
           "detail": {
-            "code": "603662",
-            "name": "柯力传感",
-            "arm": "U4b",
-            "mean": 985631560.5
+            "code": "603138",
+            "name": "海量数据",
+            "route": "FB C1",
+            "close": 14.33,
+            "score": null
           }
         },
         {
-          "name": "柯力传感",
+          "name": "海量数据",
           "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 3,
-          "detail": {
-            "code": "603662",
-            "name": "柯力传感",
-            "close": 67.98,
-            "amount": 1285094200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603915",
-      "name": "国茂股份",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "国茂股份",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 6,
-          "detail": {
-            "code": "603915",
-            "name": "国茂股份",
-            "arm": "U4b",
-            "mean": 340065404.95
-          }
-        },
-        {
-          "name": "国茂股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 24,
-          "detail": {
-            "code": "603915",
-            "name": "国茂股份",
-            "close": 18.81,
-            "amount": 352088000.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603976",
-      "name": "正川股份",
-      "votes": 2,
-      "families": [
-        "反包",
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "正川股份",
-          "family": "首板",
-          "route": "top/FB",
+          "route": "ceshi/FB_DUAL_K4",
           "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
           "reason": "",
           "rank": 9,
           "detail": {
-            "code": "603976",
-            "name": "正川股份",
-            "close": 21.2,
-            "pos60_med": 0.6620855523105996,
-            "money_t": 108065219.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "正川股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603976",
-            "name": "正川股份",
-            "route": "待缺口",
-            "close": 21.2,
-            "score": null
-          }
-        },
-        {
-          "name": "正川股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603976",
-            "name": "正川股份",
-            "route": "FB C2",
-            "close": 21.2,
-            "score": null
-          }
-        },
-        {
-          "name": "正川股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 21,
-          "detail": {
-            "code": "603976",
-            "name": "正川股份",
-            "arm": "C2",
-            "pos": 0.6620855523105992,
-            "amount": 108065219.0
-          }
-        },
-        {
-          "name": "正川股份",
-          "family": "反包",
-          "route": "ceshi/V6",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "603976",
-            "name": "正川股份",
-            "arm": "深跌",
-            "mean": 92337751.2
-          }
-        }
-      ]
-    },
-    {
-      "code": "000026",
-      "name": "飞亚达",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "飞亚达",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000026",
-            "name": "飞亚达",
-            "route": "待缺口",
-            "close": 31.0,
-            "score": null
-          }
-        },
-        {
-          "name": "飞亚达",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 12,
-          "detail": {
-            "code": "000026",
-            "name": "飞亚达",
-            "close": 31.0,
-            "amount": 699370100.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "000628",
-      "name": "高新发展",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "高新发展",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 11,
-          "detail": {
-            "code": "000628",
-            "name": "高新发展",
-            "close": 45.41,
-            "pos60_med": 0.9275362318840581,
-            "money_t": 774979582.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "高新发展",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000628",
-            "name": "高新发展",
-            "route": "待缺口",
-            "close": 45.41,
-            "score": null
-          }
-        },
-        {
-          "name": "高新发展",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000628",
-            "name": "高新发展",
-            "route": "FB C1",
-            "close": 45.41,
-            "score": null
-          }
-        },
-        {
-          "name": "高新发展",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000628",
-            "name": "高新发展",
+            "code": "603138",
+            "name": "海量数据",
             "arm": "C1",
-            "pos": 0.9275362318840578,
-            "amount": 774979582.0
-          }
-        },
-        {
-          "name": "高新发展",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 11,
-          "detail": {
-            "code": "000628",
-            "name": "高新发展",
-            "close": 45.41,
-            "amount": 774979600.0000001
+            "pos": 0.9333810888252153,
+            "amount": 261936077.0
           }
         }
       ]
@@ -1228,24 +1054,28 @@
     {
       "code": "000700",
       "name": "模塑科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
+      "votes": 0,
+      "families": [],
       "signals": [
         {
           "name": "模塑科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 19,
           "detail": {
             "code": "000700",
             "name": "模塑科技",
-            "route": "待缺口",
-            "close": 21.45,
-            "score": null
+            "signal_close_raw": 21.56,
+            "status": "ok",
+            "gain": 0.00512820512820511,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
           }
         }
       ]
@@ -1253,1755 +1083,67 @@
     {
       "code": "000837",
       "name": "秦川机床",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
+      "votes": 0,
+      "families": [],
       "signals": [
         {
           "name": "秦川机床",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000837",
-            "name": "秦川机床",
-            "route": "待缺口",
-            "close": 12.43,
-            "score": null
-          }
-        },
-        {
-          "name": "秦川机床",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 15,
-          "detail": {
-            "code": "000837",
-            "name": "秦川机床",
-            "close": 12.43,
-            "amount": 497977800.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "000985",
-      "name": "大庆华科",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "大庆华科",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 12,
-          "detail": {
-            "code": "000985",
-            "name": "大庆华科",
-            "close": 16.86,
-            "pos60_med": 0.9795527156549515,
-            "money_t": 190736657.52,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "大庆华科",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000985",
-            "name": "大庆华科",
-            "route": "待缺口",
-            "close": 16.86,
-            "score": null
-          }
-        },
-        {
-          "name": "大庆华科",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "000985",
-            "name": "大庆华科",
-            "route": "FB C1",
-            "close": 16.86,
-            "score": null
-          }
-        },
-        {
-          "name": "大庆华科",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "000985",
-            "name": "大庆华科",
-            "arm": "C1",
-            "pos": 0.9795527156549516,
-            "amount": 190736657.52
-          }
-        }
-      ]
-    },
-    {
-      "code": "001339",
-      "name": "智微智能",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "智微智能",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 14,
-          "detail": {
-            "code": "001339",
-            "name": "智微智能",
-            "close": 60.83,
-            "pos60_med": 0.9301934398654331,
-            "money_t": 513056154.88,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "智微智能",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "001339",
-            "name": "智微智能",
-            "route": "待缺口",
-            "close": 60.83,
-            "score": null
-          }
-        },
-        {
-          "name": "智微智能",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "001339",
-            "name": "智微智能",
-            "route": "FB C1",
-            "close": 60.83,
-            "score": null
-          }
-        },
-        {
-          "name": "智微智能",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "001339",
-            "name": "智微智能",
-            "arm": "C1",
-            "pos": 0.9301934398654333,
-            "amount": 513056154.88
-          }
-        },
-        {
-          "name": "智微智能",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 14,
-          "detail": {
-            "code": "001339",
-            "name": "智微智能",
-            "close": 60.83,
-            "amount": 513056200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002101",
-      "name": "广东鸿图",
-      "votes": 1,
-      "families": [
-        "趋势"
-      ],
-      "signals": [
-        {
-          "name": "广东鸿图",
           "family": "趋势",
           "route": "zonghe/S2_1",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "002101",
-            "name": "广东鸿图",
+            "code": "000837",
+            "name": "秦川机床",
             "route": "观察",
-            "close": 9.69,
-            "score": 16.285221
+            "close": 13.29,
+            "score": 11.202207
           }
         },
         {
-          "name": "广东鸿图",
-          "family": "趋势",
-          "route": "zonghe/S2_2",
-          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002101",
-            "name": "广东鸿图",
-            "route": "可复核",
-            "close": 9.69,
-            "score": 16.285221
-          }
-        },
-        {
-          "name": "广东鸿图",
-          "family": "趋势",
-          "route": "zonghe/S2_3",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "002101",
-            "name": "广东鸿图",
-            "route": "观察",
-            "close": 9.69,
-            "score": 16.279114
-          }
-        },
-        {
-          "name": "广东鸿图",
-          "family": "趋势",
-          "route": "zonghe/S2_4",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "002101",
-            "name": "广东鸿图",
-            "route": "观察",
-            "close": 9.69,
-            "score": 16.285221
-          }
-        }
-      ]
-    },
-    {
-      "code": "002126",
-      "name": "银轮股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "银轮股份",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 15,
-          "detail": {
-            "code": "002126",
-            "name": "银轮股份",
-            "close": 27.73,
-            "pos60_med": 0.891285133462966,
-            "money_t": 1004851661.23,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "银轮股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002126",
-            "name": "银轮股份",
-            "route": "待缺口",
-            "close": 27.73,
-            "score": null
-          }
-        },
-        {
-          "name": "银轮股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002126",
-            "name": "银轮股份",
-            "route": "FB C1",
-            "close": 27.73,
-            "score": null
-          }
-        },
-        {
-          "name": "银轮股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 5,
-          "detail": {
-            "code": "002126",
-            "name": "银轮股份",
-            "arm": "C1",
-            "pos": 0.8912851334629665,
-            "amount": 1004851661.23
-          }
-        },
-        {
-          "name": "银轮股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 6,
-          "detail": {
-            "code": "002126",
-            "name": "银轮股份",
-            "close": 27.73,
-            "amount": 1004851700.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002164",
-      "name": "宁波东力",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "宁波东力",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002164",
-            "name": "宁波东力",
-            "route": "待缺口",
-            "close": 25.53,
-            "score": null
-          }
-        },
-        {
-          "name": "宁波东力",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "002164",
-            "name": "宁波东力",
-            "close": 25.53,
-            "amount": 1492389600.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002172",
-      "name": "澳洋健康",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "澳洋健康",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 16,
-          "detail": {
-            "code": "002172",
-            "name": "澳洋健康",
-            "close": 5.34,
-            "pos60_med": 0.9426627793974731,
-            "money_t": 900683934.11,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "澳洋健康",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002172",
-            "name": "澳洋健康",
-            "route": "FB C1",
-            "close": 5.34,
-            "score": null
-          }
-        },
-        {
-          "name": "澳洋健康",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 6,
-          "detail": {
-            "code": "002172",
-            "name": "澳洋健康",
-            "arm": "C1",
-            "pos": 0.9426627793974737,
-            "amount": 900683934.11
-          }
-        },
-        {
-          "name": "澳洋健康",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 10,
-          "detail": {
-            "code": "002172",
-            "name": "澳洋健康",
-            "close": 5.34,
-            "amount": 900683900.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002212",
-      "name": "天融信",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "天融信",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 22,
-          "detail": {
-            "code": "002212",
-            "name": "天融信",
-            "close": 7.7,
-            "amount": 393507699.99999994
-          }
-        }
-      ]
-    },
-    {
-      "code": "002232",
-      "name": "启明信息",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "启明信息",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 17,
-          "detail": {
-            "code": "002232",
-            "name": "启明信息",
-            "close": 14.7,
-            "pos60_med": 0.9766081871345029,
-            "money_t": 178668565.1,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "启明信息",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002232",
-            "name": "启明信息",
-            "route": "待缺口",
-            "close": 14.7,
-            "score": null
-          }
-        },
-        {
-          "name": "启明信息",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002232",
-            "name": "启明信息",
-            "route": "FB C1",
-            "close": 14.7,
-            "score": null
-          }
-        },
-        {
-          "name": "启明信息",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "002232",
-            "name": "启明信息",
-            "arm": "C1",
-            "pos": 0.9766081871345028,
-            "amount": 178668565.1
-          }
-        }
-      ]
-    },
-    {
-      "code": "002292",
-      "name": "奥飞娱乐",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "奥飞娱乐",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 18,
-          "detail": {
-            "code": "002292",
-            "name": "奥飞娱乐",
-            "close": 8.53,
-            "pos60_med": 0.9106933019976505,
-            "money_t": 431623310.23,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "奥飞娱乐",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002292",
-            "name": "奥飞娱乐",
-            "route": "待缺口",
-            "close": 8.53,
-            "score": null
-          }
-        },
-        {
-          "name": "奥飞娱乐",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002292",
-            "name": "奥飞娱乐",
-            "route": "FB C1",
-            "close": 8.53,
-            "score": null
-          }
-        },
-        {
-          "name": "奥飞娱乐",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 8,
-          "detail": {
-            "code": "002292",
-            "name": "奥飞娱乐",
-            "arm": "C1",
-            "pos": 0.9106933019976508,
-            "amount": 431623310.23
-          }
-        },
-        {
-          "name": "奥飞娱乐",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 19,
-          "detail": {
-            "code": "002292",
-            "name": "奥飞娱乐",
-            "close": 8.53,
-            "amount": 431623300.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002347",
-      "name": "泰尔股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "泰尔股份",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 19,
-          "detail": {
-            "code": "002347",
-            "name": "泰尔股份",
-            "close": 6.28,
-            "pos60_med": 0.9556485355648536,
-            "money_t": 112159638.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "泰尔股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002347",
-            "name": "泰尔股份",
-            "route": "待缺口",
-            "close": 6.28,
-            "score": null
-          }
-        },
-        {
-          "name": "泰尔股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002347",
-            "name": "泰尔股份",
-            "route": "FB C1",
-            "close": 6.28,
-            "score": null
-          }
-        },
-        {
-          "name": "泰尔股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 9,
-          "detail": {
-            "code": "002347",
-            "name": "泰尔股份",
-            "arm": "C1",
-            "pos": 0.955648535564854,
-            "amount": 112159638.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002681",
-      "name": "奋达科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "奋达科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002681",
-            "name": "奋达科技",
-            "route": "待缺口",
-            "close": 5.41,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "002708",
-      "name": "光洋股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "光洋股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002708",
-            "name": "光洋股份",
-            "route": "待缺口",
-            "close": 29.52,
-            "score": null
-          }
-        },
-        {
-          "name": "光洋股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 5,
-          "detail": {
-            "code": "002708",
-            "name": "光洋股份",
-            "close": 29.52,
-            "amount": 1049594900.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002724",
-      "name": "海洋王",
-      "votes": 1,
-      "families": [
-        "反包"
-      ],
-      "signals": [
-        {
-          "name": "海洋王",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 2,
-          "detail": {
-            "code": "002724",
-            "name": "海洋王",
-            "arm": "U4b",
-            "mean": 1044192255.0845001
-          }
-        }
-      ]
-    },
-    {
-      "code": "002870",
-      "name": "香山股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "香山股份",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 20,
-          "detail": {
-            "code": "002870",
-            "name": "香山股份",
-            "close": 37.66,
-            "pos60_med": 0.9309407286568792,
-            "money_t": 155706300.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "香山股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002870",
-            "name": "香山股份",
-            "route": "待缺口",
-            "close": 37.66,
-            "score": null
-          }
-        },
-        {
-          "name": "香山股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002870",
-            "name": "香山股份",
-            "route": "FB C1",
-            "close": 37.66,
-            "score": null
-          }
-        },
-        {
-          "name": "香山股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 10,
-          "detail": {
-            "code": "002870",
-            "name": "香山股份",
-            "arm": "C1",
-            "pos": 0.9309407286568788,
-            "amount": 155706300.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "002872",
-      "name": "天圣制药",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "天圣制药",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 20,
-          "detail": {
-            "code": "002872",
-            "name": "天圣制药",
-            "close": 7.82,
-            "amount": 408862500.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "003033",
-      "name": "征和工业",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "征和工业",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "003033",
-            "name": "征和工业",
-            "route": "待缺口",
-            "close": 90.07,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "003040",
-      "name": "楚天龙",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "楚天龙",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 22,
-          "detail": {
-            "code": "003040",
-            "name": "楚天龙",
-            "close": 13.3,
-            "pos60_med": 0.9445312500000004,
-            "money_t": 636026151.08,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "楚天龙",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "003040",
-            "name": "楚天龙",
-            "route": "待缺口",
-            "close": 13.3,
-            "score": null
-          }
-        },
-        {
-          "name": "楚天龙",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "003040",
-            "name": "楚天龙",
-            "route": "FB C1",
-            "close": 13.3,
-            "score": null
-          }
-        },
-        {
-          "name": "楚天龙",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 12,
-          "detail": {
-            "code": "003040",
-            "name": "楚天龙",
-            "arm": "C1",
-            "pos": 0.94453125,
-            "amount": 636026151.08
-          }
-        },
-        {
-          "name": "楚天龙",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 13,
-          "detail": {
-            "code": "003040",
-            "name": "楚天龙",
-            "close": 13.3,
-            "amount": 636026200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600114",
-      "name": "东睦股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "东睦股份",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600114",
-            "name": "东睦股份",
-            "close": 23.09,
-            "pos60_med": 0.975598419707181,
-            "money_t": 482398573.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "东睦股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600114",
-            "name": "东睦股份",
-            "route": "待缺口",
-            "close": 23.09,
-            "score": null
-          }
-        },
-        {
-          "name": "东睦股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600114",
-            "name": "东睦股份",
-            "route": "FB C1",
-            "close": 23.09,
-            "score": null
-          }
-        },
-        {
-          "name": "东睦股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 13,
-          "detail": {
-            "code": "600114",
-            "name": "东睦股份",
-            "arm": "C1",
-            "pos": 0.9755984197071809,
-            "amount": 482398573.0
-          }
-        },
-        {
-          "name": "东睦股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 16,
-          "detail": {
-            "code": "600114",
-            "name": "东睦股份",
-            "close": 23.09,
-            "amount": 482398600.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "600579",
-      "name": "中化装备",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "中化装备",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 3,
-          "detail": {
-            "code": "600579",
-            "name": "中化装备",
-            "close": 6.63,
-            "pos60_med": 0.9164133738601828,
-            "money_t": 138630301.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "中化装备",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600579",
-            "name": "中化装备",
-            "route": "待缺口",
-            "close": 6.63,
-            "score": null
-          }
-        },
-        {
-          "name": "中化装备",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "600579",
-            "name": "中化装备",
-            "route": "FB C1",
-            "close": 6.63,
-            "score": null
-          }
-        },
-        {
-          "name": "中化装备",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 15,
-          "detail": {
-            "code": "600579",
-            "name": "中化装备",
-            "arm": "C1",
-            "pos": 0.9164133738601823,
-            "amount": 138630301.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "601005",
-      "name": "重庆钢铁",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "重庆钢铁",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 5,
-          "detail": {
-            "code": "601005",
-            "name": "重庆钢铁",
-            "close": 1.07,
-            "pos60_med": 0.8471615720524018,
-            "money_t": 643912153.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "重庆钢铁",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "601005",
-            "name": "重庆钢铁",
-            "route": "待缺口",
-            "close": 1.07,
-            "score": null
-          }
-        },
-        {
-          "name": "重庆钢铁",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 17,
-          "detail": {
-            "code": "601005",
-            "name": "重庆钢铁",
-            "arm": "C1",
-            "pos": 0.8471615720524022,
-            "amount": 643912153.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603009",
-      "name": "北特科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "北特科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603009",
-            "name": "北特科技",
-            "route": "待缺口",
-            "close": 79.21,
-            "score": null
-          }
-        },
-        {
-          "name": "北特科技",
-          "family": "趋势",
-          "route": "zonghe/HGB",
-          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "603009",
-            "name": "北特科技",
-            "route": "仅观察",
-            "close": 79.21,
-            "score": 0.018175
-          }
-        },
-        {
-          "name": "北特科技",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 4,
-          "detail": {
-            "code": "603009",
-            "name": "北特科技",
-            "close": 79.21,
-            "amount": 1221034600.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603106",
-      "name": "恒银科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "恒银科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603106",
-            "name": "恒银科技",
-            "route": "待缺口",
-            "close": 7.39,
-            "score": null
-          }
-        },
-        {
-          "name": "恒银科技",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 21,
-          "detail": {
-            "code": "603106",
-            "name": "恒银科技",
-            "close": 7.39,
-            "amount": 401931300.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603112",
-      "name": "华翔股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "华翔股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603112",
-            "name": "华翔股份",
-            "route": "待缺口",
-            "close": 25.77,
-            "score": null
-          }
-        },
-        {
-          "name": "华翔股份",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 8,
-          "detail": {
-            "code": "603112",
-            "name": "华翔股份",
-            "close": 25.77,
-            "amount": 935393400.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603270",
-      "name": "金帝股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "金帝股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603270",
-            "name": "金帝股份",
-            "route": "待缺口",
-            "close": 33.24,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "603284",
-      "name": "林平发展",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "林平发展",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "603284",
-            "name": "林平发展",
-            "close": 37.26,
-            "pos60_med": 0.9947136563876658,
-            "money_t": 130122953.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "林平发展",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 19,
-          "detail": {
-            "code": "603284",
-            "name": "林平发展",
-            "arm": "C1",
-            "pos": 0.9947136563876654,
-            "amount": 130122953.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603337",
-      "name": "杰克科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "杰克科技",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 18,
-          "detail": {
-            "code": "603337",
-            "name": "杰克科技",
-            "close": 46.22,
-            "amount": 456396200.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603626",
-      "name": "科森科技",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "科森科技",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603626",
-            "name": "科森科技",
-            "route": "待缺口",
-            "close": 31.34,
-            "score": null
-          }
-        },
-        {
-          "name": "科森科技",
-          "family": "首板",
-          "route": "首板最低缺口Top1（PTrade版）",
-          "rule": "开盘缺口[0%,6%]；缺口升序、信号日成交额降序、代码升序；最多新买1只；次日流通市值10—200亿元、停牌及涨跌停另核验",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "603626",
-            "name": "科森科技",
-            "close": 31.34,
-            "amount": 945617400.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "603755",
-      "name": "日辰股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "日辰股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603755",
-            "name": "日辰股份",
-            "route": "待缺口",
-            "close": 32.12,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "603926",
-      "name": "铁流股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "铁流股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "603926",
-            "name": "铁流股份",
-            "route": "待缺口",
-            "close": 31.12,
-            "score": null
-          }
-        }
-      ]
-    },
-    {
-      "code": "605288",
-      "name": "凯迪股份",
-      "votes": 1,
-      "families": [
-        "首板"
-      ],
-      "signals": [
-        {
-          "name": "凯迪股份",
-          "family": "首板",
-          "route": "top/FB",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 10,
-          "detail": {
-            "code": "605288",
-            "name": "凯迪股份",
-            "close": 66.45,
-            "pos60_med": 0.9753774118026963,
-            "money_t": 200019747.0,
-            "B_MA20": -0.014338081801781088
-          }
-        },
-        {
-          "name": "凯迪股份",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "605288",
-            "name": "凯迪股份",
-            "route": "待缺口",
-            "close": 66.45,
-            "score": null
-          }
-        },
-        {
-          "name": "凯迪股份",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "605288",
-            "name": "凯迪股份",
-            "route": "FB C1",
-            "close": 66.45,
-            "score": null
-          }
-        },
-        {
-          "name": "凯迪股份",
-          "family": "首板",
-          "route": "ceshi/FB_DUAL_K4",
-          "rule": "C2[-2.5%, +5%]，C1[-5%, -2%]",
-          "reason": "",
-          "rank": 22,
-          "detail": {
-            "code": "605288",
-            "name": "凯迪股份",
-            "arm": "C1",
-            "pos": 0.9753774118026963,
-            "amount": 200019747.0
-          }
-        }
-      ]
-    },
-    {
-      "code": "688433",
-      "name": "华曙高科",
-      "votes": 1,
-      "families": [
-        "机构"
-      ],
-      "signals": [
-        {
-          "name": "华曙高科",
-          "family": "机构",
-          "route": "top/LH",
-          "rule": "开盘避开涨跌停及停牌",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "date": "2026-12-24",
-            "code": "688433",
-            "name": "华曙高科",
-            "close": 65.82,
-            "gain_pct": 17.6828,
-            "trade_id": "100470970",
-            "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
-            "qualifying_amount_yuan": 24666041.58,
-            "reason": "institution_buy_sum_gt20m",
-            "n3_tag": "换手率未超过10%",
-            "volume_tag": "符合量价",
-            "volume_ratio_20": 1.7530795675566113,
-            "low_multiple_120": 1.6211822660098512
-          }
-        }
-      ]
-    },
-    {
-      "code": "000408",
-      "name": "藏格矿业",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "藏格矿业",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 22,
-          "detail": {
-            "code": "000408",
-            "name": "藏格矿业",
-            "signal_close_raw": 64.64,
-            "status": "ok",
-            "gain": 0.025055502695845444,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "000528",
-      "name": "柳 工",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "柳 工",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 23,
-          "detail": {
-            "code": "000528",
-            "name": "柳 工",
-            "signal_close_raw": 8.07,
-            "status": "ok",
-            "gain": 0.02281368821292773,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "000573",
-      "name": "粤宏远A",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "粤宏远A",
-          "family": "趋势",
-          "route": "zonghe/S2_1",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "000573",
-            "name": "粤宏远A",
-            "route": "观察",
-            "close": 7.36,
-            "score": 11.929182
-          }
-        },
-        {
-          "name": "粤宏远A",
+          "name": "秦川机床",
           "family": "趋势",
           "route": "zonghe/S2_2",
           "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "路线只执行Top1",
           "rank": 1,
           "detail": {
-            "code": "000573",
-            "name": "粤宏远A",
+            "code": "000837",
+            "name": "秦川机床",
             "route": "可复核",
-            "close": 7.36,
-            "score": 11.929182
+            "close": 13.29,
+            "score": 11.202207
           }
         },
         {
-          "name": "粤宏远A",
+          "name": "秦川机床",
           "family": "趋势",
           "route": "zonghe/S2_3",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "000573",
-            "name": "粤宏远A",
+            "code": "000837",
+            "name": "秦川机床",
             "route": "观察",
-            "close": 7.36,
-            "score": 10.3901
+            "close": 13.29,
+            "score": 11.807161
           }
         },
         {
-          "name": "粤宏远A",
+          "name": "秦川机床",
           "family": "趋势",
           "route": "zonghe/S2_4",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "000573",
-            "name": "粤宏远A",
+            "code": "000837",
+            "name": "秦川机床",
             "route": "观察",
-            "close": 7.36,
-            "score": 11.929182
+            "close": 13.29,
+            "score": 11.202207
           }
         }
       ]
@@ -3018,13 +1160,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 13,
+          "rank": 2,
           "detail": {
             "code": "000888",
             "name": "峨眉山Ａ",
-            "signal_close_raw": 18.46,
+            "signal_close_raw": 19.83,
             "status": "ok",
-            "gain": 0.013728720483251244,
+            "gain": 0.07421451787648947,
             "strength": 2,
             "conditions": [
               false,
@@ -3036,83 +1178,82 @@
       ]
     },
     {
-      "code": "002017",
-      "name": "东信和平",
+      "code": "000932",
+      "name": "华菱钢铁",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "东信和平",
-          "family": "趋势",
-          "route": "zonghe/S2_1",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "002017",
-            "name": "东信和平",
-            "route": "观察",
-            "close": 20.88,
-            "score": 10.231397
-          }
-        },
-        {
-          "name": "东信和平",
-          "family": "趋势",
-          "route": "zonghe/S2_2",
-          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "路线只执行Top1",
-          "rank": 1,
-          "detail": {
-            "code": "002017",
-            "name": "东信和平",
-            "route": "可复核",
-            "close": 20.88,
-            "score": 10.231397
-          }
-        },
-        {
-          "name": "东信和平",
-          "family": "趋势",
-          "route": "zonghe/S2_4",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "002017",
-            "name": "东信和平",
-            "route": "观察",
-            "close": 20.88,
-            "score": 10.231397
-          }
-        }
-      ]
-    },
-    {
-      "code": "002028",
-      "name": "思源电气",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "思源电气",
+          "name": "华菱钢铁",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 16,
+          "rank": 14,
           "detail": {
-            "code": "002028",
-            "name": "思源电气",
-            "signal_close_raw": 105.47,
+            "code": "000932",
+            "name": "华菱钢铁",
+            "signal_close_raw": 3.27,
             "status": "ok",
-            "gain": 0.06503079874785422,
+            "gain": 0.034810126582278444,
             "strength": 1,
             "conditions": [
               true,
               false,
               false
             ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000980",
+      "name": "众泰汽车",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "众泰汽车",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 7,
+          "detail": {
+            "code": "000980",
+            "name": "众泰汽车",
+            "signal_close_raw": 1.28,
+            "status": "ok",
+            "gain": 0.05785123966942152,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "000985",
+      "name": "大庆华科",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "大庆华科",
+          "family": "趋势",
+          "route": "zonghe/S2_3",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "000985",
+            "name": "大庆华科",
+            "route": "观察",
+            "close": 18.55,
+            "score": 11.33797
           }
         }
       ]
@@ -3129,13 +1270,244 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 1,
+          "rank": 18,
           "detail": {
             "code": "002078",
             "name": "太阳纸业",
-            "signal_close_raw": 14.76,
+            "signal_close_raw": 14.99,
             "status": "ok",
-            "gain": 0.03144654088050314,
+            "gain": 0.015582655826558378,
+            "strength": 1,
+            "conditions": [
+              false,
+              false,
+              true
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002101",
+      "name": "广东鸿图",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "广东鸿图",
+          "family": "趋势",
+          "route": "zonghe/S2_1",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002101",
+            "name": "广东鸿图",
+            "route": "观察",
+            "close": 10.66,
+            "score": 11.515828
+          }
+        },
+        {
+          "name": "广东鸿图",
+          "family": "趋势",
+          "route": "zonghe/S2_2",
+          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "路线只执行Top1",
+          "rank": 1,
+          "detail": {
+            "code": "002101",
+            "name": "广东鸿图",
+            "route": "可复核",
+            "close": 10.66,
+            "score": 11.515828
+          }
+        },
+        {
+          "name": "广东鸿图",
+          "family": "趋势",
+          "route": "zonghe/S2_3",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002101",
+            "name": "广东鸿图",
+            "route": "观察",
+            "close": 10.66,
+            "score": 11.663751
+          }
+        },
+        {
+          "name": "广东鸿图",
+          "family": "趋势",
+          "route": "zonghe/S2_4",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002101",
+            "name": "广东鸿图",
+            "route": "观察",
+            "close": 10.66,
+            "score": 11.515828
+          }
+        }
+      ]
+    },
+    {
+      "code": "002190",
+      "name": "成飞集成",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "成飞集成",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 9,
+          "detail": {
+            "code": "002190",
+            "name": "成飞集成",
+            "signal_close_raw": 19.9,
+            "status": "ok",
+            "gain": 0.05402542372881358,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "天融信",
+          "family": "趋势",
+          "route": "zonghe/HGB",
+          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002212",
+            "name": "天融信",
+            "route": "仅观察",
+            "close": 8.47,
+            "score": 0.022804
+          }
+        }
+      ]
+    },
+    {
+      "code": "002232",
+      "name": "启明信息",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "启明信息",
+          "family": "趋势",
+          "route": "zonghe/S2_1",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002232",
+            "name": "启明信息",
+            "route": "观察",
+            "close": 14.36,
+            "score": 11.322256
+          }
+        },
+        {
+          "name": "启明信息",
+          "family": "趋势",
+          "route": "zonghe/S2_2",
+          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
+          "reason": "路线只执行Top1",
+          "rank": 1,
+          "detail": {
+            "code": "002232",
+            "name": "启明信息",
+            "route": "可复核",
+            "close": 14.36,
+            "score": 11.322256
+          }
+        },
+        {
+          "name": "启明信息",
+          "family": "趋势",
+          "route": "zonghe/S2_4",
+          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
+          "reason": "门控关闭",
+          "rank": 1,
+          "detail": {
+            "code": "002232",
+            "name": "启明信息",
+            "route": "观察",
+            "close": 14.36,
+            "score": 11.322256
+          }
+        }
+      ]
+    },
+    {
+      "code": "002414",
+      "name": "高德红外",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "高德红外",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 6,
+          "detail": {
+            "code": "002414",
+            "name": "高德红外",
+            "signal_close_raw": 10.5,
+            "status": "ok",
+            "gain": 0.05953582240161426,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002439",
+      "name": "启明星辰",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "启明星辰",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 1,
+          "detail": {
+            "code": "002439",
+            "name": "启明星辰",
+            "signal_close_raw": 17.41,
+            "status": "ok",
+            "gain": 0.09981048641819301,
             "strength": 3,
             "conditions": [
               true,
@@ -3143,237 +1515,106 @@
               true
             ]
           }
-        }
-      ]
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "东方海洋",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 15,
-          "detail": {
-            "code": "002086",
-            "name": "东方海洋",
-            "signal_close_raw": 7.61,
-            "status": "ok",
-            "gain": 0.0997109826589595,
-            "strength": 1,
-            "conditions": [
-              false,
-              false,
-              true
-            ]
-          }
         },
         {
-          "name": "东方海洋",
+          "name": "启明星辰",
           "family": "趋势",
           "route": "zonghe/HGB",
           "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "002086",
-            "name": "东方海洋",
+            "code": "002439",
+            "name": "启明星辰",
             "route": "仅观察",
-            "close": 7.61,
-            "score": 0.020039
+            "close": 17.41,
+            "score": 0.02234
           }
         }
       ]
     },
     {
-      "code": "002245",
-      "name": "蔚蓝锂芯",
+      "code": "002580",
+      "name": "圣阳股份",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "蔚蓝锂芯",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 19,
-          "detail": {
-            "code": "002245",
-            "name": "蔚蓝锂芯",
-            "signal_close_raw": 10.82,
-            "status": "ok",
-            "gain": 0.05252918287937747,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002368",
-      "name": "太极股份",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "太极股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 11,
-          "detail": {
-            "code": "002368",
-            "name": "太极股份",
-            "signal_close_raw": 19.02,
-            "status": "ok",
-            "gain": 0.03594771241830075,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        },
-        {
-          "name": "太极股份",
-          "family": "趋势",
-          "route": "zonghe/HGB",
-          "rule": "沪深300收盘未高于MA20，以下Top3仅观察，本日无执行候选。 冻结V3池，逐月训练至 2026-11-27，分数为预期净收益。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "002368",
-            "name": "太极股份",
-            "route": "仅观察",
-            "close": 19.02,
-            "score": 0.0182
-          }
-        }
-      ]
-    },
-    {
-      "code": "002440",
-      "name": "闰土股份",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "闰土股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 21,
-          "detail": {
-            "code": "002440",
-            "name": "闰土股份",
-            "signal_close_raw": 10.68,
-            "status": "ok",
-            "gain": 0.03891050583657596,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002896",
-      "name": "中大力德",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "中大力德",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 7,
-          "detail": {
-            "code": "002896",
-            "name": "中大力德",
-            "signal_close_raw": 63.4,
-            "status": "ok",
-            "gain": 0.05490848585690511,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "002922",
-      "name": "伊戈尔",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "伊戈尔",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 20,
-          "detail": {
-            "code": "002922",
-            "name": "伊戈尔",
-            "signal_close_raw": 20.07,
-            "status": "ok",
-            "gain": 0.041515308770109005,
-            "strength": 1,
-            "conditions": [
-              true,
-              false,
-              false
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "003021",
-      "name": "兆威机电",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "兆威机电",
+          "name": "圣阳股份",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
           "rank": 8,
           "detail": {
-            "code": "003021",
-            "name": "兆威机电",
-            "signal_close_raw": 115.33,
+            "code": "002580",
+            "name": "圣阳股份",
+            "signal_close_raw": 15.82,
             "status": "ok",
-            "gain": 0.051130149471381614,
-            "strength": 2,
+            "gain": 0.05678022712090813,
+            "strength": 1,
             "conditions": [
-              false,
               true,
-              true
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002733",
+      "name": "雄韬股份",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "雄韬股份",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 11,
+          "detail": {
+            "code": "002733",
+            "name": "雄韬股份",
+            "signal_close_raw": 14.49,
+            "status": "ok",
+            "gain": 0.04169662113587358,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "002805",
+      "name": "丰元股份",
+      "votes": 0,
+      "families": [],
+      "signals": [
+        {
+          "name": "丰元股份",
+          "family": "趋势",
+          "route": "top/V3",
+          "rule": "缺口[-5%, +6%]",
+          "reason": "仅观察：沪深300未站上MA20",
+          "rank": 15,
+          "detail": {
+            "code": "002805",
+            "name": "丰元股份",
+            "signal_close_raw": 13.03,
+            "status": "ok",
+            "gain": 0.02922590837282768,
+            "strength": 1,
+            "conditions": [
+              true,
+              false,
+              false
             ]
           }
         }
@@ -3391,13 +1632,13 @@
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 24,
+          "rank": 17,
           "detail": {
             "code": "600018",
             "name": "上港集团",
-            "signal_close_raw": 6.13,
+            "signal_close_raw": 6.23,
             "status": "ok",
-            "gain": 0.008223684210526105,
+            "gain": 0.01631321370309946,
             "strength": 1,
             "conditions": [
               false,
@@ -3409,150 +1650,53 @@
       ]
     },
     {
-      "code": "600135",
-      "name": "乐凯胶片",
+      "code": "600436",
+      "name": "片仔癀",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "乐凯胶片",
-          "family": "趋势",
-          "route": "zonghe/S2_1",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "600135",
-            "name": "乐凯胶片",
-            "route": "观察",
-            "close": 6.48,
-            "score": 11.321833
-          }
-        },
-        {
-          "name": "乐凯胶片",
-          "family": "趋势",
-          "route": "zonghe/S2_2",
-          "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "路线只执行Top1",
-          "rank": 1,
-          "detail": {
-            "code": "600135",
-            "name": "乐凯胶片",
-            "route": "可复核",
-            "close": 6.48,
-            "score": 11.321833
-          }
-        },
-        {
-          "name": "乐凯胶片",
-          "family": "趋势",
-          "route": "zonghe/S2_3",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "600135",
-            "name": "乐凯胶片",
-            "route": "观察",
-            "close": 6.48,
-            "score": 11.062351
-          }
-        },
-        {
-          "name": "乐凯胶片",
-          "family": "趋势",
-          "route": "zonghe/S2_4",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "600135",
-            "name": "乐凯胶片",
-            "route": "观察",
-            "close": 6.48,
-            "score": 11.321833
-          }
-        }
-      ]
-    },
-    {
-      "code": "600704",
-      "name": "物产中大",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "物产中大",
+          "name": "片仔癀",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 25,
+          "rank": 13,
           "detail": {
-            "code": "600704",
-            "name": "物产中大",
-            "signal_close_raw": 5.33,
+            "code": "600436",
+            "name": "片仔癀",
+            "signal_close_raw": 141.3,
             "status": "ok",
-            "gain": 0.0,
+            "gain": 0.03524067697267208,
             "strength": 1,
             "conditions": [
+              true,
               false,
-              false,
-              true
+              false
             ]
           }
         }
       ]
     },
     {
-      "code": "600845",
-      "name": "宝信软件",
+      "code": "600562",
+      "name": "国睿科技",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "宝信软件",
+          "name": "国睿科技",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
           "rank": 12,
           "detail": {
-            "code": "600845",
-            "name": "宝信软件",
-            "signal_close_raw": 18.8,
+            "code": "600562",
+            "name": "国睿科技",
+            "signal_close_raw": 23.04,
             "status": "ok",
-            "gain": 0.03524229074889873,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "600963",
-      "name": "岳阳林纸",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "岳阳林纸",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 17,
-          "detail": {
-            "code": "600963",
-            "name": "岳阳林纸",
-            "signal_close_raw": 3.59,
-            "status": "ok",
-            "gain": 0.062130177514792884,
+            "gain": 0.04112065070040671,
             "strength": 1,
             "conditions": [
               true,
@@ -3564,24 +1708,24 @@
       ]
     },
     {
-      "code": "601100",
-      "name": "恒立液压",
+      "code": "600570",
+      "name": "恒生电子",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "恒立液压",
+          "name": "恒生电子",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 6,
+          "rank": 3,
           "detail": {
-            "code": "601100",
-            "name": "恒立液压",
-            "signal_close_raw": 119.51,
+            "code": "600570",
+            "name": "恒生电子",
+            "signal_close_raw": 25.24,
             "status": "ok",
-            "gain": 0.07135813536530744,
+            "gain": 0.03442622950819674,
             "strength": 2,
             "conditions": [
               false,
@@ -3593,207 +1737,126 @@
       ]
     },
     {
-      "code": "601799",
-      "name": "星宇股份",
+      "code": "601696",
+      "name": "中银证券",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "星宇股份",
+          "name": "中银证券",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
           "rank": 10,
           "detail": {
-            "code": "601799",
-            "name": "星宇股份",
-            "signal_close_raw": 71.65,
+            "code": "601696",
+            "name": "中银证券",
+            "signal_close_raw": 10.19,
             "status": "ok",
-            "gain": 0.03840579710144909,
-            "strength": 2,
+            "gain": 0.052685950413223104,
+            "strength": 1,
             "conditions": [
-              false,
               true,
-              true
+              false,
+              false
             ]
           }
         }
       ]
     },
     {
-      "code": "603119",
-      "name": "浙江荣泰",
+      "code": "603113",
+      "name": "金能科技",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "浙江荣泰",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 9,
-          "detail": {
-            "code": "603119",
-            "name": "浙江荣泰",
-            "signal_close_raw": 73.25,
-            "status": "ok",
-            "gain": 0.04942693409742116,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603122",
-      "name": "合富中国",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "合富中国",
+          "name": "金能科技",
           "family": "趋势",
           "route": "zonghe/S2_1",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "603122",
-            "name": "合富中国",
+            "code": "603113",
+            "name": "金能科技",
             "route": "观察",
-            "close": 12.06,
-            "score": 10.046268
+            "close": 4.18,
+            "score": 11.345605
           }
         },
         {
-          "name": "合富中国",
+          "name": "金能科技",
           "family": "趋势",
           "route": "zonghe/S2_2",
           "rule": "按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "路线只执行Top1",
           "rank": 1,
           "detail": {
-            "code": "603122",
-            "name": "合富中国",
+            "code": "603113",
+            "name": "金能科技",
             "route": "可复核",
-            "close": 12.06,
-            "score": 10.046268
+            "close": 4.18,
+            "score": 11.345605
           }
         },
         {
-          "name": "合富中国",
+          "name": "金能科技",
           "family": "趋势",
           "route": "zonghe/S2_3",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "603122",
-            "name": "合富中国",
+            "code": "603113",
+            "name": "金能科技",
             "route": "观察",
-            "close": 12.06,
-            "score": 10.065961
+            "close": 4.18,
+            "score": 11.500633
           }
         },
         {
-          "name": "合富中国",
+          "name": "金能科技",
           "family": "趋势",
           "route": "zonghe/S2_4",
           "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。与趋势1同入口，退出规则不同。",
           "reason": "门控关闭",
           "rank": 1,
           "detail": {
-            "code": "603122",
-            "name": "合富中国",
+            "code": "603113",
+            "name": "金能科技",
             "route": "观察",
-            "close": 12.06,
-            "score": 10.046268
+            "close": 4.18,
+            "score": 11.345605
           }
         }
       ]
     },
     {
-      "code": "603307",
-      "name": "扬州金泉",
+      "code": "603766",
+      "name": "隆鑫通用",
       "votes": 0,
       "families": [],
       "signals": [
         {
-          "name": "扬州金泉",
-          "family": "趋势",
-          "route": "zonghe/S2_3",
-          "rule": "门控关闭，下面仅作观察。按收盘分展示Top5，执行口径只看Top1，次日开盘缺口须在 [−5%, +6%]。",
-          "reason": "门控关闭",
-          "rank": 1,
-          "detail": {
-            "code": "603307",
-            "name": "扬州金泉",
-            "route": "观察",
-            "close": 36.0,
-            "score": 9.446609
-          }
-        }
-      ]
-    },
-    {
-      "code": "603667",
-      "name": "五洲新春",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "五洲新春",
+          "name": "隆鑫通用",
           "family": "趋势",
           "route": "top/V3",
           "rule": "缺口[-5%, +6%]",
           "reason": "仅观察：沪深300未站上MA20",
-          "rank": 5,
+          "rank": 16,
           "detail": {
-            "code": "603667",
-            "name": "五洲新春",
-            "signal_close_raw": 65.43,
+            "code": "603766",
+            "name": "隆鑫通用",
+            "signal_close_raw": 18.35,
             "status": "ok",
-            "gain": 0.08435531985415978,
-            "strength": 2,
-            "conditions": [
-              false,
-              true,
-              true
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "code": "603997",
-      "name": "继峰股份",
-      "votes": 0,
-      "families": [],
-      "signals": [
-        {
-          "name": "继峰股份",
-          "family": "趋势",
-          "route": "top/V3",
-          "rule": "缺口[-5%, +6%]",
-          "reason": "仅观察：沪深300未站上MA20",
-          "rank": 18,
-          "detail": {
-            "code": "603997",
-            "name": "继峰股份",
-            "signal_close_raw": 11.92,
-            "status": "ok",
-            "gain": 0.055801594331266635,
+            "gain": 0.029164329781267595,
             "strength": 1,
             "conditions": [
-              true,
               false,
-              false
+              false,
+              true
             ]
           }
         }
@@ -3805,35 +1868,35 @@
     "factor": [],
     "confirmation": [
       {
-        "code": "600721",
-        "name": "百花医药",
+        "code": "603906",
+        "name": "龙蟠科技",
         "anchor": {
-          "name": "百花医药",
+          "name": "龙蟠科技",
           "family": "首板",
           "route": "zonghe/H1",
           "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
           "reason": "",
           "rank": 1,
           "detail": {
-            "code": "600721",
-            "name": "百花医药",
+            "code": "603906",
+            "name": "龙蟠科技",
             "route": "FB C1",
-            "close": 9.01,
+            "close": 14.91,
             "score": null
           }
         },
         "evidence": {
-          "name": "百花医药",
+          "name": "龙蟠科技",
           "family": "反包",
           "route": "ceshi/V6",
           "rule": "按源策略的分档、开盘缺口和成交约束",
           "reason": "",
-          "rank": 3,
+          "rank": 2,
           "detail": {
-            "code": "600721",
-            "name": "百花医药",
+            "code": "603906",
+            "name": "龙蟠科技",
             "arm": "深跌",
-            "mean": 359407485.0
+            "mean": 329108730.75
           }
         },
         "families": [
@@ -3843,95 +1906,9 @@
         "parts": {
           "主信号": 18,
           "辅证": 10,
-          "因子分": 3.774
+          "因子分": 3.456
         },
-        "score": 31.774
-      },
-      {
-        "code": "601777",
-        "name": "千里科技",
-        "anchor": {
-          "name": "千里科技",
-          "family": "首板",
-          "route": "zonghe/H1",
-          "rule": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "route": "FB C1",
-            "close": 6.82,
-            "score": null
-          }
-        },
-        "evidence": {
-          "name": "千里科技",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 7,
-          "detail": {
-            "code": "601777",
-            "name": "千里科技",
-            "arm": "U4b",
-            "mean": 315757181.7
-          }
-        },
-        "families": [
-          "反包",
-          "首板"
-        ],
-        "parts": {
-          "主信号": 18,
-          "辅证": 10,
-          "因子分": 3.316
-        },
-        "score": 31.316
-      },
-      {
-        "code": "002472",
-        "name": "双环传动",
-        "anchor": {
-          "name": "双环传动",
-          "family": "首板",
-          "route": "zonghe/P2",
-          "rule": "展示顺序为成交额参考。E开盘确认 −5% < 缺口 ≤ −2%，缺口最深优先，同缺口按代码，正式只取1只。",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "route": "待缺口",
-            "close": 56.9,
-            "score": null
-          }
-        },
-        "evidence": {
-          "name": "双环传动",
-          "family": "反包",
-          "route": "ceshi/U4",
-          "rule": "按源策略的分档、开盘缺口和成交约束",
-          "reason": "",
-          "rank": 1,
-          "detail": {
-            "code": "002472",
-            "name": "双环传动",
-            "arm": "U4a",
-            "mean": 1761322238.6130002
-          }
-        },
-        "families": [
-          "反包",
-          "首板"
-        ],
-        "parts": {
-          "主信号": 16,
-          "辅证": 10,
-          "因子分": 5.25
-        },
-        "score": 31.25
+        "score": 31.456
       }
     ]
   },
@@ -3939,71 +1916,142 @@
     "status": "incomplete",
     "candidates": [],
     "missing": {
-      "001326": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002472": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002903": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002979": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "600293": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "600376": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "600721": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "601777": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603028": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603135": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603580": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603662": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603915": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603976": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "000026": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "000628": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "000837": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "000985": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "001339": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002101": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002126": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002164": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002172": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002212": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002232": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002292": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002347": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002681": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002708": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002724": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002870": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "002872": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "003033": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "003040": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "600114": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "601005": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603009": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603106": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603112": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603270": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603284": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603337": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603626": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603755": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "603926": "Remote end closed connection without response; Tencent: quote date/close mismatch",
-      "605288": "Remote end closed connection without response; Tencent: quote date/close mismatch",
       "上游来源": "s9-duoyinzi"
     },
     "pool": [
       {
-        "code": "600579",
-        "name": "中化装备",
-        "votes": 1,
-        "score": 3,
-        "amount": 138630301.0,
-        "close": 6.63,
+        "code": "603906",
+        "name": "龙蟠科技",
+        "votes": 2,
+        "score": 0,
+        "amount": 781408900.0,
+        "close": 14.91,
         "closed_at_limit": true
       },
       {
-        "code": "000700",
-        "name": "模塑科技",
+        "code": "600120",
+        "name": "浙江东方",
+        "votes": 1,
+        "score": 3,
+        "amount": 1018826900.0,
+        "close": 4.77,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002279",
+        "name": "久其软件",
+        "votes": 1,
+        "score": 3,
+        "amount": 337113600.0,
+        "close": 5.91,
+        "closed_at_limit": false
+      },
+      {
+        "code": "002645",
+        "name": "华宏科技",
+        "votes": 1,
+        "score": 2,
+        "amount": 836751300.0,
+        "close": 13.54,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002474",
+        "name": "榕基软件",
+        "votes": 1,
+        "score": 2,
+        "amount": 648866900.0,
+        "close": 6.31,
+        "closed_at_limit": true
+      },
+      {
+        "code": "600152",
+        "name": "维科技术",
+        "votes": 1,
+        "score": 2,
+        "amount": 549319400.0,
+        "close": 7.07,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002882",
+        "name": "金龙羽",
+        "votes": 1,
+        "score": 2,
+        "amount": 340127600.0,
+        "close": 21.02,
+        "closed_at_limit": true
+      },
+      {
+        "code": "600058",
+        "name": "五矿发展",
+        "votes": 1,
+        "score": 2,
+        "amount": 169581300.0,
+        "close": 8.36,
+        "closed_at_limit": true
+      },
+      {
+        "code": "600392",
+        "name": "盛和资源",
         "votes": 1,
         "score": 1,
-        "amount": 1692802497.29,
-        "close": 21.45,
+        "amount": 1494507900.0,
+        "close": 15.65,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "votes": 1,
+        "score": 1,
+        "amount": 756785900.0,
+        "close": 18.33,
+        "closed_at_limit": true
+      },
+      {
+        "code": "600868",
+        "name": "梅雁吉祥",
+        "votes": 1,
+        "score": 1,
+        "amount": 332134900.0,
+        "close": 2.63,
+        "closed_at_limit": true
+      },
+      {
+        "code": "603138",
+        "name": "海量数据",
+        "votes": 1,
+        "score": 1,
+        "amount": 261936100.0,
+        "close": 14.33,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "votes": 1,
+        "score": 0,
+        "amount": 2072679200.0000002,
+        "close": 13.43,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002235",
+        "name": "安妮股份",
+        "votes": 1,
+        "score": 0,
+        "amount": 611299800.0,
+        "close": 7.26,
+        "closed_at_limit": true
+      },
+      {
+        "code": "002702",
+        "name": "海欣食品",
+        "votes": 1,
+        "score": 0,
+        "amount": 365203300.0,
+        "close": 5.17,
         "closed_at_limit": true
       }
     ]
@@ -4014,129 +2062,66 @@
     "note": "BF门控关闭，FB门控通过。BF先按档位和20日均额，开盘缺口 (−10.1%, +8%]。BF无可执行票才看C2 [−2.5%, +5%]、C1 [−5%, −2%]，同类按缺口升序，合计只取1只。FB盘后按代码展示，次日才定最终名次。",
     "candidates": [
       {
-        "code": "603976",
-        "name": "正川股份",
-        "route": "FB C2",
-        "close": 21.2,
+        "code": "002235",
+        "name": "安妮股份",
+        "route": "FB C1",
+        "close": 7.26,
         "score": null
       },
       {
-        "code": "000628",
-        "name": "高新发展",
+        "code": "002645",
+        "name": "华宏科技",
         "route": "FB C1",
-        "close": 45.41,
+        "close": 13.54,
         "score": null
       },
       {
-        "code": "000985",
-        "name": "大庆华科",
+        "code": "002702",
+        "name": "海欣食品",
         "route": "FB C1",
-        "close": 16.86,
+        "close": 5.17,
         "score": null
       },
       {
-        "code": "001326",
-        "name": "联域股份",
+        "code": "002882",
+        "name": "金龙羽",
         "route": "FB C1",
-        "close": 63.88,
+        "close": 21.02,
         "score": null
       },
       {
-        "code": "001339",
-        "name": "智微智能",
+        "code": "600058",
+        "name": "五矿发展",
         "route": "FB C1",
-        "close": 60.83,
+        "close": 8.36,
         "score": null
       },
       {
-        "code": "002126",
-        "name": "银轮股份",
+        "code": "600120",
+        "name": "浙江东方",
         "route": "FB C1",
-        "close": 27.73,
+        "close": 4.77,
         "score": null
       },
       {
-        "code": "002172",
-        "name": "澳洋健康",
+        "code": "600392",
+        "name": "盛和资源",
         "route": "FB C1",
-        "close": 5.34,
+        "close": 15.65,
         "score": null
       },
       {
-        "code": "002232",
-        "name": "启明信息",
+        "code": "603138",
+        "name": "海量数据",
         "route": "FB C1",
-        "close": 14.7,
+        "close": 14.33,
         "score": null
       },
       {
-        "code": "002292",
-        "name": "奥飞娱乐",
+        "code": "603906",
+        "name": "龙蟠科技",
         "route": "FB C1",
-        "close": 8.53,
-        "score": null
-      },
-      {
-        "code": "002347",
-        "name": "泰尔股份",
-        "route": "FB C1",
-        "close": 6.28,
-        "score": null
-      },
-      {
-        "code": "002870",
-        "name": "香山股份",
-        "route": "FB C1",
-        "close": 37.66,
-        "score": null
-      },
-      {
-        "code": "002903",
-        "name": "宇环数控",
-        "route": "FB C1",
-        "close": 21.36,
-        "score": null
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "route": "FB C1",
-        "close": 13.3,
-        "score": null
-      },
-      {
-        "code": "600114",
-        "name": "东睦股份",
-        "route": "FB C1",
-        "close": 23.09,
-        "score": null
-      },
-      {
-        "code": "600579",
-        "name": "中化装备",
-        "route": "FB C1",
-        "close": 6.63,
-        "score": null
-      },
-      {
-        "code": "600721",
-        "name": "百花医药",
-        "route": "FB C1",
-        "close": 9.01,
-        "score": null
-      },
-      {
-        "code": "601777",
-        "name": "千里科技",
-        "route": "FB C1",
-        "close": 6.82,
-        "score": null
-      },
-      {
-        "code": "605288",
-        "name": "凯迪股份",
-        "route": "FB C1",
-        "close": 66.45,
+        "close": 14.91,
         "score": null
       }
     ]
