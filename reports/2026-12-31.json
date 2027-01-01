@@ -5316,12 +5316,12 @@
         {
           "code": "512690",
           "name": "酒ETF鹏华",
-          "score": 0.5887531880075302
+          "score": 0.5887531880074784
         },
         {
           "code": "516860",
           "name": "金融科技ETF博时",
-          "score": 0.5357341371576494
+          "score": 0.5357341371576497
         },
         {
           "code": "159530",
@@ -5331,32 +5331,32 @@
         {
           "code": "159209",
           "name": "红利质量ETF招商",
-          "score": 0.3703660763028001
+          "score": 0.3703660763027994
         },
         {
           "code": "159590",
           "name": "软件ETF汇添富",
-          "score": 0.36684085178514675
+          "score": 0.36684085178514697
         },
         {
           "code": "515170",
           "name": "食品饮料ETF华夏",
-          "score": 0.36367265797942044
+          "score": 0.3636726579794207
         },
         {
           "code": "510630",
           "name": "消费ETF华夏",
-          "score": 0.3562001069521468
+          "score": 0.3562001069521469
         },
         {
           "code": "512040",
           "name": "价值ETF富国",
-          "score": 0.31212442161279
+          "score": 0.31212442161278425
         },
         {
           "code": "560280",
           "name": "工程机械ETF广发",
-          "score": 0.3004222130229018
+          "score": 0.30042221302290223
         },
         {
           "code": "515650",
@@ -5416,14 +5416,14 @@
         "rebalance_buffer": 0.02
       },
       "data_warnings": {
-        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
         "159528": "missing current-session history; excluded from ranking",
         "159895": "missing current-session history; excluded from ranking",
         "512360": "missing current-session history; excluded from ranking",
@@ -5506,14 +5506,14 @@
           }
         },
         "unresolved": {
-          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
           "159528": "missing current-session history; excluded from ranking",
           "159895": "missing current-session history; excluded from ranking",
           "512360": "missing current-session history; excluded from ranking",
@@ -5537,7 +5537,7 @@
         {
           "code": "512690",
           "name": "酒ETF鹏华",
-          "score": 0.5887531880075302
+          "score": 0.5887531880074784
         },
         {
           "code": "560850",
@@ -5552,7 +5552,7 @@
         {
           "code": "516130",
           "name": "消费龙头ETF华宝",
-          "score": 0.5104563407389716
+          "score": 0.5104563407389556
         },
         {
           "code": "159530",
@@ -5562,7 +5562,7 @@
         {
           "code": "516900",
           "name": "食品饮料ETF华安",
-          "score": 0.3843702274014717
+          "score": 0.3843702274014723
         },
         {
           "code": "159068",
@@ -5572,17 +5572,17 @@
         {
           "code": "560250",
           "name": "红利质量ETF富国",
-          "score": 0.37781309764056326
+          "score": 0.3778130976405629
         },
         {
           "code": "510630",
           "name": "消费ETF华夏",
-          "score": 0.3562001069521468
+          "score": 0.3562001069521469
         },
         {
           "code": "159065",
           "name": "工程机械ETF景顺",
-          "score": 0.31351828098845747
+          "score": 0.3135182809884605
         }
       ],
       "weights": {},
@@ -5637,14 +5637,14 @@
         "rebalance_buffer": 0.02
       },
       "data_warnings": {
-        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
         "159528": "missing current-session history; excluded from ranking",
         "159895": "missing current-session history; excluded from ranking",
         "512360": "missing current-session history; excluded from ranking",
@@ -5727,14 +5727,14 @@
           }
         },
         "unresolved": {
-          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
           "159528": "missing current-session history; excluded from ranking",
           "159895": "missing current-session history; excluded from ranking",
           "512360": "missing current-session history; excluded from ranking",
@@ -5758,12 +5758,12 @@
         {
           "code": "512690",
           "name": "酒ETF鹏华",
-          "score": 0.5887531880075302
+          "score": 0.5887531880074784
         },
         {
           "code": "516860",
           "name": "金融科技ETF博时",
-          "score": 0.5357341371576494
+          "score": 0.5357341371576497
         },
         {
           "code": "159530",
@@ -5773,32 +5773,32 @@
         {
           "code": "159209",
           "name": "红利质量ETF招商",
-          "score": 0.3703660763028001
+          "score": 0.3703660763027994
         },
         {
           "code": "159590",
           "name": "软件ETF汇添富",
-          "score": 0.36684085178514675
+          "score": 0.36684085178514697
         },
         {
           "code": "515170",
           "name": "食品饮料ETF华夏",
-          "score": 0.36367265797942044
+          "score": 0.3636726579794207
         },
         {
           "code": "510630",
           "name": "消费ETF华夏",
-          "score": 0.3562001069521468
+          "score": 0.3562001069521469
         },
         {
           "code": "512040",
           "name": "价值ETF富国",
-          "score": 0.31212442161279
+          "score": 0.31212442161278425
         },
         {
           "code": "560280",
           "name": "工程机械ETF广发",
-          "score": 0.3004222130229018
+          "score": 0.30042221302290223
         },
         {
           "code": "515650",
@@ -5858,14 +5858,14 @@
         "rebalance_buffer": 0.02
       },
       "data_warnings": {
-        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+        "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+        "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
         "159528": "missing current-session history; excluded from ranking",
         "159895": "missing current-session history; excluded from ranking",
         "512360": "missing current-session history; excluded from ranking",
@@ -5948,14 +5948,14 @@
           }
         },
         "unresolved": {
-          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | 159585: no Eastmoney history",
-          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | 159756: no Eastmoney history",
-          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | 159799: no Eastmoney history",
-          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | 516170: no Eastmoney history",
-          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | 517980: no Eastmoney history",
+          "159799": "159799: 159799: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159585": "159585: 159585: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159756": "159756: 159756: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "159319": "159319: 159319: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "516170": "516170: 516170: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "158070": "158070: 158070: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "517980": "517980: 517980: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
+          "512830": "512830: 512830: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: circuit open after vendor connection/rate-limit errors; batch skipped",
           "159528": "missing current-session history; excluded from ranking",
           "159895": "missing current-session history; excluded from ranking",
           "512360": "missing current-session history; excluded from ranking",
@@ -5985,7 +5985,7 @@
         {
           "code": "159798",
           "name": "消费ETF易方达",
-          "score": 0.5262963706910653,
+          "score": 0.5262963706910657,
           "ref_close": 0.97
         },
         {
@@ -5997,19 +5997,19 @@
         {
           "code": "512690",
           "name": "酒ETF鹏华",
-          "score": 0.49581866019628185,
+          "score": 0.4958186601962852,
           "ref_close": 0.48
         },
         {
           "code": "510630",
           "name": "消费ETF华夏",
-          "score": 0.4548291987329669,
+          "score": 0.4548291987329675,
           "ref_close": 0.897
         },
         {
           "code": "515710",
           "name": "食品饮料ETF华宝",
-          "score": 0.45158676260560604,
+          "score": 0.4515867626056073,
           "ref_close": 0.553
         },
         {
@@ -6021,13 +6021,13 @@
         {
           "code": "512600",
           "name": "消费ETF嘉实",
-          "score": 0.3902742626722973,
+          "score": 0.3902742626722961,
           "ref_close": 0.634
         },
         {
           "code": "560680",
           "name": "消费ETF广发",
-          "score": 0.38502628873568095,
+          "score": 0.38502628873568046,
           "ref_close": 0.809
         },
         {
@@ -6041,7 +6041,7 @@
         {
           "code": "511260",
           "name": "十年国债ETF国泰",
-          "score": 0.05286551971576874
+          "score": 0.05286551971575943
         },
         {
           "code": "511010",
@@ -6051,7 +6051,7 @@
         {
           "code": "511360",
           "name": "短融ETF海富通",
-          "score": 0.011661753969148843
+          "score": 0.011661753969145797
         },
         {
           "code": "518880",
